@@ -4,6 +4,12 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Pulau Hantu: The Ghost Island Divers Love
+
+First posted 2026-11-28 · `2026-11-28-pulau-hantu-the-ghost-island-divers-love.md`
+
+- 2026-11-29: Published URLs wired in; run artifacts (`cebd3c3`)
+
 ## The Kacang Puteh Man: The Paper Cone at the Cinema Door
 
 First posted 2026-11-28 · `2026-11-28-the-kacang-puteh-man-the-paper-cone-at-the-cinema-door.md`
