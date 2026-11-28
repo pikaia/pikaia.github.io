@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/the-kacang-puteh-man-the-paper-cone-at-the-cinema-door.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio (pick) ==="
+  cmd=(python scripts/build_short_audio.py the-kacang-puteh-man-the-paper-cone-at-the-cinema-door 0,2,5,22,24,35,36,45,48,53,59,74,77)
+  echo "\\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/the-kacang-puteh-man-the-paper-cone-at-the-cinema-door.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/the-kacang-puteh-man-the-paper-cone-at-the-cinema-door-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo
