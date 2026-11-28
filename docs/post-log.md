@@ -4,6 +4,12 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## The Kacang Puteh Man: The Paper Cone at the Cinema Door
+
+First posted 2026-11-28 · `2026-11-28-the-kacang-puteh-man-the-paper-cone-at-the-cinema-door.md`
+
+- 2026-11-29: Published URLs wired in; run artifacts (`c6941b2`)
+
 ## The Padang and the Cricket Club: The Field That Was Ordered to Stay Empty
 
 First posted 2026-11-28 · `2026-11-28-the-padang-and-the-cricket-club-the-field-that-was-ordered-to-stay-empty.md`
