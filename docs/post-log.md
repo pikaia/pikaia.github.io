@@ -4,6 +4,12 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Clifford Pier: The Red Lantern Pier
+
+First posted 2026-11-29 · `2026-11-29-clifford-pier-the-red-lantern-pier.md`
+
+- 2026-11-30: Published URLs wired in; run artifacts (`0583612`)
+
 ## The Three 'Worlds': Singapore's Vanished Amusement Parks
 
 First posted 2026-11-29 · `2026-11-29-the-three-worlds-singapores-vanished-amusement-parks.md`
