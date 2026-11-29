@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/the-three-worlds-singapores-vanished-amusement-parks.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio ==="
+  cmd=(python scripts/build_short_audio.py the-three-worlds-singapores-vanished-amusement-parks 1,12,16,20,26,43,48,57,73,78,82,85)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/the-three-worlds-singapores-vanished-amusement-parks.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/the-three-worlds-singapores-vanished-amusement-parks-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo
