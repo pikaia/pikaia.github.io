@@ -1,7 +1,7 @@
 """Short config for the Clifford Pier post - a synopsis re-cut.
 
 Built with: python scripts/build_short_audio.py clifford-pier-the-red-lantern-pier 2,4,7,16,18,28,32,38,41,46,51,54
-(12 sentences, 164.35s - under the 3-minute
+(12 sentences, 164.30s - under the 3-minute
 Shorts ceiling with margin, and well over TikTok's
 1-minute floor.)
 
@@ -67,7 +67,7 @@ _LB = {"type": "letterbox", "zoom": [1.0, 1.03, 1.06], "pan": [(0.5, 0.5)] * 3, 
 
 SLIDES = [
     {"img": "JOHNQUAY", **_LB, "title": "The landing steps, Collyer Quay"},  # 0  (s2) (14.38s)
-    {"img": "STEPS05", **_LB, "title": "The red lamp harbour"},  # 1  (s4) (14.45s)
+    {"img": "STEPS05", **_LB, "title": "The red lamp harbour"},  # 1  (s4) (14.40s)
     {"img": "JOHNSTON", **_LB, "title": "Johnston's Pier, 1856"},  # 2  (s7) (13.03s)
     {"img": "NEWPIER", **_LB, "title": "Clifford Pier opens, 1933"},  # 3  (s16) (13.93s)
     {"img": "FACADE05", **_LB, "title": "A boycott over a name"},  # 4  (s18) (16.40s)
@@ -81,12 +81,12 @@ SLIDES = [
 ]
 
 SCHEDULE = [
-    (0.000, 0), (14.375, 1), (28.825, 2),
-    (41.850, 3), (55.775, 4), (72.175, 5),
-    (94.700, 6), (110.025, 7), (115.275, 8),
-    (130.000, 9), (143.825, 10), (156.175, 11)
+    (0.000, 0), (14.375, 1), (28.775, 2),
+    (41.800, 3), (55.725, 4), (72.125, 5),
+    (94.650, 6), (109.975, 7), (115.225, 8),
+    (129.950, 9), (143.775, 10), (156.125, 11)
 ]
-TOTAL_DURATION = 164.350
+TOTAL_DURATION = 164.300
 TIMING_JSON = "audio/clifford-pier-the-red-lantern-pier-short.timing.json"
 
 BURN_CAPTIONS = True
