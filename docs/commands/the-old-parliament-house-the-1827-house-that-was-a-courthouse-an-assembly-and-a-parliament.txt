@@ -4,14 +4,14 @@
 } 2>&1 | tee -a logs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.log
 
 { echo; date; echo "=== 1.1 Generate narration audio (dry run) ==="
-  cmd=(python scripts/generate_narration.py _posts/2026-11-30-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md audio/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.mp3 --dry-run)
+  cmd=(python scripts/generate_narration.py _posts/2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md audio/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.mp3 --dry-run)
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
   echo
 } 2>&1 | tee -a logs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.log
 
 { echo; date; echo "=== 1.2 Generate narration audio ==="
-  cmd=(python scripts/generate_narration.py _posts/2026-11-30-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md audio/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.mp3 --clone openvoice)
+  cmd=(python scripts/generate_narration.py _posts/2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md audio/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.mp3 --clone openvoice)
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
   echo
@@ -40,7 +40,7 @@
 
 
 { echo; date; echo "=== 2. Insert the Listen widget ==="
-  cmd=(python scripts/insert_listen_widget.py _posts/2026-11-30-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament)
+  cmd=(python scripts/insert_listen_widget.py _posts/2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament)
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
   echo
@@ -59,7 +59,7 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 } 2>&1 | tee -a logs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.log
 
 { echo; date; echo "=== 4. Author the Watch widget ==="
-  cmd=(python scripts/build_watch_widget.py _posts/2026-11-30-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md scripts/video-configs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.py)
+  cmd=(python scripts/build_watch_widget.py _posts/2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md scripts/video-configs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.py)
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
   echo
@@ -165,7 +165,7 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 
 { echo; date; echo "=== 9. Stage the YouTube upload text file ==="
   cmd=(python scripts/stage_youtube_text.py
-      _posts/2026-11-30-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md
+      _posts/2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md
       scripts/video-configs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.py
       scripts/video-configs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament-short.py
       )
@@ -207,7 +207,7 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 ================================================================================================================================
 
 { echo; date; echo "=== 11. Wire the published URLs into the post ==="
-  cmd=(python scripts/build_watch_widget.py _posts/2026-11-30-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md scripts/video-configs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.py 
+  cmd=(python scripts/build_watch_widget.py _posts/2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md scripts/video-configs/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.py 
   --youtube-url https://youtu.be/...
   --shorts-url https://youtube.com/shorts/...
    --tiktok-url https://www.tiktok.com/@lesserknownsingapore/video/...

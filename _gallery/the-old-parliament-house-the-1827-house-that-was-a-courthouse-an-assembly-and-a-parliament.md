@@ -1,7 +1,7 @@
 ---
 layout: gallery
 title: "More Photos: The Old Parliament House, The 1827 House That Was a Courthouse, an Assembly and a Parliament"
-post_url: /2026/11/30/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament/
+post_url: /2026/11/29/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament/
 post_title: "The Old Parliament House: The 1827 House That Was a Courthouse, an Assembly and a Parliament"
 ---
 
