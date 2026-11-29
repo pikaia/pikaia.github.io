@@ -66,3 +66,9 @@ The parks themselves are gone, but their streets, their sites and their one surv
 ![Aerial view over Kallang, with the National Stadium and the basin](https://upload.wikimedia.org/wikipedia/commons/4/46/Ariel_View_of_Kallang_202411.jpg)
 
 *Kallang from the air in 2024 — the district that held Happy World, Wonderland and Kallang Park, and then the stadiums that replaced them. (Fanz226, CC BY-SA 4.0, via Wikimedia Commons; photographed 2024)*
+
+### The National Stadium from the Kallang Basin, 2015
+
+![The National Stadium seen across the Kallang Basin](https://upload.wikimedia.org/wikipedia/commons/b/b0/National_Stadium%2C_Singapore%2C_17_May_2015.jpg)
+
+*The National Stadium across the Kallang Basin in 2015 — the stadium district that rose where Kallang Park and Wonderland had entertained the generation before it. (Eugene Lim, CC0, via Wikimedia Commons; photographed 2015)*

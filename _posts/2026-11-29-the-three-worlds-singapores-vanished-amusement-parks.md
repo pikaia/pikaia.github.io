@@ -128,5 +128,6 @@ And Kallang had one more park in it. Wonderland opened in 1969 on reclaimed land
 - Image: [Geylang Road by Night, 2008 (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Geylang-Road-By-Night-2008.jpg)
 - Image: [Former Kallang Airport terminal, 2006 (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Former_People%27s_Association_headquarters_at_old_Kallang_Airport,_Singapore.jpg)
 - Image: [Aerial View of Kallang, 2024 (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:Ariel_View_of_Kallang_202411.jpg)
+- Image: [National Stadium, Singapore, 2015 (Wikimedia Commons)](https://commons.wikimedia.org/wiki/File:National_Stadium,_Singapore,_17_May_2015.jpg)
 
 [← Back to all posts](/)
