@@ -4,6 +4,12 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Lazarus Island: The Quiet Southern Island
+
+First posted 2026-11-28 · `2026-11-28-lazarus-island-the-quiet-southern-island.md`
+
+- No revisions yet.
+
 ## Pulau Hantu: The Ghost Island Divers Love
 
 First posted 2026-11-28 · `2026-11-28-pulau-hantu-the-ghost-island-divers-love.md`
