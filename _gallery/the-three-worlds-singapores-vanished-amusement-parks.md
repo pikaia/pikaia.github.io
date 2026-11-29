@@ -69,6 +69,6 @@ The parks themselves are gone, but their streets, their sites and their one surv
 
 ### The National Stadium from the Kallang Basin, 2015
 
-![The National Stadium seen across the Kallang Basin](https://upload.wikimedia.org/wikipedia/commons/b/b0/National_Stadium%2C_Singapore%2C_17_May_2015.jpg)
+![The National Stadium seen across the Kallang Basin](https://upload.wikimedia.org/wikipedia/commons/8/87/National_Stadium%2C_Singapore%2C_17_May_2015.jpg)
 
 *The National Stadium across the Kallang Basin in 2015 — the stadium district that rose where Kallang Park and Wonderland had entertained the generation before it. (Eugene Lim, CC0, via Wikimedia Commons; photographed 2015)*
