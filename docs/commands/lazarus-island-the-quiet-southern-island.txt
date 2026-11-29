@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/lazarus-island-the-quiet-southern-island.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio ==="
+  cmd=(python scripts/build_short_audio.py lazarus-island-the-quiet-southern-island 2,5,14,24,31,34,41,48,53,63,71)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/lazarus-island-the-quiet-southern-island.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/lazarus-island-the-quiet-southern-island-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo
@@ -208,9 +215,9 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 
 { echo; date; echo "=== 11. Wire the published URLs into the post ==="
   cmd=(python scripts/build_watch_widget.py _posts/2026-11-28-lazarus-island-the-quiet-southern-island.md scripts/video-configs/lazarus-island-the-quiet-southern-island.py 
-  --youtube-url https://youtu.be/...
-  --shorts-url https://youtube.com/shorts/...
-   --tiktok-url https://www.tiktok.com/@lesserknownsingapore/video/...
+  --youtube-url https://youtu.be/XN6LqL3f4uU
+  --shorts-url https://youtube.com/shorts/1XrwrvnOd3s
+   --tiktok-url https://www.tiktok.com/@lesserknownsingapore/video/7713377911868329247
   )
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
