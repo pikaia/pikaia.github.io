@@ -4,11 +4,18 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## The Three 'Worlds': Singapore's Vanished Amusement Parks
+
+First posted 2026-11-29 · `2026-11-29-the-three-worlds-singapores-vanished-amusement-parks.md`
+
+- 2026-11-29: Published URLs wired in; run artifacts (`a90ef5f`)
+- 2026-11-29: Add National Stadium photo to gallery (`9a16d0b`)
+
 ## Lazarus Island: The Quiet Southern Island
 
 First posted 2026-11-28 · `2026-11-28-lazarus-island-the-quiet-southern-island.md`
 
-- No revisions yet.
+- 2026-11-29: Published URLs wired in; run artifacts (`d343295`)
 
 ## Pulau Hantu: The Ghost Island Divers Love
 
