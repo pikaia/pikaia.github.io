@@ -2,7 +2,7 @@
 layout: post
 title: "The Old Parliament House: The 1827 House That Was a Courthouse, an Assembly and a Parliament"
 date: 2026-11-30 07:35:00 +0800
-last_modified_at: 2026-11-30 07:35:00 +0800
+last_modified_at: 2026-11-30 08:54:00 +0800
 categories: [history, places]
 image: https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Arts_House%2C_Singapore_%282023%29-L1003662.jpg
 ---
@@ -10,6 +10,45 @@ image: https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Arts_House%2C_Sin
 The white building at Empress Place, with the bronze elephant standing guard at its door, was built in 1827 as a rich merchant's private house. It never housed him. Before the paint was dry it had become a courthouse, and it went on to be, in turn, a supreme court, a legislative assembly and the Parliament of an independent nation — all three branches of government under one roof, though never at the same time. Today it is an arts centre, and concerts are held in the chamber where Singapore's first Parliament sat. It is the oldest government building in Singapore, and likely the oldest building of any kind still standing in the country.
 
 [← Back to all posts](/)
+
+<div id="listen-widget" role="button" tabindex="0" aria-label="Play audio narration of this post" style="display: inline-flex; flex-direction: column; align-items: center; cursor: pointer; gap: 0.2em; margin: 0.5em 0 1.5em 0; user-select: none;">
+  <span id="listen-icon" aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width: 2.4em; height: 2.4em; border-radius: 50%; border: 1px solid #888; font-size: 1.3em;">&#127911;</span>
+  <span style="font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.75;">Listen</span>
+  <audio id="listen-audio" preload="none" style="display: none;">
+    <source src="/audio/the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<script>
+(function () {
+  var widget = document.getElementById('listen-widget');
+  var icon = document.getElementById('listen-icon');
+  var audio = document.getElementById('listen-audio');
+
+  function setIcon(playing) {
+    icon.innerHTML = playing ? '&#10074;&#10074;' : '&#127911;';
+  }
+
+  function toggle() {
+    if (audio.paused) {
+      audio.play();
+    } else {
+      audio.pause();
+    }
+  }
+
+  widget.addEventListener('click', toggle);
+  widget.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggle();
+    }
+  });
+  audio.addEventListener('play', function () { setIcon(true); });
+  audio.addEventListener('pause', function () { setIcon(false); });
+  audio.addEventListener('ended', function () { setIcon(false); });
+})();
+</script>
 
 ![The Old Parliament House today](https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Arts_House%2C_Singapore_%282023%29-L1003662.jpg)
 
@@ -76,6 +115,12 @@ On 9 August 1965 Singapore separated from Malaysia and became independent. The L
 
 The chamber was small and intimate for a national parliament: a high coffered ceiling, Tuscan pilasters along the walls, dentil mouldings on the cornices, and the Strangers' Gallery above. Some of its seats still carry the castle emblem from the coat of arms of the Crown Colony years. In 1988 the chamber was renovated and stretched to 90 seats, but the house could not grow further without squeezing the members and spoiling the room, and by the early 1990s a new Parliament House had been approved.
 
+## The chamber on tape
+
+For most of its life, what was said in the chamber reached the public in print — in the Hansard — or in person, from the Strangers' Gallery. But the sittings were also being recorded. Audio tapes of proceedings survive in the National Archives from as early as 1956, and by the 1980s sittings were videotaped too. The recordings were a working record, not a broadcast: television showed only selected excerpts in the news, and the proceedings were not streamed live until 2021, by which time Parliament had long moved next door.
+
+The tapes' most famous hour came in September 1986, before the Committee of Privileges, which was hearing complaints that the opposition member J. B. Jeyaretnam had alleged executive interference in the judiciary. Lee Kuan Yew, giving evidence, cross-examined him from indexed videotapes of his speeches that year: "You cannot capture the mood, Mr Jeyaretnam, the tone, the voice, the accusation that they contain." When Jeyaretnam denied that he had demanded a second commission of inquiry, Lee replied, "Do you want me to replay the tape?" The tape was replayed, and it held Jeyaretnam's own voice: "I agree. Let us have another Commission, a proper Commission." The committee found against him and he was fined; within months he had lost his seat over a separate conviction.
+
 ## The walk next door
 
 The new Parliament House, at 1 Parliament Place, was completed in July 1999. On 6 September 1999 the end came as a procession: a special sitting began in the old chamber, and then the members walked from the old building to the new one, carrying with them the three objects that make a parliament a parliament — the Mace, the Table of the House, and the Speaker's Chair — and the sitting concluded in the new chamber. Some accounts date the new building's formal opening to 4 October that year; the walk itself, and the last sitting in the old room, belong to 6 September. The vacated building took the name it still wears, the Old Parliament House, and its street was renamed Old Parliament Lane.
@@ -108,6 +153,8 @@ The chamber is now The Chamber, a 150-seat room for concerts, recitals, film scr
 - [NLB Infopedia — Elephant statue](https://www.nlb.gov.sg/main/article-detail?cmsuuid=8b46c498-c753-4e04-8322-d77c8b094a18)
 - [NLB Infopedia — First Parliament of the Republic of Singapore convenes](https://www.nlb.gov.sg/main/article-detail?cmsuuid=459ad5bf-54c8-4405-8105-2893eef8375a)
 - [Hansard — Parliament sitting of 8 December 1965](https://sprs.parl.gov.sg/search/email/link/?id=004_19651208_S0005_T0015&fullContentFlag=true)
+- [First Report of the Committee of Privileges, Parl. 3 of 1987 — Minutes of Evidence (SPRS)](https://sprs.parl.gov.sg/selectcommittee/selectcommittee/download?id=271&type=report)
+- [MCI — Livestream of parliamentary proceedings to commence in January 2021](https://www.mddi.gov.sg/newsroom/mci-to-commence-livestream-of-parliamentary-proceedings-in-jan-2021)
 - [NLB Infopedia — Opening of The Arts House](https://www.nlb.gov.sg/main/article-detail?cmsuuid=39c23dc2-b6b6-416e-814b-ba558864bce5)
 - [NLB Infopedia — G. D. Coleman](https://www.nlb.gov.sg/main/article-detail?cmsuuid=8d5cc20f-840e-461a-8e15-d912458784aa)
 - [NLB Infopedia — The Legislative Council](https://www.nlb.gov.sg/main/article-detail?cmsuuid=d7e7e697-d041-4e82-aced-b49c65da1181)
