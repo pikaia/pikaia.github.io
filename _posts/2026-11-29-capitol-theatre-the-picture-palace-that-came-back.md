@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Capitol Theatre: The Picture Palace That Came Back"
-date: 2026-11-30 12:40:00 +0800
-last_modified_at: 2026-11-30 12:40:00 +0800
+date: 2026-11-30 12:25:00 +0800
+last_modified_at: 2026-11-30 12:25:00 +0800
 categories: [history, places]
 image: https://upload.wikimedia.org/wikipedia/commons/2/2d/Capitol_Theatre_Singapore_%282025%29_-_IMG_01.jpg
 ---
