@@ -22,11 +22,11 @@ Apply the same lens to new additions: if a quick Commons check looks promising, 
 
 
 - **Raffles Lighthouse: the light on Pulau Satumu** - Singapore's second-oldest lighthouse (lit 1855), on Pulau Satumu at the western entrance of the Singapore Strait; still an active aid to navigation, and the one Singapore lighthouse the public can occasionally visit on Maritime and Port Authority guided tours - unlike Pedra Branca, which is restricted. *(Images: verify at pick time.)*
-- **Pulau Sekudu** - the small granite island off Chek Jawa, visible at low tide; Malay folklore says a frog, a pig and an elephant, turned to stone mid-swim, became Pulau Sekudu, Pulau Ubin and the mainland; the frog island is the one piece of the story you can still walk towards across the flats.
 - **Bidadari: the cemetery that became a housing estate** - the burial ground at Upper Serangoon named for the bidadari (fairies) of the sultan's consort's istana by Alkaff Lake; Muslim, Christian, Hindu and Sinhalese sections side by side for a century, exhumed in the 2000s for the Bidadari estate, which kept the name and the lake garden.
 - **Bukit Brown: the cemetery the highway cut through** - Singapore's first Chinese municipal cemetery, opened in 1922, resting place of pioneers such as Ong Sam Leong; part of it was exhumed for the Lornie Highway (opened 2018) after volunteers documented thousands of its graves.
 - **Singapore and the chip industry** - Singapore's part in the semiconductor industry, from the early electronics push to today: the failed efforts, the surviving successes that lasted, and the current AI-focused efforts. (Queued by Chris 2026-11-30, after Pulau Sekudu.)
 
+- **Sungei Buloh Wetland Reserve** - Singapore's first wetland reserve, on the Johor Strait: prawn ponds and a kampong coast that became a gazetted nature reserve in 2002 and a stopover for migratory birds.
 ## People
 
 
