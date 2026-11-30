@@ -4,6 +4,13 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Capitol Theatre: The Picture Palace That Came Back
+
+First posted 2026-11-30 · `2026-11-29-capitol-theatre-the-picture-palace-that-came-back.md`
+
+- 2026-12-01: Published URLs wired in; run artifacts (`57b4b27`)
+- 2026-11-30: Correct front-matter time (`916fe3d`)
+
 ## The Old Parliament House: The 1827 House That Was a Courthouse, an Assembly and a Parliament
 
 First posted 2026-11-30 · `2026-11-29-the-old-parliament-house-the-1827-house-that-was-a-courthouse-an-assembly-and-a-parliament.md`
