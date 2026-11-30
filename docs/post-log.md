@@ -4,6 +4,13 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Pulau Sekudu: The Frog Island Nobody Can Visit
+
+First posted 2026-12-01 · `2026-11-30-pulau-sekudu-the-frog-island-nobody-can-visit.md`
+
+- 2026-12-01: Published URLs wired in; run artifacts (`8742ab1`)
+- 2026-12-01: Caption credits in house form (`4248eaf`)
+
 ## Capitol Theatre: The Picture Palace That Came Back
 
 First posted 2026-11-30 · `2026-11-29-capitol-theatre-the-picture-palace-that-came-back.md`
