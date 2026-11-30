@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/pulau-sekudu-the-frog-island-nobody-can-visit.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio ==="
+  cmd=(python scripts/build_short_audio.py pulau-sekudu-the-frog-island-nobody-can-visit 2,3,18,20,21,32,37,42,50,56,58,62,68,74,81)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/pulau-sekudu-the-frog-island-nobody-can-visit.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/pulau-sekudu-the-frog-island-nobody-can-visit-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo
