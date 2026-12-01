@@ -1,0 +1,145 @@
+UPLOAD NOTE (not part of any description): the narration is an AI clone of the author's voice. On YouTube, answer Yes to "Altered or synthetic content" for both the video and the Short; on TikTok, turn on the AI-generated content label.
+
+=== FULL VIDEO ===
+
+Title:
+Singapore and the Chip Industry: One Chip in Ten
+
+Description:
+One in ten of the world's chips is made in Singapore. The island has no silicon mines, no home-grown chip brand anyone can name, and no factory the public can point to on a map, yet the world's phones, cars and AI servers run partly on wafers cut in Woodlands, Pasir Ris and Tampines. This is the story of how that happened: a two-week promise in 1968, a national champion that rose to third in the world and was sold, a memory-chip bet that quietly changed sides, and a second act, in the age of artificial intelligence, that nobody planned in quite this form.
+
+Full story: https://da.gd/y2OQY
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
+
+Images (Wikimedia Commons, credited individually):
+- MARCOM SSMC, CC BY-SA 4.0, via Wikimedia Commons
+- Sengkang, Copyrighted free use, via Wikimedia Commons
+- Armin Kübelbeck, CC BY-SA 3.0, via Wikimedia Commons; photographed 2010
+- Don Christie, CC BY-SA 4.0, via Wikimedia Commons
+- Analogdesigner, CC BY-SA 4.0, via Wikimedia Commons; photographed 2018
+- Roy Zuo, CC BY-SA 4.0, via Wikimedia Commons; photographed 2014
+- Jacklee, CC BY-SA 3.0, via Wikimedia Commons; photographed 2011
+- Public domain, via Wikimedia Commons; photographed 2004
+- ArticCynda, CC0, via Wikimedia Commons; photographed 2017
+- STMicroelectronics, CC BY 3.0, via Wikimedia Commons
+- CC BY-SA 4.0, via Wikimedia Commons
+- Goldenvu, CC BY-SA 4.0, via Wikimedia Commons
+- Blameless, CC BY-SA 4.0, via Wikimedia Commons
+- Sei, CC BY-SA 4.0, via Wikimedia Commons; photographed 2014
+- Chainwit, CC BY 4.0, via Wikimedia Commons; photographed 2025
+- Fritzchens Fritz, CC0, via Wikimedia Commons
+- JudiciousGoat, CC BY-SA 4.0, via Wikimedia Commons
+- JudiciousGoat, CC BY-SA 4.0, via Wikimedia Commons; photographed 2025
+- Kok Leng Yeo, CC BY 2.0, via Wikimedia Commons; photographed 2009
+- Sengkang, Copyrighted free use, via Wikimedia Commons; photographed 2006
+
+Sources:
+- Texas Instruments in Singapore — NLB Infopedia
+- Surviving our independence, 1965–1970 (National Semiconductor's two weeks) — SG101
+- Silicon Island heritage project (Fairchild, HP, SGS) — NTU / National Heritage Board
+- Memories of Rollei Singapore — Docomomo Singapore
+- STMicroelectronics' Singapore site (first wafers, 1984) — STMicroelectronics
+- DPM Heng Swee Keat at STMicroelectronics' new fab opening, 2019 — Prime Minister's Office
+- Chartered Semiconductor — Wikipedia, citing company filings
+- Chartered reports loss as capacity utilization falls to 22% — EDN
+- Chartered outlines new strategy, plans fab closure — EDN, 12 Feb 2003
+- Abu Dhabi firm attempts $3.9 billion buyout of Chartered Semiconductor — FinanceAsia, 8 Sept 2009
+- Micron's acquisition of TI's memory operations (TECH stake) — SEC Form 8-K, 1998
+- SSMC joint venture and first silicon — TSMC press releases
+- Systems on Silicon Manufacturing — Wikipedia
+- JTC wafer fab parks — DigiTimes via Evertiq, Jul 2024
+- GlobalFoundries opens US$4 billion expansion facility in Singapore — EDB
+- The AI boom has made memory chips the star of the show (98% of Micron's NAND) — EDB
+- UMC unveils new fab expansion in Singapore — EDB
+- Soitec breaks ground on Singapore fab extension — EDB
+- Siltronic breaks ground for a new fab in Singapore — EDB
+- Micron breaks ground on US$7 billion HBM facility in Singapore — EDB
+- Micron marks first tool move-in at Singapore HBM advanced packaging facility — EDB
+- Micron breaks ground on advanced wafer fabrication facility in Singapore — Micron
+- Silicon Box launches advanced semiconductor packaging fab in Singapore — EDB
+- VSMC wafer fab groundbreaking and opening — NXP
+- Singapore launches national SG Semiconductor initiative — IN Electronics
+- Building tomorrow's growth in a more volatile world (one in ten chips) — EDB
+- SSMC lobby photograph — Wikimedia Commons
+- Jurong Industrial Estate signs, 1964 — Wikimedia Commons
+- Setron television — Wikimedia Commons
+- Rollei 35T Singapore back — Wikimedia Commons
+- STMicroelectronics cleanroom film still — Wikimedia Commons
+- Processed 200mm wafer — Wikimedia Commons
+- Jurong panorama, 2006 — Wikimedia Commons
+- Silicon Box plant, Tampines — Wikimedia Commons
+- NVIDIA TU104 GPU die — Wikimedia Commons
+- Silicon Box plant from the road — Wikimedia Commons
+- Toa Payoh Industrial Park — Wikimedia Commons
+- Jurong Island, 2011 — Wikimedia Commons
+- Singapore Science Park II — Wikimedia Commons
+- Singapore Science Park One — Wikimedia Commons
+- Fusionopolis, one-north — Wikimedia Commons
+- Semiconductor cleanroom — Wikimedia Commons
+- Wafers from 2 to 8 inches — Wikimedia Commons
+- Monocrystalline silicon ingot — Wikimedia Commons
+- Photoresist spin-coating — Wikimedia Commons
+- Fairchild uA741 die, 1969 — Wikimedia Commons
+
+----------------------------------------------------------------------
+
+=== SHORT ===
+
+Title:
+Singapore and the Chip Industry: One Chip in Ten #Shorts
+
+Description:
+One in ten of the world's chips is made in Singapore. The island has no silicon mines, no home-grown chip brand anyone can name, and no factory the public can point to on a map, yet the world's phones, cars and AI servers run partly on wafers cut in Woodlands, Pasir Ris and Tampines. This is the story of how that happened: a two-week promise in 1968, a national champion that rose to third in the world and was sold, a memory-chip bet that quietly changed sides, and a second act, in the age of artificial intelligence, that nobody planned in quite this form. #Shorts
+
+Full story: https://da.gd/y2OQY
+Full-length video: <paste the main video's URL here after uploading it>
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+
+Images (Wikimedia Commons):
+- MARCOM SSMC, CC BY-SA 4.0, via Wikimedia Commons
+- Analogdesigner, CC BY-SA 4.0, via Wikimedia Commons; photographed 2018
+- Blameless, CC BY-SA 4.0, via Wikimedia Commons
+- STMicroelectronics, CC BY 3.0, via Wikimedia Commons
+- Armin Kübelbeck, CC BY-SA 3.0, via Wikimedia Commons; photographed 2010
+- Sei, CC BY-SA 4.0, via Wikimedia Commons; photographed 2014
+- Jacklee, CC BY-SA 3.0, via Wikimedia Commons; photographed 2011
+- ArticCynda, CC0, via Wikimedia Commons; photographed 2017
+- Public domain, via Wikimedia Commons; photographed 2004
+- Goldenvu, CC BY-SA 4.0, via Wikimedia Commons
+- JudiciousGoat, CC BY-SA 4.0, via Wikimedia Commons
+- Sengkang, Copyrighted free use, via Wikimedia Commons
+- JudiciousGoat, CC BY-SA 4.0, via Wikimedia Commons; photographed 2025
+
+----------------------------------------------------------------------
+
+=== TIKTOK (upload the Short's file) ===
+
+Description:
+Singapore and the Chip Industry: One Chip in Ten
+
+One in ten of the world's chips is made in Singapore. The island has no silicon mines, no home-grown chip brand anyone can name, and no factory the public can point to on a map, yet the world's phones, cars and AI servers run partly on wafers cut in Woodlands, Pasir Ris and Tampines. This is the story of how that happened: a two-week promise in 1968, a national champion that rose to third in the world and was sold, a memory-chip bet that quietly changed sides, and a second act, in the age of artificial intelligence, that nobody planned in quite this form.
+
+Full story: link in bio
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
+
+Images (Wikimedia Commons):
+- MARCOM SSMC, CC BY-SA 4.0, via Wikimedia Commons
+- Analogdesigner, CC BY-SA 4.0, via Wikimedia Commons; photographed 2018
+- Blameless, CC BY-SA 4.0, via Wikimedia Commons
+- STMicroelectronics, CC BY 3.0, via Wikimedia Commons
+- Armin Kübelbeck, CC BY-SA 3.0, via Wikimedia Commons; photographed 2010
+- Sei, CC BY-SA 4.0, via Wikimedia Commons; photographed 2014
+- Jacklee, CC BY-SA 3.0, via Wikimedia Commons; photographed 2011
+- ArticCynda, CC0, via Wikimedia Commons; photographed 2017
+- Public domain, via Wikimedia Commons; photographed 2004
+- Goldenvu, CC BY-SA 4.0, via Wikimedia Commons
+- JudiciousGoat, CC BY-SA 4.0, via Wikimedia Commons
+- Sengkang, Copyrighted free use, via Wikimedia Commons
+- JudiciousGoat, CC BY-SA 4.0, via Wikimedia Commons; photographed 2025
+
+#Singapore #SingaporeHistory #LesserKnownSingapore #History #LearnOnTikTok

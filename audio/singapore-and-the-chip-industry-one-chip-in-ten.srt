@@ -1,0 +1,1053 @@
+﻿1
+00:00:00,080 --> 00:00:04,225
+Singapore and the Chip
+Industry: One Chip in Ten
+
+2
+00:00:04,225 --> 00:00:08,800
+One in ten of the world's
+chips is made in Singapore.
+
+3
+00:00:08,800 --> 00:00:12,895
+The island has no silicon
+mines, no home-grown chip brand
+
+4
+00:00:12,975 --> 00:00:16,923
+anyone can name, and no
+factory the public can point to
+
+5
+00:00:17,003 --> 00:00:21,097
+on a map, yet the world's
+phones, cars and AI servers run
+
+6
+00:00:21,177 --> 00:00:25,425
+partly on wafers cut in
+Woodlands, Pasir Ris and Tampines.
+
+7
+00:00:25,425 --> 00:00:30,062
+This is the story of how that
+happened: a two-week promise in 1968,
+
+8
+00:00:30,142 --> 00:00:32,949
+a national champion that rose to third in
+
+9
+00:00:33,029 --> 00:00:37,807
+the world and was sold, a memory-chip
+bet that quietly changed sides,
+
+10
+00:00:37,887 --> 00:00:41,749
+and a second act, in the age
+of artificial intelligence,
+
+11
+00:00:41,829 --> 00:00:44,575
+that nobody planned in quite this form.
+
+12
+00:00:44,575 --> 00:00:48,675
+Singapore's chip industry
+began with a deadline.
+
+13
+00:00:48,675 --> 00:00:51,809
+When National Semiconductor
+came looking in 1968,
+
+14
+00:00:51,889 --> 00:00:54,892
+it needed production
+running within two months;
+
+15
+00:00:54,972 --> 00:00:59,025
+the Economic Development Board
+marshalled the whole government,
+
+16
+00:00:59,105 --> 00:01:03,500
+and the company was in business
+here within two weeks of the visit.
+
+17
+00:01:03,500 --> 00:01:08,020
+Speed was the pitch, and it
+worked: Fairchild came soon after,
+
+18
+00:01:08,100 --> 00:01:12,625
+then Texas Instruments,
+Hewlett-Packard and General Electric.
+
+19
+00:01:12,625 --> 00:01:16,950
+Seven thousand jobs were
+created in just three years.
+
+20
+00:01:16,950 --> 00:01:20,303
+The EDB's wider courtship
+of foreign industry,
+
+21
+00:01:20,383 --> 00:01:23,588
+and the Jurong estate
+it played out against,
+
+22
+00:01:23,668 --> 00:01:27,325
+is told in Japan's Quiet
+Hand in Building Jurong.
+
+23
+00:01:27,325 --> 00:01:32,075
+Texas Instruments shows what the
+offer looked like in practice.
+
+24
+00:01:32,075 --> 00:01:37,708
+TI Singapore was incorporated on the 4th
+of December 1968 with pioneer status;
+
+25
+00:01:37,788 --> 00:01:41,590
+it decided in November, was
+in production by January,
+
+26
+00:01:41,670 --> 00:01:46,278
+and Finance Minister Goh Keng
+Swee officially opened its Kallang
+
+27
+00:01:46,358 --> 00:01:51,186
+Basin plant on the 4th of July 1969
+— a 6 million Singapore dollars
+
+28
+00:01:51,266 --> 00:01:56,100
+factory leased from Jurong Town
+Corporation, built in seven weeks.
+
+29
+00:01:56,100 --> 00:01:58,421
+At the time, TI was the largest
+
+30
+00:01:58,501 --> 00:02:01,600
+semiconductor manufacturer in the world.
+
+31
+00:02:01,600 --> 00:02:05,064
+Fairchild set up in Toa Payoh in 1969;
+
+32
+00:02:05,144 --> 00:02:10,007
+HP opened its first factory
+in April 1970 at Redhill,
+
+33
+00:02:10,087 --> 00:02:14,750
+making core memories, then
+diodes and calculators.
+
+34
+00:02:14,750 --> 00:02:19,787
+Italy's SGS, the ancestor of
+today's STMicroelectronics,
+
+35
+00:02:19,867 --> 00:02:22,700
+was among the first movers too.
+
+36
+00:02:22,700 --> 00:02:25,857
+What Singapore sold was
+not cheap labour alone —
+
+37
+00:02:25,937 --> 00:02:30,914
+Malaya and others could match that —
+but tax holidays, ready factory space,
+
+38
+00:02:30,994 --> 00:02:34,016
+political stability, and
+one agency that could
+
+39
+00:02:34,096 --> 00:02:38,075
+make the entire state move at
+the speed of a sales promise.
+
+40
+00:02:38,075 --> 00:02:39,454
+Through the 1970s,
+
+41
+00:02:39,534 --> 00:02:43,750
+Singapore's place in the
+industry was the workbench.
+
+42
+00:02:43,750 --> 00:02:47,915
+The island assembled, wired and
+tested other companies' chips —
+
+43
+00:02:47,995 --> 00:02:52,631
+vital employment, done largely by
+young women at benches in Toa Payoh,
+
+44
+00:02:52,711 --> 00:02:56,876
+Kallang and Redhill, but the
+lowest-value rung of the business,
+
+45
+00:02:56,956 --> 00:03:00,325
+and the easiest to move
+elsewhere when wages rose.
+
+46
+00:03:00,325 --> 00:03:04,195
+Electronics in the broader
+sense was already changing
+
+47
+00:03:04,275 --> 00:03:08,220
+what the island made: Setron's
+first locally assembled
+
+48
+00:03:08,300 --> 00:03:12,916
+television rolled off a line at
+Tanglin Halt in September 1965,
+
+49
+00:03:12,996 --> 00:03:15,972
+and by the early 1980s firms like Digital
+
+50
+00:03:16,052 --> 00:03:20,375
+Equipment and Seagate had
+joined the microelectronics hub.
+
+51
+00:03:20,375 --> 00:03:24,745
+The strategy, set against the
+protected car-assembly industry
+
+52
+00:03:24,825 --> 00:03:30,143
+that died in 1980, is the contrast at
+the heart of Assembled in Singapore:
+
+53
+00:03:30,223 --> 00:03:33,725
+export to the world, or
+be sheltered and perish.
+
+54
+00:03:33,725 --> 00:03:37,614
+The wage correction of 1979
+to 1981 — three years of
+
+55
+00:03:37,694 --> 00:03:42,498
+deliberate 20-per-cent guideline
+rises, meant to price Singapore
+
+56
+00:03:42,578 --> 00:03:45,780
+out of exactly this
+kind of low-wage work —
+
+57
+00:03:45,860 --> 00:03:51,050
+tightened the screw; its mechanics
+belong to the Lim Chong Yah post.
+
+58
+00:03:51,050 --> 00:03:52,674
+Assembly did not vanish,
+
+59
+00:03:52,754 --> 00:03:56,375
+but everyone understood it
+could not be the future.
+
+60
+00:03:56,375 --> 00:03:59,721
+The question was whether
+Singapore could climb to the
+
+61
+00:03:59,801 --> 00:04:03,550
+part of the industry where the
+wafers themselves are made.
+
+62
+00:04:03,550 --> 00:04:06,932
+The reason to climb was demonstrated,
+
+63
+00:04:07,012 --> 00:04:09,725
+in another industry, in 1981.
+
+64
+00:04:09,725 --> 00:04:14,798
+Rollei, the German camera maker,
+had moved production to Singapore
+
+65
+00:04:14,878 --> 00:04:18,624
+in 1971 for the same
+reasons the chip firms came:
+
+66
+00:04:18,704 --> 00:04:24,950
+European labour costs at home, and workers,
+factory sites and tax holidays here.
+
+67
+00:04:24,950 --> 00:04:28,568
+At its peak it employed 4,700 people
+
+68
+00:04:28,648 --> 00:04:31,445
+across five Singapore sites,
+
+69
+00:04:31,525 --> 00:04:36,250
+making Rollei 35 cameras
+and Rolleiflex SL35s.
+
+70
+00:04:36,250 --> 00:04:40,805
+In June 1981 the parent company
+in Braunschweig went bankrupt —
+
+71
+00:04:40,885 --> 00:04:45,440
+squeezed by Japanese competition,
+a strong Singapore dollar and
+
+72
+00:04:45,520 --> 00:04:50,450
+rising interest rates — and the
+Singapore operation closed with it.
+
+73
+00:04:50,450 --> 00:04:54,462
+More than 4,000 employees were
+retrenched, not because the
+
+74
+00:04:54,542 --> 00:04:58,775
+Singapore plants had failed,
+but because they were branches.
+
+75
+00:04:58,775 --> 00:05:02,950
+A branch can be switched off
+from the other side of the world.
+
+76
+00:05:02,950 --> 00:05:06,533
+The lesson the planners drew
+from Rollei was the one that
+
+77
+00:05:06,613 --> 00:05:10,132
+shaped the next thirty years:
+whatever Singapore hosted,
+
+78
+00:05:10,212 --> 00:05:13,796
+it had to be work the world
+could not casually relocate —
+
+79
+00:05:13,876 --> 00:05:17,025
+and, better still, work
+Singapore had a stake in.
+
+80
+00:05:17,025 --> 00:05:20,350
+The climb began at Ang Mo Kio.
+
+81
+00:05:20,350 --> 00:05:24,540
+SGS decided in 1981 to build
+a wafer fabrication plant —
+
+82
+00:05:24,620 --> 00:05:29,039
+a fab — in Singapore, trained
+Singapore engineers in Italy,
+
+83
+00:05:29,119 --> 00:05:31,936
+and produced its first wafers in 1984:
+
+84
+00:05:32,016 --> 00:05:38,722
+the first front-end wafer fab in Singapore,
+and, in the Prime Minister's Office's phrase,
+
+85
+00:05:38,802 --> 00:05:41,700
+Asia's first five-inch wafer facility.
+
+86
+00:05:41,700 --> 00:05:46,195
+The fab grew through six-inch
+and then 200-millimetre wafers,
+
+87
+00:05:46,275 --> 00:05:49,800
+and it is still running
+today, four decades on.
+
+88
+00:05:49,800 --> 00:05:52,950
+The state then placed its own bet.
+
+89
+00:05:52,950 --> 00:05:57,532
+Chartered Semiconductor
+Manufacturing was founded in 1987,
+
+90
+00:05:57,612 --> 00:06:03,159
+with Singapore Technologies — the
+state-linked engineering group later
+
+91
+00:06:03,239 --> 00:06:08,625
+folded under Temasek — behind it,
+and opened its first fab in 1989.
+
+92
+00:06:08,625 --> 00:06:12,436
+Chartered was the national
+champion model applied to chips:
+
+93
+00:06:12,516 --> 00:06:17,000
+Singapore would not merely host the
+industry, it would own a player.
+
+94
+00:06:17,000 --> 00:06:20,799
+A third venture bet on
+memory: TECH Semiconductor,
+
+95
+00:06:20,879 --> 00:06:25,299
+a DRAM fab joint venture between
+Texas Instruments, Canon,
+
+96
+00:06:25,379 --> 00:06:28,868
+Hewlett-Packard Singapore
+and EDB Investments,
+
+97
+00:06:28,948 --> 00:06:33,525
+making the memory chips every
+computer of the 1990s needed.
+
+98
+00:06:33,525 --> 00:06:37,041
+By the middle of that decade
+Singapore had assembly,
+
+99
+00:06:37,121 --> 00:06:40,845
+its first fabs, a national
+foundry and a memory plant —
+
+100
+00:06:40,925 --> 00:06:44,175
+the full ladder, climbed
+in under thirty years.
+
+101
+00:06:44,175 --> 00:06:46,975
+Chartered's rise was real.
+
+102
+00:06:46,975 --> 00:06:52,046
+Listed in New York and Singapore
+in 1999, allied first with Toshiba
+
+103
+00:06:52,126 --> 00:06:55,813
+and then with IBM to keep
+up with the technology,
+
+104
+00:06:55,893 --> 00:07:02,347
+it became the world's third-largest dedicated
+foundry, running six fabs in Singapore,
+
+105
+00:07:02,427 --> 00:07:06,425
+and shipped its first
+300-millimetre wafers in 2005.
+
+106
+00:07:06,425 --> 00:07:10,111
+But third place in the foundry
+race was the most expensive
+
+107
+00:07:10,191 --> 00:07:13,488
+seat in the industry: close
+enough to the leaders to
+
+108
+00:07:13,568 --> 00:07:17,075
+have to spend like them, too
+small to spread the cost.
+
+109
+00:07:17,075 --> 00:07:21,725
+When the dot-com crash came, it
+came for Chartered with both hands.
+
+110
+00:07:21,725 --> 00:07:26,604
+In the last quarter of 2001 its
+revenue was 76.1 million US dollars,
+
+111
+00:07:26,684 --> 00:07:31,198
+down 76 per cent from the peak
+a year earlier, and its fabs ran
+
+112
+00:07:31,278 --> 00:07:36,303
+at 22 per cent of capacity — the
+worst year in the industry's history,
+
+113
+00:07:36,383 --> 00:07:40,678
+in its chief executive's own
+words. (The island-wide figures
+
+114
+00:07:40,758 --> 00:07:45,425
+for that bust are told in When
+America Crashed, Singapore Sank.)
+
+115
+00:07:45,425 --> 00:07:48,475
+The recovery never quite arrived.
+
+116
+00:07:48,475 --> 00:07:54,166
+In February 2003 Chartered announced
+it would close its oldest fab,
+
+117
+00:07:54,246 --> 00:07:59,161
+the six-inch Fab 1, by March
+2004, with 500 jobs affected;
+
+118
+00:07:59,241 --> 00:08:03,375
+it was still losing money
+in the middle of 2009.
+
+119
+00:08:03,375 --> 00:08:07,711
+That September, Abu Dhabi's
+Advanced Technology Investment
+
+120
+00:08:07,791 --> 00:08:13,042
+Company offered 2.68 Singapore dollars
+a share for the whole company —
+
+121
+00:08:13,122 --> 00:08:16,773
+an equity value of 2.5
+billion Singapore dollars,
+
+122
+00:08:16,853 --> 00:08:21,650
+or 5.6 billion Singapore dollars
+including the debt it took on.
+
+123
+00:08:21,650 --> 00:08:25,681
+Temasek, which had backed
+Chartered since 1987 and
+
+124
+00:08:25,761 --> 00:08:30,200
+held about 62 per cent,
+undertook to support the sale.
+
+125
+00:08:30,200 --> 00:08:35,923
+By the end of 2009 Chartered had
+been folded into GlobalFoundries,
+
+126
+00:08:36,003 --> 00:08:40,400
+the foundry ATIC had built
+around AMD's factories.
+
+127
+00:08:40,400 --> 00:08:43,475
+Singapore had lost its champion.
+
+128
+00:08:43,475 --> 00:08:47,471
+What it had not lost was the
+fabs: all six kept running,
+
+129
+00:08:47,551 --> 00:08:50,025
+under new ownership, in Woodlands.
+
+130
+00:08:50,025 --> 00:08:54,650
+While the champion struggled, a
+quieter model was compounding.
+
+131
+00:08:54,650 --> 00:08:59,148
+In March 1999, Philips
+Semiconductors, Taiwan's TSMC and EDB
+
+132
+00:08:59,228 --> 00:09:04,412
+Investments agreed to build SSMC —
+Systems on Silicon Manufacturing —
+
+133
+00:09:04,492 --> 00:09:09,447
+in the Pasir Ris Wafer Fab Park:
+a 1.2 billion US dollars fab that
+
+134
+00:09:09,527 --> 00:09:14,406
+produced its first silicon in
+September 2000 and billed its first
+
+135
+00:09:14,486 --> 00:09:19,750
+customer seventeen months after
+groundbreaking, a record at the time.
+
+136
+00:09:19,750 --> 00:09:24,250
+Singapore owned a fifth of it
+and the land under all of it.
+
+137
+00:09:24,250 --> 00:09:29,300
+When Philips' successor NXP and
+TSMC bought out EDB's stake in 2006,
+
+138
+00:09:29,380 --> 00:09:32,845
+the fab did not miss a
+beat; it makes specialty
+
+139
+00:09:32,925 --> 00:09:36,542
+chips for cars and connected
+devices to this day,
+
+140
+00:09:36,622 --> 00:09:41,144
+and TSMC's presence in Singapore
+remains exactly this stake —
+
+141
+00:09:41,224 --> 00:09:45,750
+there is no TSMC-owned fab here,
+whatever the internet says.
+
+142
+00:09:45,750 --> 00:09:48,225
+The pattern generalised.
+
+143
+00:09:48,225 --> 00:09:52,201
+JTC gathered the industry
+into four wafer fab parks —
+
+144
+00:09:52,281 --> 00:09:55,798
+Woodlands, North Coast,
+Pasir Ris and Tampines,
+
+145
+00:09:55,878 --> 00:10:00,161
+374 hectares in all — and the
+state became the industry's
+
+146
+00:10:00,241 --> 00:10:04,450
+landlord and partner rather
+than the owner of one flag.
+
+147
+00:10:04,450 --> 00:10:08,214
+The memory bet changed
+sides inside the same model:
+
+148
+00:10:08,294 --> 00:10:15,224
+when Texas Instruments sold its memory business
+to Micron in 1998, TECH's fab passed with it,
+
+149
+00:10:15,304 --> 00:10:19,525
+and in time Micron converted
+it from DRAM to NAND flash.
+
+150
+00:10:19,525 --> 00:10:23,950
+Singapore makes no DRAM
+today; the plant never closed.
+
+151
+00:10:23,950 --> 00:10:27,600
+What lasted, lasted by being specific.
+
+152
+00:10:27,600 --> 00:10:31,181
+ST's Ang Mo Kio fab — the 1984 pioneer —
+
+153
+00:10:31,261 --> 00:10:35,209
+still runs, now ST's
+largest front-end site,
+
+154
+00:10:35,289 --> 00:10:38,950
+alongside its Toa Payoh test operations.
+
+155
+00:10:38,950 --> 00:10:43,447
+Micron's Singapore complex
+became its centre of excellence
+
+156
+00:10:43,527 --> 00:10:47,313
+for NAND flash: by the
+EDB's account, 98 per cent
+
+157
+00:10:47,393 --> 00:10:51,575
+of all Micron's NAND chips
+are produced in Singapore.
+
+158
+00:10:51,575 --> 00:10:56,175
+Taiwan's UMC has run a
+300-millimetre fab in Pasir
+
+159
+00:10:56,255 --> 00:11:00,855
+Ris since 2004 and unveiled
+a further 5 billion US
+
+160
+00:11:00,935 --> 00:11:06,096
+dollars expansion in April
+2025, at 22 and 28 nanometres
+
+161
+00:11:06,176 --> 00:11:10,950
+the most advanced foundry
+processes in the country.
+
+162
+00:11:10,950 --> 00:11:15,623
+France's Soitec makes
+silicon-on-insulator wafers in Pasir Ris;
+
+163
+00:11:15,703 --> 00:11:20,451
+Germany's Siltronic makes the raw
+wafers themselves in Tampines,
+
+164
+00:11:20,531 --> 00:11:23,775
+in what is now its
+largest production site.
+
+165
+00:11:23,775 --> 00:11:27,415
+Applied Materials, whose
+machines the fabs run on,
+
+166
+00:11:27,495 --> 00:11:30,025
+builds much of its equipment here.
+
+167
+00:11:30,025 --> 00:11:34,191
+Infineon, often listed among
+them, plays a different part:
+
+168
+00:11:34,271 --> 00:11:37,705
+its Kallang Way site is
+a regional headquarters,
+
+169
+00:11:37,785 --> 00:11:42,250
+design centre and test hub — it
+operates no fab in Singapore.
+
+170
+00:11:42,250 --> 00:11:45,427
+Nobody in this list chases the leading
+
+171
+00:11:45,507 --> 00:11:48,250
+edge against TSMC's home ground.
+
+172
+00:11:48,250 --> 00:11:52,112
+They make the specialty,
+memory, materials and equipment
+
+173
+00:11:52,192 --> 00:11:55,500
+layers that the leading
+edge cannot do without.
+
+174
+00:11:55,500 --> 00:12:00,175
+Artificial intelligence changed
+what the valuable layers are.
+
+175
+00:12:00,175 --> 00:12:03,748
+Training an AI model takes
+memory stacked impossibly
+
+176
+00:12:03,828 --> 00:12:08,595
+close to the processor, and chips
+assembled from specialised pieces —
+
+177
+00:12:08,675 --> 00:12:11,625
+chiplets — rather than one monolithic die.
+
+178
+00:12:11,625 --> 00:12:16,132
+Packaging, once the cheap end of
+the business Singapore started in,
+
+179
+00:12:16,212 --> 00:12:18,950
+became the bottleneck everyone pays for.
+
+180
+00:12:18,950 --> 00:12:24,326
+In January 2025 Micron broke ground
+beside its Singapore complex on
+
+181
+00:12:24,406 --> 00:12:29,783
+the country's first High Bandwidth
+Memory advanced packaging plant,
+
+182
+00:12:29,863 --> 00:12:35,076
+some 7 billion US dollars of
+investment; its first tools moved in
+
+183
+00:12:35,156 --> 00:12:40,450
+during November 2026, with initial
+output expected in early 2027.
+
+184
+00:12:40,450 --> 00:12:44,506
+A year later it broke ground
+again, on a 24 billion US
+
+185
+00:12:44,586 --> 00:12:48,795
+dollars wafer fab — Singapore's
+first double-storey fab,
+
+186
+00:12:48,875 --> 00:12:52,318
+stacking the cleanrooms
+because land, as ever,
+
+187
+00:12:52,398 --> 00:12:57,300
+is the constraint — to feed
+AI-driven demand for NAND from 2028.
+
+188
+00:12:57,300 --> 00:13:01,815
+The home-grown entry is Silicon
+Box, founded in Singapore
+
+189
+00:13:01,895 --> 00:13:05,522
+in 2021 by veterans of
+the packaging industry,
+
+190
+00:13:05,602 --> 00:13:10,600
+whose Tampines plant has packaged
+chiplets at panel level since
+
+191
+00:13:10,680 --> 00:13:15,275
+July 2023 and shipped its
+hundred-millionth unit in 2025.
+
+192
+00:13:15,275 --> 00:13:19,954
+In September 2026 a new
+foundry, VSMC — a joint venture
+
+193
+00:13:20,034 --> 00:13:24,539
+between Taiwan's Vanguard
+International Semiconductor
+
+194
+00:13:24,619 --> 00:13:30,423
+and NXP — opened its 10.5 billion
+Singapore dollars fab in Tampines,
+
+195
+00:13:30,503 --> 00:13:34,050
+with volume production due in early 2027.
+
+196
+00:13:34,050 --> 00:13:39,552
+And in September 2026 the government
+gave the whole sector a single banner,
+
+197
+00:13:39,632 --> 00:13:43,200
+SG Semiconductor, with
+some 800 million Singapore
+
+198
+00:13:43,280 --> 00:13:48,633
+dollars of research funding for 2026
+to 2030 aimed at advanced packaging,
+
+199
+00:13:48,713 --> 00:13:52,578
+silicon photonics, power
+electronics and chip design,
+
+200
+00:13:52,658 --> 00:13:56,975
+much of it through A*STAR's
+Institute of Microelectronics.
+
+201
+00:13:56,975 --> 00:13:59,844
+The AI boom's Singapore chapter is not
+
+202
+00:13:59,924 --> 00:14:02,950
+about designing the headline processor.
+
+203
+00:14:02,950 --> 00:14:06,100
+It is about owning the layers around it.
+
+204
+00:14:06,100 --> 00:14:10,452
+Count it up, in the EDB's current
+figures: one in ten of the
+
+205
+00:14:10,532 --> 00:14:15,106
+world's chips is produced in
+Singapore, along with one-fifth of
+
+206
+00:14:15,186 --> 00:14:19,613
+the world's semiconductor
+equipment; the industry contributes
+
+207
+00:14:19,693 --> 00:14:24,125
+about 6 per cent of GDP and
+employs more than 35,000 people.
+
+208
+00:14:24,125 --> 00:14:26,850
+Nine of the world's fifteen largest
+
+209
+00:14:26,930 --> 00:14:29,575
+semiconductor firms operate here.
+
+210
+00:14:29,575 --> 00:14:33,437
+None of the famous names on
+the chips is Singaporean,
+
+211
+00:14:33,517 --> 00:14:38,575
+and the one attempt to own such a
+name ended in a sale to Abu Dhabi.
+
+212
+00:14:38,575 --> 00:14:42,633
+What Singapore owns instead is
+the ground, the partnerships,
+
+213
+00:14:42,713 --> 00:14:48,013
+the skills and the stubborn specialisations
+— the fab that has run since 1984,
+
+214
+00:14:48,093 --> 00:14:52,014
+the memory plant that changed
+products instead of closing,
+
+215
+00:14:52,094 --> 00:14:56,025
+the packaging start-up that
+ships by the hundred million.
+
+216
+00:14:56,025 --> 00:14:59,122
+The champion was sold,
+the DRAM became NAND,
+
+217
+00:14:59,202 --> 00:15:04,321
+and the assembly benches are long
+gone — but one chip in ten still says,
+
+218
+00:15:04,401 --> 00:15:07,650
+in effect if not in
+print, made in Singapore.
