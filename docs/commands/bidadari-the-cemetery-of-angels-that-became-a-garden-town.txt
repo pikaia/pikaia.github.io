@@ -94,7 +94,7 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 } 2>&1 | tee -a logs/bidadari-the-cemetery-of-angels-that-became-a-garden-town.log
 
 { echo; date; echo "=== 7.0 Build the Short audio (pick: 0,2,4,14,17,23,27,33,36,37,42,44,48,50,52,55) ==="
-  cmd=(python scripts/build_short_audio.py audio/bidadari-the-cemetery-of-angels-that-became-a-garden-town.timing.json audio/bidadari-the-cemetery-of-angels-that-became-a-garden-town.mp3 0,2,4,14,17,23,27,33,36,37,42,44,48,50,52,55 audio/bidadari-the-cemetery-of-angels-that-became-a-garden-town-short.mp3)
+  cmd=(python scripts/build_short_audio.py bidadari-the-cemetery-of-angels-that-became-a-garden-town 0,2,4,14,17,23,27,33,36,37,42,44,48,50,52,55)
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
   echo

@@ -1,5 +1,7 @@
 """Bidadari - Short (vertical) config. Pick [0, 2, 4, 14, 17, 23, 27, 33, 36, 37, 42, 44, 48, 50, 52, 55] (178.1s of the full narration)."""
 
+WIDTH, HEIGHT = 1080, 1920
+
 IMAGES = {
     'GATES': 'https://upload.wikimedia.org/wikipedia/commons/5/58/Gate_of_the_former_Bidadari_Cemetery%2C_Bidadari_Garden%2C_Singapore_-_20121008-02.jpg',
     'POSTCARD': 'https://upload.wikimedia.org/wikipedia/commons/6/6c/Gates_of_Bidadari_Cemetery.jpg',
@@ -73,4 +75,5 @@ SCHEDULE = [
 
 TOTAL_DURATION = 178.05
 TIMING_JSON = 'audio/bidadari-the-cemetery-of-angels-that-became-a-garden-town-short.timing.json'
+BURN_CAPTIONS = True
 AVATAR = {"ranges": [(0, 30), (-30, None)], "motion": True}
