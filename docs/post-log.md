@@ -4,6 +4,12 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Singapore and the Chip Industry: One Chip in Ten
+
+First posted 2026-12-01 · `2026-11-30-singapore-and-the-chip-industry-one-chip-in-ten.md`
+
+- 2026-12-01: Published URLs wired in; run artifacts (`5a040c1`)
+
 ## Pulau Sekudu: The Frog Island Nobody Can Visit
 
 First posted 2026-12-01 · `2026-11-30-pulau-sekudu-the-frog-island-nobody-can-visit.md`
