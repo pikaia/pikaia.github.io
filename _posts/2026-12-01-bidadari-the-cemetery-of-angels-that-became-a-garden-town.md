@@ -7,6 +7,47 @@ categories: [history, places]
 image: https://upload.wikimedia.org/wikipedia/commons/5/58/Gate_of_the_former_Bidadari_Cemetery%2C_Bidadari_Garden%2C_Singapore_-_20121008-02.jpg
 ---
 
+[← Back to all posts](/)
+
+<div id="listen-widget" role="button" tabindex="0" aria-label="Play audio narration of this post" style="display: inline-flex; flex-direction: column; align-items: center; cursor: pointer; gap: 0.2em; margin: 0.5em 0 1.5em 0; user-select: none;">
+  <span id="listen-icon" aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width: 2.4em; height: 2.4em; border-radius: 50%; border: 1px solid #888; font-size: 1.3em;">&#127911;</span>
+  <span style="font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.75;">Listen</span>
+  <audio id="listen-audio" preload="none" style="display: none;">
+    <source src="/audio/bidadari-the-cemetery-of-angels-that-became-a-garden-town.mp3" type="audio/mpeg">
+  </audio>
+</div>
+
+<script>
+(function () {
+  var widget = document.getElementById('listen-widget');
+  var icon = document.getElementById('listen-icon');
+  var audio = document.getElementById('listen-audio');
+
+  function setIcon(playing) {
+    icon.innerHTML = playing ? '&#10074;&#10074;' : '&#127911;';
+  }
+
+  function toggle() {
+    if (audio.paused) {
+      audio.play();
+    } else {
+      audio.pause();
+    }
+  }
+
+  widget.addEventListener('click', toggle);
+  widget.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggle();
+    }
+  });
+  audio.addEventListener('play', function () { setIcon(true); });
+  audio.addEventListener('pause', function () { setIcon(false); });
+  audio.addEventListener('ended', function () { setIcon(false); });
+})();
+</script>
+
 For most of the twentieth century, to be buried at Bidadari was simply what happened when a Singaporean died. The cemetery at the foot of Mount Vernon, between Bartley Road and Upper Serangoon Road, held the city's dead of four faiths for sixty-five years — by the Heritage Board's count, about 147,000 of them. Today the graves are gone, and in their place stands a housing estate whose brochures promise "a community in a garden", around a park with a lake. The angels gave the place its name; the city gave it three lives.
 
 ![The gates of Bidadari Cemetery kept at the Memorial Garden on Mount Vernon](https://upload.wikimedia.org/wikipedia/commons/5/58/Gate_of_the_former_Bidadari_Cemetery%2C_Bidadari_Garden%2C_Singapore_-_20121008-02.jpg)
@@ -101,3 +142,5 @@ Singapore names a town for its angels and builds it where its dead lay for sixty
 - Bidadari Park and Alkaff Lake factsheets — HDB, NParks, PUB and NHB, 3 September 2024
 - The Bidadari Estate — Urban Redevelopment Authority
 - Bidadari estate completion annex — Housing and Development Board, January 2026
+
+[← Back to all posts](/)
