@@ -4,6 +4,13 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Bidadari: The Cemetery of Angels That Became a Garden Town
+
+First posted 2026-12-01 · `2026-12-01-bidadari-the-cemetery-of-angels-that-became-a-garden-town.md`
+
+- 2026-12-02: Restore intro-first order (`30ecad8`)
+- 2026-12-02: Step 2 Listen widget; video configs (`18a5307`)
+
 ## Raffles Lighthouse: The Light on Pulau Satumu
 
 First posted 2026-12-01 · `2026-11-30-raffles-lighthouse-the-light-on-pulau-satumu.md`
