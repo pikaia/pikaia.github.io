@@ -27,7 +27,7 @@ CREDITS = {}
 
 THUMBNAIL = [
     {"img": 'MEMORIAL', "pan": (0.5, 0.5)},
-    {"img": 'PORTRAIT', "pan": (0.5, 0.5)},
+    {"img": 'PORTRAIT', "pan": (0.5, 0.32)},
     {"img": 'IMPRESSION', "pan": (0.5, 0.5)},
     {"img": 'RIVER', "pan": (0.5, 0.5)},
 ]
@@ -40,19 +40,19 @@ SLIDES = [
     # 2 (s2-3) (25.55s)
     {"img": 'MEMORIAL3', **{"type": "cover", "title": 'Not a soldier by trade', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 3 (s4-5) (12.05s)
-    {"img": 'PORTRAIT', **{"type": "cover", "title": 'He gave them nobody', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'PORTRAIT', **{"type": "cover", "title": 'He gave them nobody', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 4 (s6-8) (23.77s)
     {"img": 'MEMORIAL2', **{"type": "cover", "title": 'Not Lim Boon Keng', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 5 (s9-10) (24.75s)
-    {"img": 'FATHER', **{"type": "cover", "title": "The contractor's son", "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'FATHER', **{"type": "cover", "title": "The contractor's son", "zoom": [1.0, 1.06, 1.12], "pan": [[0.55, 0.24]]*3}},
     # 6 (s11) (7.12s)
-    {"img": 'FATHER', **{"type": "cover", "title": 'Xu Beihong painted him', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'FATHER', **{"type": "cover", "title": 'Xu Beihong painted him', "zoom": [1.12, 1.06, 1.0], "pan": [[0.55, 0.24]]*3}},
     # 7 (s12-13) (21.60s)
-    {"img": 'PORTRAIT', **{"type": "cover", "title": 'Raffles Institution, then Hong Kong', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'PORTRAIT', **{"type": "cover", "title": 'Raffles Institution, then Hong Kong', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 8 (s14-15) (24.65s)
-    {"img": 'PORTRAIT', **{"type": "cover", "title": 'The Hock Ann biscuit factory', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'PORTRAIT', **{"type": "cover", "title": 'The Hock Ann biscuit factory', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.32]]*3}},
     # 9 (s16) (20.12s)
-    {"img": 'PORTRAIT', **{"type": "cover", "title": 'A prominent young merchant', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'PORTRAIT', **{"type": "cover", "title": 'A prominent young merchant', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 10 (s17-18) (22.12s)
     {"img": 'RELIEF', **{"type": "cover", "title": 'The other life of Tan Choon Lim', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 11 (s19) (7.88s)
@@ -68,7 +68,7 @@ SLIDES = [
     # 16 (s25-26) (19.93s)
     {"img": 'TRAINING', **{"type": "cover", "title": 'A sampan out, 11 February 1942', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 17 (s27) (12.45s)
-    {"img": 'PORTRAIT', **{"type": "cover", "title": 'He left his wife behind', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'PORTRAIT', **{"type": "cover", "title": 'He left his wife behind', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 18 (s28-29) (25.05s)
     {"img": 'TRAINING', **{"type": "cover", "title": 'Force 136, Khadakvasla', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 19 (s30-31) (22.18s)
@@ -82,7 +82,7 @@ SLIDES = [
     # 23 (s36-38) (25.85s)
     {"img": 'BATU', **{"type": "cover", "title": 'Batu Gajah prison', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 24 (s39-40) (20.55s)
-    {"img": 'PORTRAIT', **{"type": "cover", "title": 'The same test as Elizabeth Choy', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'PORTRAIT', **{"type": "cover", "title": 'The same test as Elizabeth Choy', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.32]]*3}},
     # 25 (s41-43) (19.77s)
     {"img": 'BATU', **{"type": "cover", "title": 'He died naming nobody', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 26 (s44-45) (22.85s)
