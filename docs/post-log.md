@@ -4,10 +4,18 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Lim Bo Seng: The Biscuit Maker Who Became a Resistance Leader
+
+First posted 2026-12-02 · `2026-12-01-lim-bo-seng-the-biscuit-maker-who-became-a-resistance-leader.md`
+
+- 2026-12-02: Published URLs wired in; run artifacts (`8cadda5`)
+- 2026-12-02: Lim Bo Seng: Listen widget, video configs, step 7.0 (`0935d55`)
+
 ## Bidadari: The Cemetery of Angels That Became a Garden Town
 
 First posted 2026-12-01 · `2026-12-01-bidadari-the-cemetery-of-angels-that-became-a-garden-town.md`
 
+- 2026-12-02: Published URLs wired in; run artifacts (`f15a78b`)
 - 2026-12-02: Restore intro-first order (`30ecad8`)
 - 2026-12-02: Step 2 Listen widget; video configs (`18a5307`)
 
