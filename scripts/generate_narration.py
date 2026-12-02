@@ -125,6 +125,21 @@ PRONUNCIATION_OVERRIDES = {
     "Phutra": "fˈutɹɑ",           # "FOO-trah" (default "FUT-ruh")
     "Amoz": "ˈɑmɑz",              # "AH-moz" (default "AM-oz")
     "lidi": "lˈidi",              # "LEE-dee" (default "LID-ee")
+    # Ep5 (2026-12-01, S85) - derived forms, matched to their base words; NOT ear-verified yet.
+    "Maharan": "mˈɑhɑɹən",        # "MAH-har-an", matches Mahar (default had the "cat" vowel twice)
+    "Sarian": "sˈɑɹiən",          # "SAH-ree-an", matches Sari SAH-ree (default "SAIR-ee-an")
+    # Ep6 (2026-12-02, S86) - NOT ear-verified yet.
+    "Bos": "bˈɑs",                # Latin genus of wild cattle, "BOSS" (default "BOZE")
+    # Ep7 (2026-12-02, S87) - Seven's PROPOSED form, NOT ear-verified yet.
+    "Ja": "ʤˈɑ",                  # Ja the Mezop, "JAH" (default "YAH": misaki read J as the German y)
+    "Ja's": "ʤˈɑz",
+    "Ja’s": "ʤˈɑz",
+    # Ep9 (2026-12-02, S90) - derived form matched to settled Pellucidar; NOT ear-verified yet.
+    "Pellucidarians": "pəlˌusɪdˈɛɹiənz",  # "pel-LOO-si-DAIR-ee-anz" (default stressed PEL- like the old Pellucidar)
+    # Ep12 (2026-12-02, S94) - derived forms matched to settled Pellucidar and Amoz; NOT ear-verified yet.
+    "Pellucidarian": "pəlˌusɪdˈɛɹiən",   # singular of the S90 form
+    "Amozite": "ˈɑmɑzˌIt",               # "AH-moz-ite", matches Amoz AH-moz (default "AM-uh-zite")
+    "Amozites": "ˈɑmɑzˌIts",
     # Force Z post (2026-11-02) - proposed by Seven pre-1.1, deployed on Chris's go-ahead; NOT ear-verified yet.
     "Kuantan": "kuˈɑːntɑːn",          # "koo-AHN-tahn" - Malay, full vowels
     "Singora": "sɪŋˈɡɔːɹə",           # "sing-GOR-uh" - old name for Songkhla
