@@ -44,9 +44,9 @@ SLIDES = [
     # 4 (s6-8) (23.77s)
     {"img": 'MEMORIAL2', **{"type": "cover", "title": 'Not Lim Boon Keng', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 5 (s9-10) (24.75s)
-    {"img": 'FATHER', **{"type": "cover", "title": "The contractor's son", "zoom": [1.0, 1.06, 1.12], "pan": [[0.55, 0.24]]*3}},
+    {"img": 'FATHER', **{"type": "cover", "title": "The contractor's son", "zoom": [1.0, 1.06, 1.12], "pan": [[0.55, 0.05]]*3}},
     # 6 (s11) (7.12s)
-    {"img": 'FATHER', **{"type": "cover", "title": 'Xu Beihong painted him', "zoom": [1.12, 1.06, 1.0], "pan": [[0.55, 0.24]]*3}},
+    {"img": 'FATHER', **{"type": "cover", "title": 'Xu Beihong painted him', "zoom": [1.12, 1.06, 1.0], "pan": [[0.55, 0.05]]*3}},
     # 7 (s12-13) (21.60s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'Raffles Institution, then Hong Kong', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 8 (s14-15) (24.65s)
