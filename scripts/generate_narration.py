@@ -83,6 +83,48 @@ HTML_TAG_RE = re.compile(r"<(/?)(div|script|style|svg|audio|span|button|table|tr
 # truth, and the two are duplicated by design (keep them in sync by
 # hand, same as the route-walk animation data described in CLAUDE.md).
 PRONUNCIATION_OVERRIDES = {
+    # narrated-story-videos "Moxon's Master" (2026-11-19) - Chris's ruling via Seven S10.
+    "MOXON'S": "mˈɑksənz",   # all-caps title line was spelled out letter by letter
+    "Lewes": "lˈuɪs",        # G. H. Lewes, "LOO-iss" (espeak gave "Looz")
+    # narrated-story-videos "Flush of Gold" (2026-11-21, S29) - NOT ear-verified yet.
+    "Chauvet": "ʃOvˈA",       # Victor Chauvet, French "shoh-VAY" (espeak gave "SHOH-vit")
+    "Chauvet’s": "ʃOvˈAz",    # possessive (curly apostrophe, as in the text); the bare entry gave "shoh-VAY ess"
+    "Chauvet's": "ʃOvˈAz",
+    "Pee-lat": "pˈilæt",      # Dave's lead-dog, "PEE-lat" (guess; default stressed "pee-LAT")
+    "skookum": "skˈukəm",     # Chinook Jargon "SKOO-kum" (default had the "book" vowel)
+    "skookums": "skˈukəmz",
+    "dassent": "dˈæsənt",     # "DASS-ent" (default stressed the second syllable)
+    # narrated-story-videos "The Wit of Porportuk" (2026-11-24, S37) - NOT ear-verified yet.
+    "PORPORTUK": "pˈɔɹpɔɹtˌʌk",  # all-caps title line was spelled out letter by letter; same as the default "Porportuk"
+    "Mackenzies": "məkˈɛnziz",    # "the Mackenzies" (people of the river): default "MACK-en-zeez"; matches "Mackenzie"
+    # narrated-story-videos "At the Earth's Core" (2026-11-27, S44) - NOT ear-verified yet.
+    "Innes": "ˈɪnɪs",             # David Innes, "IN-iss" (default "inz", one syllable)
+    "Abner": "ˈæbnəɹ",            # Abner Perry, "AB-ner" (default stressed the second syllable)
+    "Calhoun": "kælhˈun",         # "kal-HOON" (default "KAL-hown")
+    "rhamphorhynchus": "ɹˌæmfəɹˈɪŋkəs",  # "ram-for-RINK-us" (default "RAM-for-hin-chus")
+    "douar": "dˈuɑɹ",             # Arab tent village, "DOO-ar" (default "dwahr")
+    # "At the Earth's Core" Ep4 (2026-12-01, S65). Pellucidar and Dian are SETTLED in
+    # Seven's pronunciation guide; the rest are Seven's PROPOSED forms, NOT ear-verified yet.
+    "Pellucidar": "pəlˈusɪdɑɹ",   # "pel-LOO-si-dar" (default stressed the first syllable)
+    "Pellucidar's": "pəlˈusɪdɑɹz",
+    "Pellucidar’s": "pəlˈusɪdɑɹz",
+    "Dian": "dˈiən",              # Dian the Beautiful, "DEE-an" (default "die-AN")
+    "Dian's": "dˈiənz",
+    "Dian’s": "dˈiənz",
+    "azdyryth": "ˈæzdˌIɹɪθ",      # sea-dyryth, "AZ-dy-rith", matching dyryth "DY-rith"
+    "azdyryths": "ˈæzdˌIɹɪθs",    #   (default "AZ-dir-ith")
+    "Hooja": "hˈuʤɑ",             # "HOO-jah" (default ended in a schwa)
+    "Hooja's": "hˈuʤɑz",
+    "Hooja’s": "hˈuʤɑz",
+    "Jubal": "ʤˈubæl",            # "JOO-bal" (default "JOO-bul")
+    "Dacor": "dˈAkɔɹ",            # "DAY-kor" (default "DACK-er")
+    "Mahar": "mˈɑhɑɹ",            # "MAH-har" (default had the "cat" vowel)
+    "Mahars": "mˈɑhɑɹz",
+    "Sagoth": "sˈAɡɑθ",           # "SAY-goth" (default "SAG-oth")
+    "Sagoths": "sˈAɡɑθs",
+    "Phutra": "fˈutɹɑ",           # "FOO-trah" (default "FUT-ruh")
+    "Amoz": "ˈɑmɑz",              # "AH-moz" (default "AM-oz")
+    "lidi": "lˈidi",              # "LEE-dee" (default "LID-ee")
     # Force Z post (2026-11-02) - proposed by Seven pre-1.1, deployed on Chris's go-ahead; NOT ear-verified yet.
     "Kuantan": "kuˈɑːntɑːn",          # "koo-AHN-tahn" - Malay, full vowels
     "Singora": "sɪŋˈɡɔːɹə",           # "sing-GOR-uh" - old name for Songkhla
