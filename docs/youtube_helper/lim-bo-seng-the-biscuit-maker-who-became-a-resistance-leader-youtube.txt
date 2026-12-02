@@ -1,0 +1,83 @@
+UPLOAD NOTE (not part of any description): the narration is an AI clone of the author's voice. On YouTube, answer Yes to "Altered or synthetic content" for both the video and the Short; on TikTok, turn on the AI-generated content label.
+
+=== FULL VIDEO ===
+
+Title:
+Lim Bo Seng: The Biscuit Maker Who Became a Resistance Leader
+
+Description:
+Singapore has exactly one structure raised to honour a single person's sacrifice in the Second World War: an octagonal pagoda in Esplanade Park, guarded by bronze lions, carrying its story in four languages. The man it remembers was not a soldier by trade. Lim Bo Seng (1909–1944) made biscuits and bricks, and when the war came he organised relief under a false name, put ten thousand men to work on the defences, escaped the falling city alone in a sampan — and then, a year later, came back by submarine to build a spy network in occupied Malaya. The Kempeitai caught him in the end. He died at Batu Gajah prison on the 29th of June 1944, thirty-five years old, and he gave them nobody.
+
+Full story: https://da.gd/o529f
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
+
+Images (Wikimedia Commons, credited individually):
+- Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons (3 photos)
+- Public domain, via Wikimedia Commons (4 photos)
+- Terence Ong, CC BY 2.5, via Wikimedia Commons
+- Slleong, CC0, via Wikimedia Commons
+- Australian War Memorial, Public domain, via Wikimedia Commons
+- Erwin Soo, CC BY 2.0, via Wikimedia Commons (2 photos)
+- Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons
+- Drew Tarvin, CC BY 2.0, via Wikimedia Commons
+- The Straits Times, Public domain, via Wikimedia Commons
+- 玄史生, CC BY-SA 3.0, via Wikimedia Commons
+- Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons
+
+Sources:
+- Lim Bo Seng — National Library Board, Infopedia
+- Force 136 — National Library Board, Infopedia
+- Lim Bo Seng — National Heritage Board, Roots
+- Monuments Focus: Lim Bo Seng Memorial — National Heritage Board, Roots MUSE
+- Esplanade Park Memorials — National Heritage Board, Roots
+- Hougang Heritage Trail — National Heritage Board (for the Hock Ann biscuit factory)
+- The Bukit Besi walkout — Yoji Akashi, Journal of Southeast Asian Studies, drawing on Chuang Hui Chuan's memoir
+
+----------------------------------------------------------------------
+
+=== SHORT ===
+
+Title:
+Lim Bo Seng: The Biscuit Maker Who Became a Resistance Leader #Shorts
+
+Description:
+Singapore has exactly one structure raised to honour a single person's sacrifice in the Second World War: an octagonal pagoda in Esplanade Park, guarded by bronze lions, carrying its story in four languages. The man it remembers was not a soldier by trade. Lim Bo Seng (1909–1944) made biscuits and bricks, and when the war came he organised relief under a false name, put ten thousand men to work on the defences, escaped the falling city alone in a sampan — and then, a year later, came back by submarine to build a spy network in occupied Malaya. The Kempeitai caught him in the end. He died at Batu Gajah prison on the 29th of June 1944, thirty-five years old, and he gave them nobody. #Shorts
+
+Full story: https://da.gd/o529f
+Full-length video: <paste the main video's URL here after uploading it>
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+
+Images (Wikimedia Commons):
+- Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons (2 photos)
+- Public domain, via Wikimedia Commons (2 photos)
+- Slleong, CC0, via Wikimedia Commons
+- Erwin Soo, CC BY 2.0, via Wikimedia Commons
+- The Straits Times, Public domain, via Wikimedia Commons
+- Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons
+
+----------------------------------------------------------------------
+
+=== TIKTOK (upload the Short's file) ===
+
+Description:
+Lim Bo Seng: The Biscuit Maker Who Became a Resistance Leader
+
+Singapore has exactly one structure raised to honour a single person's sacrifice in the Second World War: an octagonal pagoda in Esplanade Park, guarded by bronze lions, carrying its story in four languages. The man it remembers was not a soldier by trade. Lim Bo Seng (1909–1944) made biscuits and bricks, and when the war came he organised relief under a false name, put ten thousand men to work on the defences, escaped the falling city alone in a sampan — and then, a year later, came back by submarine to build a spy network in occupied Malaya. The Kempeitai caught him in the end. He died at Batu Gajah prison on the 29th of June 1944, thirty-five years old, and he gave them nobody.
+
+Full story: link in bio
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
+
+Images (Wikimedia Commons):
+- Marcin Konsek, CC BY-SA 4.0, via Wikimedia Commons (2 photos)
+- Public domain, via Wikimedia Commons (2 photos)
+- Slleong, CC0, via Wikimedia Commons
+- Erwin Soo, CC BY 2.0, via Wikimedia Commons
+- The Straits Times, Public domain, via Wikimedia Commons
+- Bjoertvedt, CC BY-SA 4.0, via Wikimedia Commons
+
+#Singapore #SingaporeHistory #LesserKnownSingapore #History #LearnOnTikTok
