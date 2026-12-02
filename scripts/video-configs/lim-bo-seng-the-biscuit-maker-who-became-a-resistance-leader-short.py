@@ -27,7 +27,7 @@ CREDITS = {}
 
 THUMBNAIL = [
     {"img": 'MEMORIAL', "pan": (0.5, 0.5)},
-    {"img": 'PORTRAIT', "pan": (0.5, 0.5)},
+    {"img": 'PORTRAIT', "pan": (0.5, 0.32)},
     {"img": 'IMPRESSION', "pan": (0.5, 0.5)},
     {"img": 'RIVER', "pan": (0.5, 0.5)},
 ]
@@ -42,9 +42,9 @@ SLIDES = [
     # 3 (s2) (16.45s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'The Hock Ann biscuit factory', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 4 (s3) (16.07s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'Force 136 found him in India', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'Force 136 found him in India', "zoom": [1.12, 1.06, 1.0], "pan": [[0.62, 0.5]]*3}},
     # 5 (s4) (3.58s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'Operation Gustavus', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'Operation Gustavus', "zoom": [1.0, 1.06, 1.12], "pan": [[0.62, 0.5]]*3}},
     # 6 (s5) (11.35s)
     {"img": 'MEMORIAL2', **{"type": "cover", "title": 'The Blantan Agreement, 1944', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 7 (s6) (9.93s)

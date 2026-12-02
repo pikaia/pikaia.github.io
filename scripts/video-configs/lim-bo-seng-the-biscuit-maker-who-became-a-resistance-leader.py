@@ -62,17 +62,17 @@ SLIDES = [
     # 13 (s21-22) (18.73s)
     {"img": 'RELIEF', **{"type": "cover", "title": 'Relief shading into resistance', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 14 (s23) (4.08s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'The double life ended', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'The double life ended', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.42]]*3}},
     # 15 (s24) (26.27s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'Ten thousand men', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'Ten thousand men', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.42]]*3}},
     # 16 (s25-26) (19.93s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'A sampan out, 11 February 1942', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'A sampan out, 11 February 1942', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.42]]*3}},
     # 17 (s27) (12.45s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'He left his wife behind', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 18 (s28-29) (25.05s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'Force 136, Khadakvasla', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'Force 136, Khadakvasla', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.42]]*3}},
     # 19 (s30-31) (22.18s)
-    {"img": 'TRAINING', **{"type": "cover", "title": 'Chongqing, and Gustavus', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
+    {"img": 'TRAINING', **{"type": "cover", "title": 'Chongqing, and Gustavus', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.42]]*3}},
     # 20 (s32) (23.32s)
     {"img": 'MEMORIAL2', **{"type": "cover", "title": 'Back by submarine', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
     # 21 (s33-34) (23.90s)
