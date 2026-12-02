@@ -2533,7 +2533,7 @@ PRONUNCIATION_OVERRIDES = {
     "Pedra": "pˈɛdɹə",                   # "PED-ruh", Portuguese "stone".
     "Zetland": "zˈɛtlənd",               # "ZET-lund", the Masonic lodge.
     "Putih": "pˈuːti",                   # Malay "white" - "POO-tee".
-    "Puteh": "pˈuːteɪ",                  # Malaysian spelling - "POO-teh".
+    "Puteh": "pˈuːteɪ",  # Chris ruling 2026-11-28: "pu tay not pu tee" (ear-verified)
     "Dourado": "dʊɹˈɑːdoʊ",              # Portuguese ship name - "doo-RAH-doh".
     "quarrymen": "kwˈɒɹimən",            # "KWORR-ee-men".
     "Bintan": "bˈɪntɑn",                 # "BIN-tahn", the Riau island.
@@ -2730,7 +2730,7 @@ PRONUNCIATION_OVERRIDES = {
     "grandchildren": "ɡɹˈæntʃɪldɹən",  # plain English
     "great-grandchildren": "ɡɹˈeɪtɡɹˈæntʃɪldɹən",  # plain English
     "biculturalism": "baɪkˈʌltʃəɹəlɪzəm",  # plain English
-    "civilisations": "sˌɪvɪlaɪzˈeɪʃənz",  # British -s spelling
+    "civilisations": "sˌɪvɪlaɪzˈeɪʃənz",  # British -s spelling
     # Kopitiam two eggs post (2026-11-18) - 1.1 dry-run flags; standard Malay/Hokkien/name readings proposed by Seven, ear-verified by Chris 2026-11-18.
     "kaya": "kˈɑːjə",  # KAH-yah (Malay, phonetic)
     "Kaya": "kˈɑːjə",  # KAH-yah (Malay, phonetic)
@@ -2760,6 +2760,358 @@ PRONUNCIATION_OVERRIDES = {
     "Integra": "ɪntˈɛɡrə",
     "Toyota": "tɔɪˈoʊtə",
     "Altis": "ˈæltɪs",
+
+    # Pulau Bukom post (2026-11-19) - 1.1 dry-run flags; readings proposed by Seven, NOT ear-verified yet.
+    "southwest": "sˌaʊθˈwɛst",  # plain English compound
+    "Zoetwater-eiland": "zˈutvɑtərˈaɪlənd",  # Dutch 'Freshwater Island', anglicised
+    "rangkek": "rˈɑŋkɛk",  # Malay, phonetic (the cone shell)
+    "bukom": "bʊkˈɒm",  # boo-KOM - matches the settled 'Bukom' entry (Semakau post)
+    "hukum": "hˈukum",  # Malay, phonetic ('judgement')
+    "Giovanni": "dʒˌiːoʊˈvɑni",  # Italian name, English reading
+    "Gaggino": "ɡɑˈdʒinoʊ",  # gah-JEE-noh, Italian name
+    "Syme": "sˈaɪm",  # the agency house, rhymes with 'time'
+    "Chim": "tʃˈim",  # Lee Chim Tuan, anglicised
+    "rumah": "rˈumɑh",  # Malay, phonetic ('house')
+    "putih": "pˈuːteɪ",  # Chris ruling 2026-11-28: "pu tay not pu tee" (ear-verified)
+    "merah": "mˈɛrɑh",  # Malay, phonetic ('red')
+    "Mukasan": "mukˈɑsɑn",  # Malay/Javanese name
+    "Banyumas": "bɑnjˈumɑs",  # Javanese place name
+    "Ular": "ˈulɑr",  # Malay, phonetic ('snake')
+    "Laju": "lˈɑdʒu",  # Malay, phonetic (the ferry's name)
+    "Nathan": "nˈeɪθən",  # S. R. Nathan
+    "Juandi": "dʒuˈɑndi",  # Indonesian/Malay name
+    "Pungot": "pˈuŋɒt",  # court-reporting spelling (Straits Times/TODAY)
+    "Latif": "lɑˈtif",  # Malay/Arabic name
+    "Asri": "ˈɑsri",  # Chandra Asri, Indonesian company name
+    "Glencore": "ɡlˈɛnkɔːr",  # company name, GLEN-kor
+    "Sudong": "sˈudɒŋ",  # Malay island name, phonetic
+    "Tambakul": "tɑmbɑˈkul",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Sekijang": "səkˈidʒɑŋ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Bendera": "bɛndˈɛrɑ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "bendera": "bɛndˈɛrɑ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Pelepah": "pəlˈɛpɑ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Lazarus": "lˈæzərəs",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Ellis": "ˈɛlɪs",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Ellis's": "ˈɛlɪsɪz",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Izal": "ˈaɪzəl",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Haj": "hˈɑdʒ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Margaret": "mˈɑːrɡərət",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "beri-beri": "bˈɛriːbˈɛriː",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Wembley": "wˈɛmbliː",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Teong": "tˈiːɒŋ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Saravana": "sɑrɑˈvɑnɑ",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Devan": "dɛvˈɑn",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Coldstore": "kˈoʊldstɔːr",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "canework": "kˈeɪnwɜːrk",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Seringat": "sərˈiŋɑt",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "seabass": "sˈiːbæs",  # St John's Island post, 2026-11-20; NOT ear-verified yet
+    "Foshan": "fɒˈʃɑːn",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Gopeng": "ɡoʊpˈɛŋ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Kinta": "kˈɪntə",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Batang": "bɑtˈɑŋ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Wai": "wˈaɪ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Yien": "jˈiːn",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Moh": "mˈɔː",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Toi": "tˈɔɪ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Chang": "tʃˈɑːŋ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Eucliff": "jˈuːklɪf",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Euston": "jˈuːstən",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Sirmio": "sˈɜːmiːoʊ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Chee": "tʃˈiː",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Tsuen": "tʃˈuːn",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Shuen": "ʃˈuːn",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Rohto": "rˈəʊtəʊ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Richie": "rˈɪtʃiː",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Bak": "bˈɑːk",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Foong": "fˈʊŋ",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "verified": "vˈɛrɪfaɪd",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "busier": "bˈɪziːər",  # Eu Tong Sen post, 2026-11-22; NOT ear-verified yet
+    "Benchik": "bˈentʃik",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Boak": "bˈoːak",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Jiling": "ʤˈiːlɪŋ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sekak": "sˈekak",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Chawan": "tʃˈɑːwɑn",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Chawan's": "tʃˈɑːwɑnz",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "chawan": "tʃˈɑːwɑn",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Kecil": "kətʃˈiːl",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Keling": "kəlˈiːŋ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Kubang": "kubˈɑːŋ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Merlimau": "mərlimˈaʊ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Merlimau's": "mərlimˈaʊz",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Mesemut": "məsəmˈuːt",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Meskol": "mˈeskɒl",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Pesek": "pəsˈek",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Pesek's": "pəsˈeks",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sakra": "sˈɑːkrə",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sakra's": "sˈɑːkrəz",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sambulan": "sambulˈɑn",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Samulun": "samulˈun",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Seburus": "səburˈus",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Semulun": "səmulˈun",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sinbolan": "sinbolˈɑn",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Terumbu": "tərˈumbuː",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Nenak": "nˈenak",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Hamzah": "hˈɑːmzə",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Haughton": "hˈɔːtən",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "seraya": "səɹˈɑːjə",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "kajang": "kˈɑːʤɑŋ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "pau": "pˈaʊ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "mengesek": "məŋˈesek",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "biola": "biˈəʊlə",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "kera": "kˈerə",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "A*STAR": "eɪstˈɑːɹ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "DuPont": "dupˈɒnt",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sembcorp": "sˈemkɔːp",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Sumitomo": "sumitˈəʊməʊ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Tumbok": "tumbˈɒk",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Opih": "ˈɒpɪh",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Limau": "limˈaʊ",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Xifan": "ʃiːfˈɑn",  # Jurong Island post, 2026-11-24; NOT ear-verified yet
+    "Jubin": "dʒˈuːbɪn",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "jubin": "dʒˈuːbɪn",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Chioh-sua": "tʃˈiːɒk sˈuːɑː",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Balai": "bˈɑːlaɪ",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Kekek": "kˈɛkɛk",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Ketam": "kətˈɑːm",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Petai": "pətˈaɪ",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Aik": "ˈaɪk",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Heslop": "hˈɛslɒp",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Endut": "ˈɛndʊt",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Endun": "ˈɛndʊn",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Senin": "sənˈiːn",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Noordin": "nˈɔːdɪn",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Fo": "fˈɔː",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Kassim": "kˈɑːsɪm",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Ang": "ˈɑːŋ",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Kui": "kwˈiː",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Brandt": "brˈænt",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet
+    "Heiligtum": "hˈaɪlɪktʊm",  # Pulau Ubin post, 2026-11-25; NOT ear-verified yet,
+    "Hng": "hˈəŋ",
+    "Melkøya": "mˈɛlkɔɪə",
+    "Kitimat": "kˈɪtɪmæt",
+    "regasification": "riːɡˈæsɪfɪkˈeɪʃən",
+    "regasified": "riːɡˈæsɪfaɪd",
+    "regasifies": "riːɡˈæsɪfaɪz",
+    "Iswaran": "ˈɪswərən",
+    "Samsung": "sˈæmsʌŋ",
+    "Qatargas": "kˈɑːtɑːɡæs",
+    "Slal": "slˈɑːl",
+    "Kari": "kˈɑːriː",
+    "Elin": "ˈɛlɪn",
+    "FueLNG": "fjˈuːəl ˈɛl ˈɛn dʒˈiː",
+    "Bellina": "bˈɛliːnə",
+    "Hanwha": "hˈɑːnwɑː",
+    "Mackenzie": "məkˈɛnziː",
+    "Preece": "prˈiːs",
+    "Cardew": "kˈɑːdjuː",
+    "Gordon": "ɡˈɔːdən",
+    "Cheong": "tʃˈiːɒŋ",
+    "replanned": "riːplˈænd",
+    "Dennon": "dˈɛnən",
+    "Mandopop": "mˈændəʊpɒp",
+    "Mobil's": "mˈəʊbɪlz",
+    "Zaki": "zˈɑːkiː",
+    "Yamani": "jəˈmɑːniː",
+    "declassified": "diːklˈæsɪfaɪd",
+    "Ngiam": "nˈjɑːm",
+    "Amoco": "əmˈəʊkəʊ",
+    "Aramco": "ərˈæmkəʊ",
+    "Exxon": "ˈɛksɒn",
+    "majeure": "mɑːʒˈɜː",
+    "Reagan": "rˈeɪɡən",
+    "Reagan's": "rˈeɪɡənz",
+    "refuelled": "riːfjˈuːəld",
+    "Vivian": "vˈɪviːən",
+    "Balakrishnan": "bˌɑːləkrˈɪʃnən",
+    "dimmed": "dˈɪmd",
+    "airconditioning": "eəkəndˈɪʃənɪŋ",
+    "gunmen": "ɡˈʌnmɛn",
+    # Haw Par Villa (2026-11-27)
+    "Kwang": "kwˈɑːŋ",
+    "Sakyamuni": "ʃɑːkjəmˈuːniː",
+    "Kwek": "kwˈɛk",
+    "Sua": "sˈuːɑː",
+    "Hua": "hwˈɑː",
+    "Liu": "lˈjuː",
+    "Qinguang": "tʃˈɪŋɡwˈɑːŋ",
+    "conmen": "kˈɒnmɛn",
+    "Ltd": "lˈɪmɪtɪd",
+    "Ror": "rˈɔː",
+    "Woh": "wˈəʊ",
+    "Ethel": "ˈɛθəl",
+    "Mulvany": "mʌlvˈeɪniː",
+    "Leonard": "lˈɛnəd",
+    "Sime": "sˈiːm",
+    "Sumida": "sˈuːmɪdɑː",
+    "Haruzo": "hˈɑːruːzoʊ",
+    "retried": "riːtrˈaɪd",
+    "Siew": "sˈiːuː",
+    "Puthucheary": "pˈuːθʊtʃɪəriː",
+    "Zahari": "zɑːhˈɑːriː",
+    "POW": "pˈaʊ",
+    "angsana": "ɑːŋsˈɑːnə",
+    "Macartney's": "məkˈɑːtniz",
+    "Julien": "dʒˈuːliːən",
+    "Cahn's": "kˈɑːnz",
+    "Garfield": "ɡˈɑːfiːld",
+    "Woolner's": "wˈʊlnəz",
+    "Yamoto": "jˈɑːmətoʊ",
+    "Syonan-ko": "ʃˈoʊnɑːnkoʊ",
+    "Tonan": "tˈoʊnɑːn",
+    "tearoom": "tˈiːruːm",
+    "Tojo": "tˈoʊdʒoʊ",
+    "Hideki": "hˈɪdekiː",
+    "Seishiro": "sˈeɪʃɪroʊ",
+    "Itagaki": "ɪtɑːɡˈɑːkiː",
+    "Terauchi": "tˈɛrɑːuːtʃiː",
+    "XI": "ɪlˈɛvən",
+    "kacang": "kˈɑːtʃɑːŋ",
+    "Kacang": "kˈɑːtʃɑːŋ",
+    "kachang": "kˈɑːtʃɑːŋ",
+    "puteh": "pˈuːteɪ",  # Chris ruling 2026-11-28: "pu tay not pu tee" (ear-verified)
+    "kuda": "kˈuːdɑː",
+    "murukku": "mˈʊrʊkuː",
+    "nasi": "nˈɑːsiː",
+    "lemak": "lˈɛmɑːk",
+    "rojak": "rˈoʊdʒɑːk",
+    "pasar": "pˈɑːsɑːr",
+    "tuckshop": "tˈʌkʃɒp",
+    "tagline": "tˈæɡlaɪn",
+    "standalone": "stˈændəloʊn",
+    "titbits": "tˈɪtbɪts",
+    "multiplied": "mˈʌltɪplaɪd",
+    "Thanjavur": "tˈɑːndʒəvʊər",
+    "Nadu": "nˈɑːduː",
+    "Nagappan": "nˈɑːɡɑːpɑːn",
+    "Arumugam": "ɑːrˈuːmʊɡəm",
+    "Amirthaalangaaram": "əmɪrθɑːlɑːŋɡˈɑːrəm",
+    "Moorthy": "mˈʊrtiː",
+    "Moorthy's": "mˈʊrtiːz",
+    "Vasantha": "vəsˈɑːnθə",
+    "anemonefish": "əˈnɛməniːfɪʃ",
+    "logged": "lˈɒɡd",
+    "Jong": "dʒˈɒŋ",
+    "Salu": "sˈɑːluː",
+    # The Three Worlds (2026-11-29)
+    "ronggeng": "rˈɒŋɡɛŋ",
+    "Petain": "pətˈɑːn",
+    "Bajiao": "bˈɑːdʒiːaʊ",
+    "Wutai": "wˈuːtaɪ",
+    "Lau": "lˈaʊ",
+    "joget": "dʒˈɒɡɛt",
+    "Samad": "səmˈɑːd",
+    "Lantai": "lˈɑːntaɪ",
+    "getai": "ɡˈətaɪ",
+    "Terang": "tərˈɑːŋ",
+    "Bulan": "bˈuːlɑːn",
+    "Thunderface": "θˈʌndərfeɪs",
+    "Frankie": "frˈæŋkiː",
+    "Yung": "jˈʊŋ",
+    "Yuen": "jˈuːən",
+    "Taylor": "tˈeɪlər",
+    "Kuok": "kwˈɒk",
+    "Datoh": "dˈɑːtoʊ",
+    "Segai": "sˈɛɡaɪ",
+    "Ovaltine": "ˈoʊvəltiːn",
+    "shijie": "ʃˈiːdʒɛ",
+    "Xin": "ʃˈiːn",
+    "Fanhua": "fˈɑːnhwɑː",
+    "sekijang": "səkˈidʒɑŋ",
+    "pelepah": "pəlˈɛpɑ",
+    "Cikgu": "tʃˈiːkɡuː",
+    "Jalil": "dʒəlˈiːl",
+    "Jaafar": "dʒˈɑːfɑːr",
+    "Minggu": "mˈiːŋɡuː",
+    "waterbiking": "wˈɔːtərbaɪkɪŋ",
+    "lampu": "lˈɑːmpuː",
+    "ang": "ˈɑŋ",
+    "teng": "tˈɛŋ",
+    "beh": "bˈɛː",
+    "tau": "tˈaʊ",
+    "Laurie": "lˈɔːriː",
+    "Johnston": "dʒˈɒnstən",
+    "Chulalongkorn": "tʃʊlˈɑːlɔːŋkɔːn",
+    "koleh": "kˈoːlɛ",
+    "Png": "pˈɜːŋ",
+    "dives": "dˈaɪvz",
+    "Dromgold": "drˈɒmɡoʊld",
+    "Neo-Palladian": "nˈiːoʊpəlˈeɪdiːən",
+    "Hancock": "hˈæŋkɒk",
+    "theatrette": "θˈiːətrˈɛt",
+    "assemblymen": "əsˈɛmblimˈɛn",
+    "Jeyaretnam": "dʒˈeɪərˈɛtnəm",
+    "Jeyaretnam's": "dʒˈeɪərˈɛtnəmz",
+    "Mirza": "mˈɪərzə",
+    "Shirazee": "ʃɪrˈɑːziː",
+    "Rio": "rˈiːoʊ",
+    "Rita": "rˈiːtə",
+    "Tivoli": "tˈɪvəliː",
+    "Marcus": "mˈɑːrkəs",
+    "Kartar": "kˈɑːrtɑːr",
+    "Chao": "tʃˈaʊ",
+    "Sa": "sˈɑː",
+    "Kurt": "kˈɜːrt",
+    "Russell": "rˈʌsəl",
+    "Chesham": "tʃˈɛʃəm",
+    "Meier": "mˈaɪər",
+    "Kempinski": "kɛmpˈɪnskiː",
+    "folktales": "fˈoʊkteɪlz",
+    "katak": "kˈɑːtɑk",
+    "kodok": "kˈodok",
+    "Kodok": "kˈodok",
+    "Sekodok": "səkˈodok",
+    "Gajah": "ɡˈɑːdʒɑː",
+    "Jejawi": "dʒədʒˈɑːwiː",
+    "Fairchild": "fˈeərtʃaɪld",
+    "Hewlett-Packard": "hjˈuːlɪtpˈækɑːrd",
+    "STMicroelectronics": "ˈɛs tˈiː mˌaɪkroʊɪlɛktrˈɒnɪks",
+    "Redhill": "rˈɛdhɪl",
+    "Setron's": "sˈɛtrɒnz",
+    "Seagate": "sˈiːɡeɪt",
+    "Rollei": "rˈɒlaɪ",
+    "Rolleiflex": "rˈɒlɪflɛks",
+    "Kio": "kˈiːoʊ",
+    "Toshiba": "təʃˈiːbə",
+    "Soitec": "sˈɔɪtɛk",
+    "Siltronic": "sɪltrˈɒnɪk",
+    "Infineon": "ɪnfˈɪniːɒn",
+    "cleanrooms": "klˈiːnruːmz",
+    "TI": "tˈiː ˈaɪ",
+    "Satumu": "sɑːtˈuːmuː",
+    "Nan'an": "nɑːnˈɑːn",
+    "Loh": "lˈɔː",
+    "Beihong": "bˈeɪhˈɒŋ",
+    "Chuang": "tʃwˈɑːŋ",
+    "Neo": "nˈiːoʊ",
+    "Khadakvasla": "kədˈɑːkvˈɑːslə",
+    "Gustavus": "ɡʌstˈɑːvəs",
+    "Pangkor": "pˈɑːŋkɔː",
+    "Segari": "səɡˈɑːriː",
+    "Lumut": "lˈuːmʊt",
+    "Tapah": "tˈɑːpɑː",
+    "Blantan": "blˈɑːntɑːn",
+    "Loewen": "lˈəʊən",
+    "Satumu's": "sɑːtˈuːmuːz",
+    "Bennett": "bˈɛnɪt",
+    "lightkeeper": "lˈaɪtkiːpər",
+    "sa": "sɑː",
+    "satu": "sˈɑːtuː",
+    "tumu": "tˈuːmuː",
+    "Bruguiera": "bruːɡˈɪərə",
+    "Setamu": "sətˈɑːmuː",
+    "Setumu": "sətˈuːmuː",
+    "Situmbu": "sɪtˈuːmbuː",
+    'vidyadhari': 'vɪdjɑːðˈɑːriː',
+    'Minchin': 'mˈɪntʃɪn',
+    'Simons': 'sˈaɪmənz',
+    'Che': 'tʃˈɛ',
+    'Puan': 'pˈuːən',
+    'Zubaidah': 'zuːbˈaɪdɑː',
+    'Mariam': 'mɑːrˈiːɑːm',
+    'Mildmay': 'mˈaɪldmeɪ',
+    "Conrad's": 'kˈɒnrædz',
+    'Duncan': 'dˈʌŋkən',
+    'Woodleigh': 'wˈʊdliː',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same
@@ -2891,6 +3243,9 @@ ABBREVIATION_EXPANSIONS = {
     # root cause and fix pattern as "King Edward VII" above.
     re.compile(r"\bKing George VI\b"): "King George the Sixth",
     re.compile(r"\bElizabeth II\b"): "Elizabeth the Second",
+    # "Edward VIII" (Clifford Pier post) - same regnal-number root
+    # cause and literal-phrase fix as "King Edward VII" above.
+    re.compile(r"\bEdward VIII\b"): "Edward the Eighth",
     # "Shock Therapy II" (the 1979 wage policy's own nickname, as used on
     # the Lim Chong Yah post) - same root cause as "King Edward VII"
     # above, but the *other* reading direction: a Roman numeral after a
@@ -2924,7 +3279,7 @@ ABBREVIATION_EXPANSIONS = {
     # usual cardinal. Text substitution rather than a phoneme override
     # since the dash sits between two separate tokens. First hit: the
     # "2020-2021 collapse" on the travel-bug post.
-    re.compile(r"\b(\d{4})[–-](\d{4})\b"): r"\1 to \2",
+    re.compile(r"\b(\d{4,})[–-](\d{4})\b"): r"\1 to \2",
     # The abbreviated-second-year form of a year range ("1941-42",
     # "2020-21") - misaki drops the dash and mangles the join the same
     # way as the full form above. Expand the second year from the first
@@ -3227,6 +3582,18 @@ def lexicon_overrides(overrides=None) -> dict:
     return out
 
 
+def _active_db(a) -> float:
+    """Active level of a clip (dBFS): mean power of the 50 ms frames within
+    35 dB of its loudest frame, so pauses inside a sentence don't count."""
+    import numpy as np
+    w = SAMPLE_RATE // 20
+    k = len(a) // w
+    if k == 0:
+        return float(10 * np.log10(np.mean(np.square(a, dtype=np.float64)) + 1e-20))
+    p = np.mean(np.square(a[: k * w].astype(np.float64)).reshape(k, w), axis=1)
+    return float(10 * np.log10(p[p > p.max() * 10 ** -3.5].mean() + 1e-20))
+
+
 def _sentence_cache_key(sent: str, voice: str, lang_code: str) -> str:
     # Only the overrides whose word appears in this sentence can change its
     # audio, so a change to an unrelated override doesn't bust the cache.
@@ -3284,13 +3651,14 @@ def _worker_init(voice: str, lang_code: str, jobs: int, use_cache: bool):
     _W["use_cache"] = use_cache
 
 
-def _worker_synth(sent: str):
+def _worker_synth(item):
     import numpy as np
-    key = _sentence_cache_key(sent, _W["voice"], _W["lang_code"])
+    sent, voice = item if isinstance(item, tuple) else (item, _W["voice"])
+    key = _sentence_cache_key(sent, voice, _W["lang_code"])
     path = os.path.join(_CACHE_DIR, key + ".npy")
     if _W["use_cache"] and os.path.exists(path):
         return np.load(path), True
-    audio = _synth_one(_W["pipeline"], sent, _W["voice"])
+    audio = _synth_one(_W["pipeline"], sent, voice)
     if audio is not None and _W["use_cache"]:
         os.makedirs(_CACHE_DIR, exist_ok=True)
         np.save(path, audio)
@@ -3404,7 +3772,10 @@ def clone_openvoice(sentences: list[str], george: list, george_paths: list[str],
 
 def synthesize_with_timing(paragraphs: list[str], voice: str, out_path: str,
                            jobs: int = 1, use_cache: bool = True,
-                           clone: str | None = None, clone_ref: str = DEFAULT_CLONE_REF) -> list[dict]:
+                           clone: str | None = None, clone_ref: str = DEFAULT_CLONE_REF,
+                           speakers: dict | None = None, cast: dict | None = None,
+                           script: list | None = None, pauses: dict | None = None,
+                           level_cap: float = 0.0, wav_copy: bool = False) -> list[dict]:
     """Synthesize each sentence separately (see split_sentences() above),
     concatenating the audio and recording each sentence's exact real
     duration as its timing - free, no separate alignment step. Writes
@@ -3414,20 +3785,59 @@ def synthesize_with_timing(paragraphs: list[str], voice: str, out_path: str,
     jobs > 1 fans the per-sentence synthesis out to a process pool;
     use_cache reloads unchanged sentences from .narration-cache/ instead
     of re-synthesizing them. Prints a dot per sentence so a long run
-    visibly progresses."""
+    visibly progresses.
+
+    speakers/cast (multi-voice): speakers maps sentence index (0-based,
+    as str or int) -> speaker tag, cast maps tag -> Kokoro voice, optionally
+    "voice@dB" for a gain trim applied to that tag's sentences at assembly
+    (after the cache, so trimming never re-synthesises or changes timing;
+    Kokoro voices differ in loudness - am_fenrir ~+4.5 dB on am_michael). Every
+    sentence must be tagged and every tag cast, or this stops - a
+    mis-split sentence list would otherwise shift every voice. All cast
+    voices must share one accent (one KPipeline). Without speakers every
+    sentence uses `voice`, exactly as before.
+
+    script (performance script): a list of {index, speaker, text} that
+    replaces the split text sentence for sentence and supplies the speaker
+    tags. An empty text is a zero-duration placeholder - no audio, a timing
+    entry of duration 0 at the running offset, no subtitle cue - so every
+    index keeps its place for cue sheets and scene ranges keyed by index."""
     import numpy as np
     import soundfile as sf
 
     lang_code = _lang_code_for(voice)
-    sentences = [s for para in paragraphs for s in split_sentences(para) if s]
+    if script is not None:
+        entries = sorted(script, key=lambda e: int(e["index"]))
+        if [int(e["index"]) for e in entries] != list(range(len(entries))):
+            raise SystemExit("performance script indices must run 0..n-1 without gaps")
+        sentences = [e["text"].strip() for e in entries]
+        speakers = {int(e["index"]): e["speaker"] for e in entries}
+    else:
+        sentences = [s for para in paragraphs for s in split_sentences(para) if s]
     n = len(sentences)
+    if speakers is not None:
+        tags = {int(k): v for k, v in speakers.items()}
+        if sorted(tags) != list(range(n)):
+            raise SystemExit(f"speakers file tags {len(tags)} sentences (indices "
+                             f"{min(tags)}..{max(tags)}); the text splits into {n}")
+        uncast = sorted({t for t in tags.values() if t not in (cast or {})})
+        if uncast:
+            raise SystemExit(f"speaker tag(s) {uncast} have no voice in the cast map")
+        spk = [tags[i] for i in range(n)]
+        voices = [cast[t].split("@", 1)[0] for t in spk]
+        gains = [float(cast[t].split("@", 1)[1]) if "@" in cast[t] else 0.0 for t in spk]
+        if len({_lang_code_for(v) for v in voices}) != 1:
+            raise SystemExit("cast mixes accents (am/af vs bm/bf); not supported")
+        lang_code = _lang_code_for(voices[0])
+    else:
+        spk, voices, gains = [None] * n, [voice] * n, [0.0] * n
     print(f"Synthesizing {n} sentence(s)"
           + (f" across {jobs} workers" if jobs > 1 else "")
           + ("" if use_cache else ", cache disabled") + " ...", file=sys.stderr)
 
     seg_audios: list = [None] * n
-    paths = [os.path.join(_CACHE_DIR, _sentence_cache_key(s, voice, lang_code) + ".npy")
-             for s in sentences]
+    paths = [os.path.join(_CACHE_DIR, _sentence_cache_key(s, v, lang_code) + ".npy")
+             for s, v in zip(sentences, voices)]
     done = 0
 
     def _tick() -> None:
@@ -3441,7 +3851,10 @@ def synthesize_with_timing(paragraphs: list[str], voice: str, out_path: str,
     # Pass 1: everything already in the cache, no model load needed.
     miss = []
     for i, sent in enumerate(sentences):
-        if use_cache and os.path.exists(paths[i]):
+        if not sent:                      # performance-script placeholder: zero duration
+            seg_audios[i] = np.zeros(0, dtype=np.float32)
+            _tick()
+        elif use_cache and os.path.exists(paths[i]):
             seg_audios[i] = np.load(paths[i])
             _tick()
         else:
@@ -3455,7 +3868,7 @@ def synthesize_with_timing(paragraphs: list[str], voice: str, out_path: str,
         if pool_jobs <= 1:
             pipeline = _build_pipeline(lang_code)
             for i in miss:
-                audio = _synth_one(pipeline, sentences[i], voice)
+                audio = _synth_one(pipeline, sentences[i], voices[i])
                 seg_audios[i] = audio
                 if audio is not None and use_cache:
                     os.makedirs(_CACHE_DIR, exist_ok=True)
@@ -3466,33 +3879,87 @@ def synthesize_with_timing(paragraphs: list[str], voice: str, out_path: str,
             with ctx.Pool(pool_jobs, initializer=_worker_init,
                           initargs=(voice, lang_code, pool_jobs, use_cache)) as pool:
                 for i, (audio, _cached) in zip(
-                        miss, pool.imap(_worker_synth, [sentences[j] for j in miss], chunksize=1)):
+                        miss, pool.imap(_worker_synth, [(sentences[j], voices[j]) for j in miss], chunksize=1)):
                     seg_audios[i] = audio
                     _tick()
 
     if clone == "openvoice":
         seg_audios = clone_openvoice(sentences, seg_audios, paths, clone_ref, use_cache=use_cache)
 
-    all_audio = []
+    # Per-sentence levelling (opt-in): each sentence's active level is trimmed
+    # toward its voice's median, the correction capped at +/-level_cap dB.
+    # Measured on the raw cached audio, before the per-tag gain.
+    lvl = [_active_db(a) if a is not None and len(a) else None for a in seg_audios]
+    trims = [0.0] * n
+    if level_cap:
+        for v in set(voices):
+            vals = [lvl[i] for i in range(n) if voices[i] == v and lvl[i] is not None]
+            if not vals:
+                continue
+            med = float(np.median(vals))
+            for i in range(n):
+                if voices[i] == v and lvl[i] is not None:
+                    trims[i] = round(max(-level_cap, min(level_cap, med - lvl[i])), 2)
+
+    # Pauses (opt-in): head silence, then a gap before every sentence after the
+    # first: breaks[index] if given, else sentence_gap_s. A zero-duration
+    # placeholder takes no gap of its own; its gap carries to the next spoken
+    # sentence (the larger wins), and its offset is that sentence's start.
+    pz = pauses or {}
+    head = int(round(float(pz.get("head_s", 0.0)) * SAMPLE_RATE))
+    sgap = float(pz.get("sentence_gap_s", 0.0))
+    breaks = {int(k): float(v) for k, v in (pz.get("breaks") or {}).items()}
+    all_audio = [np.zeros(head, dtype=np.float32)] if head else []
     sentences_out: list[dict] = []
-    cumulative_s = 0.0
-    for sent, seg_audio in zip(sentences, seg_audios):
+    cursor = head                      # samples; offsets are exact sample positions
+    carry, placed_any, waiting = 0.0, False, []
+    for i, (sent, seg_audio, sv, st, g) in enumerate(zip(sentences, seg_audios, voices, spk, gains)):
         if seg_audio is None:
             continue
-        dur = len(seg_audio) / SAMPLE_RATE
-        sentences_out.append({
+        gap_s = breaks.get(i, sgap) if i > 0 else 0.0
+        if not len(seg_audio):         # placeholder
+            carry = max(carry, gap_s)
+        else:
+            gap_s = max(gap_s, carry) if placed_any else 0.0
+            carry = 0.0
+            gap = int(round(gap_s * SAMPLE_RATE))
+            if gap:
+                all_audio.append(np.zeros(gap, dtype=np.float32))
+                cursor += gap
+            total_db = g + trims[i]
+            if total_db:
+                seg_audio = (seg_audio * 10 ** (total_db / 20)).astype(np.float32)
+            placed_any = True
+        entry = {
             "text": sent,
-            "offset_s": round(cumulative_s, 4),
-            "duration_s": round(dur, 4),
-        })
-        all_audio.append(seg_audio)
-        cumulative_s += dur
+            "offset_s": round(cursor / SAMPLE_RATE, 4),
+            "duration_s": round(len(seg_audio) / SAMPLE_RATE, 4),
+        }
+        if pauses is not None and len(seg_audio) and i > 0:
+            entry["gap_before_s"] = round(gap / SAMPLE_RATE, 4)
+        if speakers is not None:
+            entry["speaker"], entry["voice"] = st, sv
+            if g:
+                entry["gain_db"] = g
+        if level_cap and lvl[i] is not None:
+            entry["level_db"], entry["level_trim_db"] = round(lvl[i], 2), trims[i]
+        sentences_out.append(entry)
+        if len(seg_audio):
+            all_audio.append(seg_audio)
+            cursor += len(seg_audio)
+            for e in waiting:          # placeholders sit at the next spoken sentence's start
+                e["offset_s"] = entry["offset_s"]
+            waiting = []
+        else:
+            waiting.append(entry)
 
     if use_cache:
         print(f"  {n - hits} synthesized, {hits} from cache", file=sys.stderr)
 
     full_audio = np.concatenate(all_audio) if all_audio else np.zeros(0, dtype=np.float32)
     sf.write(out_path, full_audio, SAMPLE_RATE)
+    if wav_copy:   # lossless copy, sample-identical timing, for a downstream master
+        sf.write(os.path.splitext(out_path)[0] + ".wav", full_audio, SAMPLE_RATE, subtype="FLOAT")
 
     base = os.path.splitext(out_path)[0]
     with open(f"{base}.timing.json", "w", encoding="utf-8") as f:
@@ -3593,6 +4060,8 @@ def _segment_sentence(text: str, start: float, dur: float) -> list[tuple[float, 
 def _build_srt(sentences: list[dict]) -> str:
     cues: list[tuple[float, float, str]] = []
     for s in sentences:
+        if not s["text"].strip() or s["duration_s"] <= 0:   # zero-duration placeholder: no cue
+            continue
         cues.extend(_segment_sentence(caption_text(s["text"]), s["offset_s"], s["duration_s"]))
     blocks = [
         f"{i}\n{_srt_timestamp(cs)} --> {_srt_timestamp(ce)}\n{_wrap_srt_lines(txt)}\n"
@@ -3672,15 +4141,30 @@ def scan_for_unknown_tokens(narrative: list[str], voice: str) -> list[tuple[str,
 # misaki has no lexicon entry for at all - a different root cause, same
 # "catch it before it ships instead of by ear" idea.
 KNOWN_LETTER_SPELLED = {
+    "NLB",
+    "BDC",
     "BBC", "BMT", "CBD", "CC", "CEO", "CHIJ", "CMG", "CMPB", "CPF", "CS", "DBS", "DFI", "DMV",
     "EDB", "FMSR", "FX", "GDP", "GPO", "HDB", "HSBC", "IPPT", "KLM", "KNILM", "KTM", "LED", "MP", "MRT",
-    "NS", "NTUC", "NUS", "NWC", "OCBC", "OUB", "OUE", "POSB", "PTSD", "SG", "UK", "UN",
+    "NS", "NTUC", "NUS", "NWC", "OCBC", "OUB", "OUE", "POSB", "PTSD", "SCDF", "SG", "UK", "UN",
     "UOB", "UOL", "US", "USS", "SPH", "HMS", "ING", "UBS", "MUFG", "PGP", "SS", "PKMS", "PAP", "OBE", "MND", "JTC",
     "LNG", "SP", "YTL", "PGN", "SKK", "PUB", "MB", "LDL", "BMJ",
     "COE",
     "ERP",
     "NCS",
-}
+    "SGX",
+    "NMN",
+    "BP", "SPC", "SRC", "IHI",
+    "RKO",
+    "MGM",
+    "HP",
+    "SGS",
+    "IBM",
+    "TSMC",
+    "SSMC",
+    "NXP",
+    "UMC",
+    "VSMC",
+    "OKH", "EDP", "BG", "SLNG", "PNG", "FSRU", "SBS", }
 
 _letter_phoneme_cache: dict[str, str] = {}
 
@@ -3774,7 +4258,41 @@ def main() -> None:
                              "(off by default; needs .venv-openvoice)")
     parser.add_argument("--clone-ref", default=DEFAULT_CLONE_REF,
                         help="reference recording for --clone (default: scratch/voice/ref-full.wav)")
+    parser.add_argument("--speakers", default=None,
+                        help="multi-voice: JSON file mapping sentence index (0-based) -> speaker tag")
+    parser.add_argument("--script", default=None,
+                        help="multi-voice performance script: JSON list of {index, speaker, text}; "
+                             "replaces the post's sentences (empty text = zero-duration placeholder)")
+    parser.add_argument("--pauses", default=None,
+                        help="JSON {head_s, sentence_gap_s, breaks: {index: gap_s}}: silence inserted at "
+                             "assembly (gap before each sentence); timing.json reflects it exactly")
+    parser.add_argument("--level-sentences", type=float, default=0.0, metavar="CAP_DB",
+                        help="trim each sentence toward its voice's median active level, capped at +/-CAP_DB")
+    parser.add_argument("--wav-copy", action="store_true",
+                        help="also write <out>.wav (32-bit float, same samples) for lossless mastering")
+    parser.add_argument("--cast", default=None,
+                        help="multi-voice: TAG=voice[@dB][,...] for the tags in --speakers (@dB = gain trim); "
+                             "--voice remains the narrator recorded in .voice.json")
     args = parser.parse_args()
+    speakers = cast = script = pauses = None
+    if args.pauses:
+        with open(args.pauses, "r", encoding="utf-8") as f:
+            pauses = json.load(f)
+    if args.script:
+        with open(args.script, "r", encoding="utf-8") as f:
+            script = json.load(f)
+        if args.speakers:
+            raise SystemExit("--script carries its own speaker tags; drop --speakers")
+        cast = dict(kv.split("=", 1) for kv in (args.cast or "").split(",") if kv)
+        speakers = {}       # filled from the script inside synthesize_with_timing
+        if args.clone:
+            raise SystemExit("--script with --clone is not supported")
+    if args.speakers:
+        with open(args.speakers, "r", encoding="utf-8") as f:
+            speakers = json.load(f)
+        cast = dict(kv.split("=", 1) for kv in (args.cast or "").split(",") if kv)
+        if args.clone:
+            raise SystemExit("--speakers with --clone is not supported")
 
     with open(args.post_path, "r", encoding="utf-8") as f:
         markdown_text = f.read()
@@ -3839,13 +4357,29 @@ def main() -> None:
     print(f"Extracted {len(full_text)} characters, {len(narrative)} paragraphs.", file=sys.stderr)
     sentences = synthesize_with_timing(narrative, args.voice, args.out_path,
                                        jobs=args.jobs, use_cache=not args.no_cache,
-                                       clone=args.clone, clone_ref=args.clone_ref)
+                                       clone=args.clone, clone_ref=args.clone_ref,
+                                       speakers=speakers, cast=cast, script=script,
+                                       pauses=pauses, level_cap=args.level_sentences, wav_copy=args.wav_copy)
     base = os.path.splitext(args.out_path)[0]
     # Which voice made this audio, for the AI-voice disclosure that
     # stage_youtube_text.py writes into the upload text (step 9). Written on
     # every run, so a re-run without --clone switches the disclosure back.
     with open(f"{base}.voice.json", "w", encoding="utf-8") as f:
-        json.dump({"voice": args.voice, "clone": args.clone}, f)
+        meta = {"voice": args.voice, "clone": args.clone}
+        if speakers is not None:
+            from collections import Counter
+            used = Counter(s["speaker"] for s in sentences)
+            meta["cast"] = {t: cast[t].split("@", 1)[0] for t in sorted(used)}
+            meta["gain_db"] = {t: float(cast[t].split("@", 1)[1]) if "@" in cast[t] else 0.0 for t in sorted(used)}
+            meta["sentences_per_speaker"] = dict(sorted(used.items()))
+            meta["speakers_file"] = os.path.abspath(args.script or args.speakers)
+            if args.script:
+                meta["placeholders"] = [i for i, s in enumerate(sentences) if not s["text"]]
+        if args.pauses:
+            meta["pauses_file"] = os.path.abspath(args.pauses)
+        if args.level_sentences:
+            meta["level_sentences_cap_db"] = args.level_sentences
+        json.dump(meta, f, ensure_ascii=False)
     print(f"Wrote {args.out_path}, {base}.timing.json, {base}.srt, {base}.voice.json "
           f"({len(sentences)} sentences)", file=sys.stderr)
 
