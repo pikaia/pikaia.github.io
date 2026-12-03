@@ -559,6 +559,30 @@ I can't reconstruct the Kangkar of my childhood in any real detail anymore. The 
 
 **Why it matters today:** Most of what made up the Hougang I grew up in — the lane, the cemetery, the kampong itself — exists now only in scattered memories like mine, and in records like the ones that let me write this. Montfort School and Nativity Church are the rare fixed points that survived the clearing. That's probably the only reason I can still find my way back to any of it at all.
 
+![The Church of the Nativity of the Blessed Virgin Mary today, its statue of Mary in the porch](/assets/images/nativity-church/nativity-front-statue.jpg)
+
+*The Church of the Nativity of the Blessed Virgin Mary today: the white Neo-Gothic front and green spire, with the statue of Mary standing in the porch, December 2026. (Jonathan Chow)*
+
+![The church tower and the side of the nave from the churchyard](/assets/images/nativity-church/nativity-three-quarter.jpg)
+
+*The tower and the side of the nave from the churchyard, December 2026. (Jonathan Chow)*
+
+![The statue of Mary against the church tower](/assets/images/nativity-church/nativity-statue-tower.jpg)
+
+*The statue of Mary in front of the church — Sultan Ibrahim of Johor's gift, blessed in 1946 — with the tower rising behind it, December 2026. (Jonathan Chow)*
+
+![The nave of the church, looking toward the altar](/assets/images/nativity-church/nativity-nave.jpg)
+
+*Inside the church: the nave under its ring lights, looking toward the altar and the stained glass, December 2026. (Jonathan Chow)*
+
+![The side aisle and sanctuary of the church, dressed for Advent](/assets/images/nativity-church/nativity-aisle-altar.jpg)
+
+*The side aisle and the sanctuary, dressed for Advent, December 2026. (Jonathan Chow)*
+
+![The Hougang Heritage Trail board for the church](/assets/images/nativity-church/nativity-heritage-trail-board.jpg)
+
+*The Hougang Heritage Trail board outside the church, December 2026. (Jonathan Chow)*
+
 ---
 
 **Sources:**

@@ -68,3 +68,17 @@ More photographs of the places and people connected to this post — where Houga
 *Workers' Party supporters gathered in Hougang on election night, July 2020 — the constituency has been held by the same opposition party in every general election since 1991. (Photo: Magyer Lohasa / Wikimedia Commons, CC BY-SA 4.0)*
 
 [← Back to all posts](/)
+
+### The church today
+
+![The church spire seen over the fence through the trees](/assets/images/nativity-church/nativity-spire-fence.jpg)
+
+*The green spire over the church fence, seen through the trees, December 2026. (Jonathan Chow)*
+
+![The nave looking back toward the entrance and gallery](/assets/images/nativity-church/nativity-interior-entrance.jpg)
+
+*The nave looking back toward the entrance, with the gallery above it, December 2026. (Jonathan Chow)*
+
+![The rose window above the main door, inside the church](/assets/images/nativity-church/nativity-rose-window-door.jpg)
+
+*The rose window above the main door, inside the church, December 2026. (Jonathan Chow)*
