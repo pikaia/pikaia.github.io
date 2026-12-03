@@ -1,4 +1,4 @@
-"""Lim Bo Seng - Short (vertical) config. Pick [1, 3, 15, 28, 31, 34, 37, 41, 42, 45, 53, 54, 59] (173.025s of the full narration)."""
+"""Lim Bo Seng - Short (vertical) config. Pick [1, 3, 15, 28, 31, 34, 37, 41, 42, 45, 53, 54, 59] (173.05s of the full narration)."""
 
 WIDTH, HEIGHT = 1080, 1920
 
@@ -47,7 +47,7 @@ SLIDES = [
     {"img": 'TRAINING', **{"type": "cover", "title": 'Operation Gustavus', "zoom": [1.0, 1.06, 1.12], "pan": [[0.62, 0.5]]*3}},
     # 6 (s5) (11.35s)
     {"img": 'MEMORIAL2', **{"type": "cover", "title": 'The Blantan Agreement, 1944', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
-    # 7 (s6) (9.93s)
+    # 7 (s6) (9.95s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'Betrayed, arrested in Perak', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 8 (s7) (6.35s)
     {"img": 'BATU', **{"type": "cover", "title": 'He shared his rations, and held', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
@@ -64,14 +64,14 @@ SLIDES = [
 ]
 
 SCHEDULE = [
-    (0.0, 0), (15.275, 1), (36.775, 2),
+    (0, 0), (15.275, 1), (36.775, 2),
     (53.225, 3), (69.3, 4), (72.875, 5),
-    (84.225, 6), (94.15, 7), (100.5, 8),
-    (111.25, 9), (130.325, 10), (148.475, 11),
-    (157.675, 12),
+    (84.225, 6), (94.175, 7), (100.525, 8),
+    (111.275, 9), (130.35, 10), (148.5, 11),
+    (157.7, 12),
 ]
 
-TOTAL_DURATION = 173.025
+TOTAL_DURATION = 173.05
 TIMING_JSON = 'audio/lim-bo-seng-the-biscuit-maker-who-became-a-resistance-leader-short.timing.json'
 BURN_CAPTIONS = True
 AVATAR = {"ranges": [(0, 30), (-30, None)], "motion": True}

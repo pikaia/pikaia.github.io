@@ -47,7 +47,7 @@ SLIDES = [
     {"img": 'FATHER', **{"type": "cover", "title": "The contractor's son", "zoom": [1.0, 1.06, 1.12], "pan": [[0.55, 0.05]]*3}},
     # 6 (s11) (7.12s)
     {"img": 'FATHER', **{"type": "cover", "title": 'Xu Beihong painted him', "zoom": [1.12, 1.06, 1.0], "pan": [[0.55, 0.05]]*3}},
-    # 7 (s12-13) (21.60s)
+    # 7 (s12-13) (21.57s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'Raffles Institution, then Hong Kong', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.32]]*3}},
     # 8 (s14-15) (24.65s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'The Hock Ann biscuit factory', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.32]]*3}},
@@ -79,7 +79,7 @@ SLIDES = [
     {"img": 'STRAIGHT', **{"type": "cover", "title": 'The Blantan Agreement', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 22 (s35) (10.65s)
     {"img": 'MEMORIAL2', **{"type": "cover", "title": 'The hinge between two armies', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
-    # 23 (s36-38) (25.85s)
+    # 23 (s36-38) (25.88s)
     {"img": 'BATU', **{"type": "cover", "title": 'Batu Gajah prison', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 24 (s39-40) (20.55s)
     {"img": 'PORTRAIT', **{"type": "cover", "title": 'The same test as Elizabeth Choy', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.32]]*3}},
@@ -107,19 +107,19 @@ SLIDES = [
     {"img": 'BOATS', **{"type": "cover", "title": 'The tomb above MacRitchie', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
     # 36 (s58) (15.75s)
     {"img": 'RIVER', **{"type": "cover", "title": 'The pagoda at the Esplanade', "zoom": [1.12, 1.06, 1.0], "pan": [[0.5, 0.5]]*3}},
-    # 37 (s59-60) (21.35s)
+    # 37 (s59) (15.35s)
     {"img": 'MEMORIAL', **{"type": "cover", "title": 'He kept his silence', "zoom": [1.0, 1.06, 1.12], "pan": [[0.5, 0.5]]*3}},
 ]
 
 SCHEDULE = [
-    (0.0, 0), (20.35, 1), (45.9, 2),
+    (0, 0), (20.35, 1), (45.9, 2),
     (57.95, 3), (81.725, 4), (106.475, 5),
-    (113.6, 6), (135.2, 7), (159.85, 8),
-    (179.975, 9), (202.1, 10), (209.975, 11),
-    (233.95, 12), (252.675, 13), (256.75, 14),
-    (283.025, 15), (302.95, 16), (315.4, 17),
-    (340.45, 18), (362.625, 19), (385.95, 20),
-    (409.85, 21), (420.5, 22), (446.35, 23),
+    (113.6, 6), (135.175, 7), (159.825, 8),
+    (179.95, 9), (202.075, 10), (209.95, 11),
+    (233.925, 12), (252.65, 13), (256.725, 14),
+    (283, 15), (302.925, 16), (315.375, 17),
+    (340.425, 18), (362.6, 19), (385.925, 20),
+    (409.825, 21), (420.475, 22), (446.35, 23),
     (466.9, 24), (486.675, 25), (509.525, 26),
     (521.9, 27), (539.775, 28), (545.875, 29),
     (573.15, 30), (593.4, 31), (620.75, 32),
@@ -127,6 +127,6 @@ SCHEDULE = [
     (658.3, 36),
 ]
 
-TOTAL_DURATION = 679.65
+TOTAL_DURATION = 673.65
 TIMING_JSON = 'audio/lim-bo-seng-the-biscuit-maker-who-became-a-resistance-leader.timing.json'
 AVATAR = {"ranges": [(0, 30), (-30, None)], "motion": True}
