@@ -2,7 +2,7 @@
 layout: post
 title: "The Lane Was Probably Named After My School. Neither Is There Anymore."
 date: 2026-08-16 00:55:00 +0800
-last_modified_at: 2026-09-04 04:30:00 +0800
+last_modified_at: 2026-12-04 00:54:18 +0800
 categories: [history, present-day]
 image: /assets/images/chancery/nativity-old-marian-statue.jpg
 ---
