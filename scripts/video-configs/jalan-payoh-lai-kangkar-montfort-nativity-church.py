@@ -1,38 +1,29 @@
 """Video config for the Jalan Payoh Lai / Kangkar post's Watch widget /
 main video.
 
-Re-cut (2026-09-03) to fold in nine photographs from the Chancery
-Archives, Roman Catholic Archdiocese of Singapore, reproduced by
-permission for this post and video only (Rev. Fr. Rene Nicolas
-Collection; Mary and Joseph Lee Collection). Each has a mandatory credit
-line - see CREDITS; stage_youtube_text.py puts them in the description.
-The three small Mary and Joseph Lee photos (fisherman, Chng family, Punggol
-girls) plus the Maistre carte-de-visite are shown frozen (no Ken Burns
-zoom) since they don't take enlargement - _FRZ.
+Redo (2026-12-03): narration re-voiced with Chris's OpenVoice clone
+(generate_narration.py --clone openvoice) and the avatar track added;
+slide schedule rebaked on the new timing (399.0s, 51 sentences - the
+clone conversion holds the Kokoro timeline, so sentence offsets moved
+by at most a tenth of a second). Five December 2026 photographs by
+Jonathan Chow join the set: the church's nave (slide 5), its front with
+the statue (slide 19), the Advent aisle (slide 20), the statue against
+the tower (slide 21) and the Hougang Heritage Trail board (slide 22) -
+the church as it stands today, closing the story the archive photos
+open. Slide 1 is still the route-walk: watch_video_lib renders a black
+segment (28.475-55.675s, exactly 27.2s as before) and the clip from
+render_route_clip.py is spliced over it after the render.
 
-Resynced (2026-09-03) to the re-run narration
-(audio/...-nativity-church.timing.json, 398.875s) after the Kangkar
-pronunciation fix, and MAISTRE added on the Fr Maistre beat (slide 3);
-FISHERMAN moved to the "Teochew planters / kangchu" beat (slide 10).
-
-Slide 1 is a route-walk slide. build_watch_widget.py animates it in the
-in-post widget; watch_video_lib.py renders it as a black segment
-(28.475-55.675s) for the route clip from render_route_clip.py to be
-spliced over (--duration ~27.25). See CLAUDE.md's Route animations section.
-
-Cover slides use _CVZ (centred push-in) except two that pass the
-smoothness check on a horizontal pan (_CVL, slides 13 and 18); the
-_CVL/_CVR wide pan reads JERKY on lower-detail source images.
-
-21 slides, 398.875s.
+The Chancery Archives photographs carry mandatory credit lines - see
+CREDITS; stage_youtube_text.py puts them in the description. The three
+small Mary and Joseph Lee photos plus the Maistre carte-de-visite are
+shown frozen (no Ken Burns zoom) - _FRZ.
 """
 
 _C = "https://upload.wikimedia.org/wikipedia/commons"
 _A = "/assets/images/chancery"
+_N = "/assets/images/nativity-church"
 
-# The post's two SVG maps (Hougang locator, SMC boundary) are left in the
-# post/gallery only - watch_video_lib.py can't rasterise SVG, and the
-# route-walk slide already carries the "where is this" job here.
 IMAGES = {
     "CHURCHNIGHT": f"{_C}/f/f5/Church_of_the_Nativity_of_the_Blessed_Virgin_Mary%2C_night%2C_July_2017.jpg",
     "CHURCHINT": f"{_C}/1/1f/Church_of_the_Nativity_of_the_Blessed_Virgin_Mary_5%2C_Nov_06.JPG",
@@ -49,128 +40,61 @@ IMAGES = {
     "FISHERMAN": f"{_A}/aukang-fisherman.jpg",
     "PUNGGOLGIRLS": f"{_A}/aukang-punggol-girls.jpg",
     "CHNGFAMILY": f"{_A}/aukang-chng-family-1932.jpg",
+    "NAVE": f"{_N}/nativity-nave.jpg",
+    "FRONTSTATUE": f"{_N}/nativity-front-statue.jpg",
+    "STATUELOW": f"{_N}/nativity-statue-tower.jpg",
+    "AISLE": f"{_N}/nativity-aisle-altar.jpg",
+    "BOARD": f"{_N}/nativity-heritage-trail-board.jpg",
 }
 
-# Mandatory credit lines from the Chancery Archives (Amanda Lim, 3 Sep
-# 2026). The Wikimedia images resolve their credits from the post/gallery
-# captions; MAISTRE (also a Wikimedia Commons file now) gets an explicit
-# line so the YouTube description reads cleanly.
-CREDITS = {
-    "MAISTRE": ("Portrait of Fr Ambroise Maistre (1821-1866). "
-                "Institut de recherche France-Asie / MEP."),
-    "MARIANSTATUE": ("Black and white photograph of the outdoor statue of the Blessed Virgin Mary, "
-                     "Church of the Nativity of the Blessed Virgin Mary, Hougang, Singapore, undated. "
-                     "Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic "
-                     "Archdiocese of Singapore."),
-    "AERIAL": ("Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its "
-               "surrounding complex, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery "
-               "Archives, Roman Catholic Archdiocese of Singapore."),
-    "HIESFACADE": ("Black and white photograph of the Holy Innocents' English School building facade, "
-                   "c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman "
-                   "Catholic Archdiocese of Singapore."),
-    "HIESGROUP": ("The old school building when Montfort was known as Holy Innocents' English School, "
-                  "undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman "
-                  "Catholic Archdiocese of Singapore."),
-    "KAMPONGHOUSES": ("Black and white photograph of the parish kampong houses of old Aukang, "
-                      "Teochew-Catholic Enclave, Singapore, c.1920s-1930s. Rev. Fr. Rene Nicolas "
-                      "Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of "
-                      "Singapore."),
-    "PARISHIONERS": ("Black and white photograph of the kampong parishioners of old Aukang, "
-                     "Teochew-Catholic Enclave, Singapore, c.1920s-1930s. Rev. Fr. Rene Nicolas "
-                     "Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of "
-                     "Singapore."),
-    "FISHERMAN": ("Working life in the kampong - a young fisherman mending the prawn trawler nets, "
-                  "c. 1930s. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman "
-                  "Catholic Archdiocese of Singapore."),
-    "PUNGGOLGIRLS": ("Kampong girls riding around the Ponggol 10th milestone neighbourhood, c. 1930s. "
-                     "Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic "
-                     "Archdiocese of Singapore."),
-    "CHNGFAMILY": ("The extended Chng Family comprising three generations of Aukang Teochew Catholics "
-                   "in front of an attap house, 1932. Mary and Joseph Lee Collection, courtesy of the "
-                   "Chancery Archives, Roman Catholic Archdiocese of Singapore."),
-}
+CREDITS = {}  # credits resolve from the post/gallery captions
+
+THUMBNAIL = [
+    {"img": "AERIAL", "pan": (0.5, 0.5)},
+    {"img": "FRONTSTATUE", "pan": (0.5, 1.0)},
+    {"img": "NAVE", "pan": (0.5, 0.95)},
+    {"img": "CHURCHNIGHT", "pan": (0.5, 0.5)},
+]
 
 _CVZ = {"type": "cover", "zoom": [1.0, 1.08, 1.14], "pan": [(0.5, 0.5)] * 3, "ease": "ease-in-out"}
 _CVL = {"type": "cover", "zoom": [1.06, 1.06, 1.06], "pan": [(0.2, 0.5), (0.5, 0.5), (0.8, 0.5)], "ease": "ease-in-out"}
-_CVR = {"type": "cover", "zoom": [1.06, 1.06, 1.06], "pan": [(0.8, 0.5), (0.5, 0.5), (0.2, 0.5)], "ease": "ease-in-out"}
 _LBI = {"type": "letterbox", "zoom": [1.0, 1.04, 1.08], "pan": [(0.5, 0.5)] * 3, "ease": "ease-in-out"}
 _LBW = {"type": "letterbox", "zoom": [1.0, 1.05, 1.10], "pan": [(0.5, 0.5)] * 3, "ease": "ease-in-out"}
 _LBO = {"type": "letterbox", "zoom": [1.08, 1.04, 1.0], "pan": [(0.5, 0.5)] * 3, "ease": "ease-out"}
 _FRZ = {"type": "letterbox", "zoom": [1.0, 1.0, 1.0], "pan": [(0.5, 0.5)] * 3, "ease": "linear"}
+_NAV = {"type": "cover", "zoom": [1.0, 1.08, 1.14], "pan": [(0.5, 0.95)] * 3, "ease": "ease-in-out"}
+_FRO = {"type": "cover", "zoom": [1.0, 1.08, 1.14], "pan": [(0.5, 1.0)] * 3, "ease": "ease-in-out"}
+_STA = {"type": "cover", "zoom": [1.0, 1.08, 1.14], "pan": [(0.5, 0.8)] * 3, "ease": "ease-in-out"}
+_AIS = {"type": "cover", "zoom": [1.0, 1.08, 1.14], "pan": [(0.5, 0.95)] * 3, "ease": "ease-in-out"}
 
 SLIDES = [
-    {"img": "AERIAL", **_LBI},            # 0
-    {"type": "route-walk"},               # 1  MANUAL - see render_route_clip.py
-    {"img": "MARIANSTATUE", **_LBI},      # 2
-    {"img": "MAISTRE", **_FRZ},           # 3
-    {"img": "CHURCHNIGHT", **_CVZ},       # 4
-    {"img": "CHURCHINT", **_CVZ},         # 5
-    {"img": "HIESFACADE", **_LBI},        # 6
-    {"img": "HIESGROUP", **_LBW},         # 7
-    {"img": "HIESFACADE", **_LBO},        # 8
-    {"img": "KAMPONGHOUSES", **_LBI},     # 9
-    {"img": "FISHERMAN", **_FRZ},         # 10
-    {"img": "PARISHIONERS", **_LBW},      # 11
-    {"img": "CHNGFAMILY", **_FRZ},        # 12
-    {"img": "PUNGGOLPARK", **_CVL},       # 13
-    {"img": "PUNGGOLGIRLS", **_FRZ},      # 14
-    {"img": "KAMPONGHOUSES", **_LBO},     # 15
-    {"img": "HOUGANGHDB", **_CVZ},        # 16
-    {"img": "AERIAL", **_CVZ},            # 17
-    {"img": "WPHOUGANG", **_CVL},         # 18
-    {"img": "CHURCHNIGHT", **_CVZ},       # 19
-    {"img": "MARIANSTATUE", **_LBW},      # 20
+    {"img": "AERIAL", "title": "The lane was named after my school", **_LBI},   # 0  s0-4
+    {"type": "route-walk"},                                                    # 1  s5-8  MANUAL - route clip spliced over
+    {"img": "MARIANSTATUE", "title": "Sunday walk to Mass", **_LBI},           # 2  s9-11
+    {"img": "MAISTRE", "title": "Fr Maistre buys the land, 1857", **_FRZ},     # 3  s12-13
+    {"img": "CHURCHNIGHT", "title": "A Neo-Gothic church, blessed 1901", **_CVZ},  # 4  s14-15
+    {"img": "NAVE", "title": "Mass in Teochew, school next door", **_NAV},     # 5  s16-17
+    {"img": "HIESFACADE", "title": "Holy Innocents' English School, 1916", **_LBI},  # 6  s18-20
+    {"img": "HIESGROUP", "title": "A tangle of Holy Innocents schools", **_LBW},     # 7  s21-22
+    {"img": "HIESFACADE", "title": "Renamed Montfort, 1958", **_LBO},          # 8  s23-25
+    {"img": "KAMPONGHOUSES", "title": "Montfort leaves; the lane is cleared", **_LBI},  # 9  s26-29
+    {"img": "FISHERMAN", "title": "Teochew planters and the kangchu", **_FRZ}, # 10 s30
+    {"img": "PARISHIONERS", "title": "Twenty kangkars by 1849", **_LBW},       # 11 s31
+    {"img": "CHNGFAMILY", "title": "Nine in ten still Teochew, 1986", **_FRZ}, # 12 s32
+    {"img": "PUNGGOLPARK", "title": "Kangkar cleared, 1984", **_CVL},          # 13 s33-34
+    {"img": "PUNGGOLGIRLS", "title": "Punggol End and Wak Sumang", **_FRZ},    # 14 s35-37
+    {"img": "KAMPONGHOUSES", "title": "The port lasted until 1997", **_LBO},   # 15 s38-39
+    {"img": "HOUGANGHDB", "title": "Hougang New Town rises", **_CVZ},          # 16 s40-41
+    {"img": "AERIAL", "title": "One thing never got redeveloped", **_CVZ},     # 17 s42-43
+    {"img": "WPHOUGANG", "title": "Workers' Party since 1991", **_CVL},        # 18 s44
+    {"img": "FRONTSTATUE", "title": "What's left is the walk", **_FRO},        # 19 s45-46
+    {"img": "AISLE", "title": "The church that outlasted it all", **_AIS},     # 20 s47
+    {"img": "STATUELOW", "title": "The rare fixed points", **_STA},            # 21 s48-49
+    {"img": "BOARD", "title": "Still able to find my way back", **_LBI},       # 22 s50
 ]
 
-# Real per-sentence starts from
-# audio/jalan-payoh-lai-kangkar-montfort-nativity-church.timing.json
-# (re-run narration, 2026-09-03). Slide index runs 0..20 in order.
-#   0  s0-4    title; born 1960 on Jalan Payoh Lai; the twenty-minute walk
-#              (AERIAL: the church, old school and new town in one frame)
-#   1  s5-8    route-walk: the shortcut past Montfort down Holy Innocents'
-#              Lane; the lane and cemetery gone from the map
-#   2  s9-11   Sunday walk to Mass; the old church older than anything
-#   3  s12-13  Fr Ambroise Maistre buys the land in 1857 for the Teochew
-#              Catholic farmers and fishermen; converts from Shantou
-#              (his carte-de-visite portrait)
-#   4  s14-15  the attap chapel becomes the Neo-Gothic church, blessed
-#              1901, a national monument since 2005
-#   5  s16-17  the Teochew-language Mass; Montfort next door
-#   6  s18-20  founded 1916 as Holy Innocents' English School; the
-#              Brothers of Saint Gabriel take it over in 1936
-#   7  s21-22  the tangle of "Holy Innocents" schools (Boys School, CHIJ
-#              Our Lady of the Nativity, Holy Innocents' High to 1892)
-#   8  s23-25  renamed Montfort in 1958 to end the confusion; which school
-#              the lane was named for is unclear
-#   9  s26-29  Montfort moves to Hougang Avenue 8 in 1992; the lane and
-#              cemetery are cleared; "Au Kang" / "foot of the stream"
-#   10 s30     Teochew planters and the kangchu jungle-clearing
-#              plantations along Sungei Serangoon (kampong working life)
-#   11 s31     roughly twenty kangkars by an 1849 count; the parish
-#              community
-#   12 s32     by 1986 more than nine in ten Kangkar villagers were still
-#              Teochew
-#   13 s33-34  the Kangkar of the 1980s was cleared in 1984, its land
-#              folded into Punggol Park
-#   14 s35-37  Punggol End and Kampong Wak Sumang; located, like
-#              everywhere then, by road and milestone
-#   15 s38-39  reclamation announced 1983; the fishing port lasted until
-#              1997 and Punggol New Town
-#   16 s40-41  Hougang New Town announced 1979, built out by 1992 - the
-#              year Montfort left
-#   17 s42-43  one thing about the area never got redeveloped; Hougang
-#              held by the Workers' Party since 1991
-#   18 s44     a marker of a matured electoral landscape
-#   19 s45-47  the Kangkar of childhood can't be reconstructed; what's
-#              left is the walk, and the church that outlasted it all
-#   20 s48-50  why it matters; Montfort School and Nativity Church the
-#              rare fixed points; still able to find the way back
-SCHEDULE = [
-    (0.0, 0), (28.475, 1), (55.675, 2), (77.425, 3), (91.75, 4),
-    (108.4, 5), (127.425, 6), (149.025, 7), (165.625, 8), (191.275, 9),
-    (212.675, 10), (222.875, 11), (229.7, 12), (239.2, 13), (253.15, 14),
-    (279.525, 15), (298.275, 16), (318.225, 17), (332.85, 18), (346.4, 19),
-    (372.725, 20),
-]
-TOTAL_DURATION = 398.875
+SCHEDULE = [(0.0, 0), (28.475, 1), (55.675, 2), (77.425, 3), (91.75, 4), (108.4, 5), (127.425, 6), (149.025, 7), (165.625, 8), (191.275, 9), (212.675, 10), (222.875, 11), (229.7, 12), (239.2, 13), (253.15, 14), (279.55, 15), (298.3, 16), (318.25, 17), (332.875, 18), (346.475, 19), (360.475, 20), (372.8, 21), (393.175, 22)]
+TOTAL_DURATION = 399.0
 TIMING_JSON = "audio/jalan-payoh-lai-kangkar-montfort-nativity-church.timing.json"
+
+AVATAR = {"ranges": [(0, 30), (-30, None)], "motion": True}

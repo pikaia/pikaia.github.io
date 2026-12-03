@@ -1,3 +1,5 @@
+UPLOAD NOTE (not part of any description): the narration is an AI clone of the author's voice. On YouTube, answer Yes to "Altered or synthetic content" for both the video and the Short; on TikTok, turn on the AI-generated content label.
+
 === FULL VIDEO ===
 
 Title:
@@ -8,32 +10,45 @@ I was born in 1960 on Jalan Payoh Lai, in what was then the Kangkar area of Houg
 
 Full story: https://da.gd/UPjPA
 
-Narration: synthesized voice (Kokoro TTS, open-source, Apache 2.0 license, voice bm_george)
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
 
-Images (Chancery Archives, Wikimedia Commons, and IRFA — credited individually):
-- Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its surrounding complex, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the outdoor statue of the Blessed Virgin Mary, Church of the Nativity of the Blessed Virgin Mary, Hougang, Singapore, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Portrait of Fr Ambroise Maistre (1821-1866). Institut de recherche France-Asie / MEP.
-- Church of the Nativity of the Blessed Virgin Mary at night, 2017 — Banej / Wikimedia Commons, CC BY-SA 3.0
-- Interior of the Church of the Nativity of the Blessed Virgin Mary, 2006 — User:Sengkang / Wikimedia Commons, copyrighted free use
-- Black and white photograph of the Holy Innocents' English School building facade, c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- The old school building when Montfort was known as Holy Innocents' English School, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the parish kampong houses of old Aukang, Teochew-Catholic Enclave, Singapore, c.1920s-1930s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Working life in the kampong - a young fisherman mending the prawn trawler nets, c. 1930s. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the kampong parishioners of old Aukang, Teochew-Catholic Enclave, Singapore, c.1920s-1930s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- The extended Chng Family comprising three generations of Aukang Teochew Catholics in front of an attap house, 1932. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Punggol Park signage, Hougang, 2006 — User:Sengkang / Wikimedia Commons, copyrighted free use
-- Kampong girls riding around the Ponggol 10th milestone neighbourhood, c. 1930s. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- HDB flats in Hougang, 2007 — Terence Ong / Wikimedia Commons, CC BY-SA 3.0
-- Workers' Party supporters at Hougang, July 2020 — Magyer Lohasa / Wikimedia Commons, CC BY-SA 4.0
+Images (personal photography and Wikimedia Commons, credited individually):
+- Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its surrounding complex, hemmed in by the HDB blocks of Hougang New Town; the gabled building at left carries the same Alpha-and-Omega mark as the old Holy Innocents' English School. Undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The outdoor statue of the Blessed Virgin Mary in front of the old Church of the Nativity, Hougang, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- Fr. Ambroise Maistre (1821–1866), the Missions Étrangères de Paris priest behind the first Aukang chapel. Undated carte-de-visite portrait. Institut de recherche France-Asie / MEP. [REVIEW CREDIT]
+- Banej, CC BY-SA 3.0, via Wikimedia Commons
+- Jonathan Chow [REVIEW CREDIT] (5 photos)
+- The Holy Innocents' English School building facade, c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The old school building when Montfort was known as Holy Innocents' English School, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The parish kampong houses of old Aukang, the Teochew-Catholic enclave, c. 1920s–1930s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- Working life in the kampong — a young fisherman mending the prawn-trawler nets, c. 1930s. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The kampong parishioners of old Aukang, the Teochew-Catholic enclave, c. 1920s–1930s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The extended Chng family — three generations of Aukang Teochew Catholics — in front of an attap house, 1932. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- User:Sengkang, copyrighted free use, via Wikimedia Commons
+- Kampong girls riding around the Ponggol 10th milestone neighbourhood, c. 1930s — a place located, as everywhere was then, by road and milestone. Mary and Joseph Lee Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- Terence Ong, CC BY-SA 3.0, via Wikimedia Commons
+- Magyer Lohasa, CC BY-SA 4.0, via Wikimedia Commons
 
-Sources (full list, with links, in the post above):
-- The Teochew Catholics of Aukang / The Parish Schools / The "Holy Land" of Aukang / Church of the Nativity of the Blessed Virgin Mary — Chancery Archives, Roman Catholic Archdiocese of Singapore
-- Hougang; Kampong Wak Sumang, Punggol — National Library Board (Infopedia, BiblioAsia)
-- Hougang Heritage Trail; History of Punggol; Church of the Nativity (national monument) — Roots.gov.sg
-- The Montfort Story — Montfort Secondary School; Holy Innocents' High School — Wikipedia
-- MAISTRE Ambroise (1821-1866) — Institut de recherche France-Asie / MEP
-- Map data (c) OpenStreetMap contributors, ODbL
+Sources:
+- Kangkar — Teochews in Singapore
+- Hougang — Singapore Infopedia, National Library Board
+- Kampong Wak Sumang, Punggol — BiblioAsia, National Library Board
+- History of Punggol — Roots.gov.sg
+- Montfort Secondary School — Wikipedia
+- The Montfort Story — Montfort Secondary School
+- Holy Innocents' High School — Wikipedia
+- Hougang Heritage Trail — Roots.gov.sg
+- The Teochew Catholics of Aukang — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- The Parish Schools — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- The "Holy Land" of Aukang — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- Church of the Nativity of the Blessed Virgin Mary — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- MAISTRE Ambroise (1821–1866) — Institut de recherche France-Asie / MEP
+- Nine archival photographs reproduced by permission of the Chancery Archives, Roman Catholic Archdiocese of Singapore, solely for this post and its video (Rev. Fr. Rene Nicolas Collection and Mary and Joseph Lee Collection); full credit lines appear in the individual captions.
+- Church of the Nativity of the Blessed Virgin Mary — Roots.gov.sg
+- Hougang — HDB Towns, Your Home
+- Low Thia Khiang — Wikipedia
+- OpenStreetMap — map data © OpenStreetMap contributors, ODbL
 
 ----------------------------------------------------------------------
 
@@ -46,14 +61,14 @@ Description:
 I was born in 1960 on Jalan Payoh Lai, in what was then the Kangkar area of Hougang. Memory that old gets slippery, so I can't be certain of every detail, but I remember walking to school and to church there for years afterward. The walk from the Upper Serangoon Road junction took about twenty minutes. My favourite shortcut ran along a backlane to the left of Montfort School called Holy Innocents' Lane. I only learned recently, while researching this post, that the name traces back to a cluster of Catholic schools that once shared that stretch of Upper Serangoon Road. Montfort was one of them. Today, neither the lane nor the cemetery that once stood beside it appears on any map. #Shorts
 
 Full story: https://da.gd/UPjPA
-Full-length video: https://youtu.be/Fh7IT4cBG_A
+Full-length video: <paste the main video's URL here after uploading it>
 
-Narration: synthesized voice (Kokoro TTS, open-source, Apache 2.0 license, voice bm_george)
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
 
-Images (Chancery Archives — used by permission of the Chancery Archives, Roman Catholic Archdiocese of Singapore):
-- Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its surrounding complex, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the Holy Innocents' English School building facade, c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the outdoor statue of the Blessed Virgin Mary, Church of the Nativity of the Blessed Virgin Mary, Hougang, Singapore, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+Images (personal photography):
+- Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its surrounding complex, hemmed in by the HDB blocks of Hougang New Town; the gabled building at left carries the same Alpha-and-Omega mark as the old Holy Innocents' English School. Undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The Holy Innocents' English School building facade, c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- Jonathan Chow [REVIEW CREDIT] (2 photos)
 
 ----------------------------------------------------------------------
 
@@ -66,11 +81,12 @@ I was born in 1960 on Jalan Payoh Lai, in what was then the Kangkar area of Houg
 
 Full story: link in bio
 
-Narration: synthesized voice (Kokoro TTS, open-source, Apache 2.0 license, voice bm_george)
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
 
-Images (Chancery Archives — used by permission of the Chancery Archives, Roman Catholic Archdiocese of Singapore):
-- Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its surrounding complex, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the Holy Innocents' English School building facade, c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
-- Black and white photograph of the outdoor statue of the Blessed Virgin Mary, Church of the Nativity of the Blessed Virgin Mary, Hougang, Singapore, undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+Images (personal photography):
+- Aerial shot of the Church of the Nativity of the Blessed Virgin Mary, Hougang, and its surrounding complex, hemmed in by the HDB blocks of Hougang New Town; the gabled building at left carries the same Alpha-and-Omega mark as the old Holy Innocents' English School. Undated. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- The Holy Innocents' English School building facade, c. 1910s. Rev. Fr. Rene Nicolas Collection, courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore. [REVIEW CREDIT]
+- Jonathan Chow [REVIEW CREDIT] (2 photos)
 
 #Singapore #SingaporeHistory #LesserKnownSingapore #History #LearnOnTikTok
