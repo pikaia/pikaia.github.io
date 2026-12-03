@@ -8,6 +8,7 @@ Changes that touched 4 or more posts at once are listed once, under [Site-wide c
 
 First posted 2026-12-02 · `2026-12-01-lim-bo-seng-the-biscuit-maker-who-became-a-resistance-leader.md`
 
+- 2026-12-03: Lim Bo Seng redo: corrected narration, rebuilt videos, new URLs (`63386a2`)
 - 2026-12-02: Published URLs wired in; run artifacts (`8cadda5`)
 - 2026-12-02: Lim Bo Seng: Listen widget, video configs, step 7.0 (`0935d55`)
 
