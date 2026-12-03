@@ -1075,8 +1075,11 @@ First posted 2026-08-16 · last updated 2026-08-30 · `2026-08-16-satay-club-esp
 
 ## The Lane Was Probably Named After My School. Neither Is There Anymore.
 
-First posted 2026-08-16 · last updated 2026-09-04 · `2026-08-16-jalan-payoh-lai-kangkar-montfort-nativity-church.md`
+First posted 2026-08-16 · last updated 2026-12-04 · `2026-08-16-jalan-payoh-lai-kangkar-montfort-nativity-church.md`
 
+- 2026-12-04: Nativity Church redo: Jonathan Chow photos, clone-voice re-cut, December video URLs (`052036d`)
+- 2026-12-04: Nativity Church: last_modified_at bumped for the December photo and video redo (`7ce75be`)
+- 2026-12-03: Nativity Church: Jonathan Chow's December 2026 photos (6 in post, 3 in gallery) (`a060a24`)
 - 2026-09-04: Correct credit to "Mary and Joseph Lee Collection" (`4b1a87f`)
 - 2026-09-04: Maistre portrait: apply IRFA's requested credit format (`6f4eb78`)
 - 2026-09-04: Re-cut video with corrected pronunciations + Maistre portrait (`6190520`)
