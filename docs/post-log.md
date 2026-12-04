@@ -4,6 +4,13 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## The National Theatre: The People's Theatre Under an Open Roof
+
+First posted 2026-12-04 · `2026-12-03-national-theatre-the-peoples-theatre-under-an-open-roof.md`
+
+- 2026-12-04: National Theatre video published (`2f94ef7`)
+- 2026-12-04: National Theatre video configs (`dc6b3aa`)
+
 ## Sungei Buloh: The Prawn Ponds the Birdwatchers Saved
 
 First posted 2026-12-04 · `2026-12-03-sungei-buloh-the-prawn-ponds-the-birdwatchers-saved.md`
