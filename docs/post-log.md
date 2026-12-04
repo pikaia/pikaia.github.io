@@ -4,6 +4,13 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Sungei Buloh: The Prawn Ponds the Birdwatchers Saved
+
+First posted 2026-12-04 · `2026-12-03-sungei-buloh-the-prawn-ponds-the-birdwatchers-saved.md`
+
+- 2026-12-04: Sungei Buloh: published, videos wired in (`3a504fe`)
+- 2026-12-04: Sungei Buloh video configs (`824c41f`)
+
 ## Lim Bo Seng: The Biscuit Maker Who Became a Resistance Leader
 
 First posted 2026-12-02 · `2026-12-01-lim-bo-seng-the-biscuit-maker-who-became-a-resistance-leader.md`
