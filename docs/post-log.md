@@ -4,6 +4,12 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Rochor Centre: The Rainbow Blocks That Are Gone
+
+First posted 2026-12-04 · `2026-12-04-rochor-centre-the-rainbow-blocks-that-are-gone.md`
+
+- 2026-12-05: Rochor Centre production set (`730d6c3`)
+
 ## The National Theatre: The People's Theatre Under an Open Roof
 
 First posted 2026-12-04 · `2026-12-03-national-theatre-the-peoples-theatre-under-an-open-roof.md`
