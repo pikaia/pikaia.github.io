@@ -3126,6 +3126,17 @@ PRONUNCIATION_OVERRIDES = {
     'Dhanabalan': 'dˈɑːnəbɑːlən',
     'downcurved': 'dˈaʊnkɜːvd',
     'Aerie': 'ˈɪəɹiː',
+    'Clemenceau': 'klˈɛmənsoʊ',
+    'Khoon': 'kˈuːn',
+    'Bolshoi': 'bˈɒlʃɔɪ',
+    'Fonteyn': 'fˈɒnteɪn',
+    "Sadler\'s": "sˈædlərz",
+    'Armstrong': 'ˈɑːɹmstɹˌɒŋ',
+    'Ellington': 'ˈɛlɪŋtən',
+    'Mathis': 'mˈæθɪs',
+    'Shirley': 'ʃˈɜːɹliː',
+    'Bassey': 'bˈæsiː',
+    'Talentime': 'tˈæləntˌaɪm',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same

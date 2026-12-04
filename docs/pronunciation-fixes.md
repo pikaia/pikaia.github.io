@@ -514,3 +514,14 @@ always read as their letters.
 | 2026-12-03 | downcurved `dˈaʊnkɜːvd` | Sungei Buloh post (whimbrels' bills) | plain English compound the phonemiser could not handle; dry-run flag |
 | 2026-12-03 | Aerie `ˈɪəɹiː` | Sungei Buloh post (the Aerie tower) | read as "eyrie"; dry-run flag |
 | 2026-12-03 | WWF (allowlist) | Sungei Buloh post | added to KNOWN_LETTER_SPELLED — letter-spelling is the correct reading |
+| 2026-12-04 | Clemenceau `klˈɛmənsoʊ` | National Theatre post (Clemenceau Avenue, by the theatre site) | "KLEM-en-so"; Chris's ruling 2026-12-04 on Seven's proposal |
+| 2026-12-04 | Khoon `kˈuːn` | National Theatre post (Lee Khoon Choy, first Trust chairman) | "KOON"; Chris's ruling 2026-12-04 on Seven's proposal |
+| 2026-12-04 | Bolshoi `bˈɒlʃɔɪ` | National Theatre post (the Bolshoi Ballet) | "BOL-shoy"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Fonteyn `fˈɒnteɪn` | National Theatre post (Dame Margot Fonteyn) | "FON-tayn"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Sadler's `sˈædlərz` | National Theatre post (Sadler's Wells) | "SAD-lerz"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Armstrong `ˈɑːɹmstɹˌɒŋ` | National Theatre post (Louis Armstrong) | "ARM-strong"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Ellington `ˈɛlɪŋtən` | National Theatre post (Duke Ellington) | "ELL-ing-ton"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Mathis `mˈæθɪs` | National Theatre post (Johnny Mathis) | "MATH-iss"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Shirley `ʃˈɜːɹliː` | National Theatre post (Shirley Bassey) | "SHUR-lee"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Bassey `bˈæsiː` | National Theatre post (Shirley Bassey) | "BASS-ee"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Talentime `tˈæləntˌaɪm` | National Theatre post (school Talentime contests) | plain English compound the phonemiser could not handle; dry-run flag |
