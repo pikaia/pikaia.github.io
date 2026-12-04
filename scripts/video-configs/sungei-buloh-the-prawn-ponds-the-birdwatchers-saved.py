@@ -1,0 +1,91 @@
+# Video config: Sungei Buloh - The Prawn Ponds the Birdwatchers Saved (main video).
+IMAGES = {
+    "HERO": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sungei_Buloh_Wetland_Reserve_202408.jpg",
+    "KELONG": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Kelong%2C_Sungei_Buloh_Wetlands_Reserve%2C_Singapore_%281668856843%29.jpg",
+    "RIVER": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sungei_Buloh_Wetland_Reserve_202408_4.jpg",
+    "PONDS": "https://upload.wikimedia.org/wikipedia/commons/6/60/Sungei_Buloh_Wetland_Reserve%2C_Singapore.JPG",
+    "OTTER": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Smooth-coated_Otter_%28Lutrogale_perspicillata%29.jpg",
+    "MANGROVE": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sungei_Buloh_Wetland_Reserve_Interior_1.jpg",
+    "EGRET": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Little_Egret6812%29.jpg",
+    "MUDSKIPPER": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mudskipper%2C_Sungei_Buloh_Wetland_Reserve%2C_Singapore_%2841156657521%29.jpg",
+    "CROC": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Crocodile_with_its_catch%2C_Sungei_Buloh_Wetland_Reserve%2C_Singapore_%2839736311745%29.jpg",
+    "POD": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Kingfisher_Pod%2C_Sungei_Buloh_Wetland_Reserve.jpg",
+    "SUNSET": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Canvas_of_colors%2C_Sungei_Buloh_Wetland_Reserve_sunset%2C_Singapore.jpg",
+    "SIGN": "https://upload.wikimedia.org/wikipedia/commons/3/33/Sungei_Bulah_Wetland_Park_-_panoramio_%281%29.jpg",
+    "PANORAMA": "https://upload.wikimedia.org/wikipedia/commons/2/27/Sungei_Buloh_Wetlands.jpg",
+    "WHIMBREL": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Whimbrel_Q0S0980_-_Flickr_-_Lip_Kee.jpg",
+    "OPENBILL": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Asian_Openbills_at_Sungei_Buloh_Wetland_Reserve%2C_Singapore.jpg",
+    "JCROC": "https://upload.wikimedia.org/wikipedia/commons/9/91/Juvenile_Crocodile%2C_Sungei_Buloh_Wetland_Reserve%2C_Singapore._%2846240916491%29.jpg",
+    "CRAB": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Tree_climbing_crab%2C_Common_nerites_and_a_giant_mudskipper.jpeg",
+    "LIZARD": "https://upload.wikimedia.org/wikipedia/commons/1/14/Monitor_Lizard_-_2.jpg",
+}
+
+SLIDES = [
+    {"img": "HERO", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "PONDS", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "RIVER", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "PANORAMA", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "MANGROVE", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "KELONG", "type": "letterbox", "zoom": [1, 1.04, 1.08], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "PONDS", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "SUNSET", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "EGRET", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "OPENBILL", "type": "letterbox", "zoom": [1, 1.04, 1.08], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "WHIMBREL", "type": "letterbox", "zoom": [1, 1.04, 1.08], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "PONDS", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "RIVER", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "SIGN", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "POD", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "MANGROVE", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "PONDS", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "SIGN", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "CRAB", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "OTTER", "type": "cover", "zoom": [1, 1.06, 1.12], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "OPENBILL", "type": "letterbox", "zoom": [1, 1.04, 1.08], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "LIZARD", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "MUDSKIPPER", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "CROC", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "JCROC", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "CROC", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "SUNSET", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "PANORAMA", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "POD", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "RIVER", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "KELONG", "type": "letterbox", "zoom": [1, 1.04, 1.08], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "EGRET", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "WHIMBREL", "type": "letterbox", "zoom": [1, 1.04, 1.08], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "CROC", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "SUNSET", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+]
+
+SCHEDULE = [
+    (0.0, 0), (13.275, 1), (29.65, 2), (50.725, 3), (59.675, 4),
+    (79.175, 5), (98.725, 6), (118.875, 7), (135.775, 8), (148.75, 9),
+    (164.425, 10), (190.75, 11), (212.425, 12), (237.425, 13), (243.775, 14),
+    (269.925, 15), (295.625, 16), (301.15, 17), (315.6, 18), (331.8, 19),
+    (341.325, 20), (364.95, 21), (385.275, 22), (396.875, 23), (410.375, 24),
+    (434.475, 25), (457.975, 26), (465.45, 27), (494.5, 28), (508.95, 29),
+    (526.6, 30), (553.525, 31), (576.35, 32), (586.925, 33), (608.375, 34),
+    (625.4, 35), (630.225, 36), (638.475, 37),
+]
+TOTAL_DURATION = 657.525
+TIMING_JSON = "audio/sungei-buloh-the-prawn-ponds-the-birdwatchers-saved.timing.json"
+
+AVATAR = {
+    "ranges": [(0, 30), (-30, None)],
+    "corner": "bottom-right",
+    "size": 0.20,
+    "margin": 0.03,
+    "fade": 0.3,
+    "style": "cartoon",
+}
+
+THUMBNAIL = [
+    {"img": "KELONG", "type": "cover", "pan": (0.5, 0.5)},
+    {"img": "PONDS", "type": "cover", "pan": (0.5, 0.5)},
+    {"img": "OTTER", "type": "cover", "pan": (0.5, 0.5)},
+    {"img": "HERO", "type": "cover", "pan": (0.5, 0.5)},
+]

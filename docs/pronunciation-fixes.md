@@ -503,3 +503,14 @@ always read as their letters.
 | 2026-12-02 | Ishak `ɪʃˈɑːk` | Yusof Ishak | the sha as in shark, written with the proper IPA esh; Chris's ruling 2026-12-02, flagged by his ear in published narration; filed for the record, no re-render per Chris; ear-checked by Chris 2026-12-02: correct inside full sentences; the bare name on its own (a two-word fragment) garbles in both preview renders - a short-fragment synthesis artefact, not a defect of the override; post titles are full phrases, so the fragment case does not arise in practice |
 | 2026-12-02 | Perak | Lim Bo Seng post (published narration, sentence 37) | misaki phonemised it without flagging, but read it as "Pera" — the final k dropped; caught by Chris's ear in the published video |
 | 2026-12-02 | Perak `pˈɛrɑk` | Lim Bo Seng post | the Malay state name with the final k sounded ("PEH-rak"); Chris's ruling 2026-12-02; filed for the record, no re-render of the published video; ear-checked by Chris 2026-12-02 (rocket on the preview clip): the k sounds, correct |
+| 2026-12-03 | sungei `sˈʊŋaɪ`, sungai `sˈuŋaɪ`, buloh `bˈuːloʊ` | Sungei Buloh post (etymology sentence) | lowercase forms added to mirror the settled capitalised entries — the dictionary is case-sensitive and the dry run flagged the lowercase words mid-sentence |
+| 2026-12-03 | Tiew `tˈiːaʊ` | Sungei Buloh post (Neo Tiew Road and Neo Tiew Crescent) | "TEE-ow"; Chris's ruling 2026-12-03 on Seven's proposal |
+| 2026-12-03 | Ngim `ŋˈɪm` | Sungei Buloh post (Rexon Ngim, of the six-man 1987 proposal) | one syllable, as in the end of "singing" plus "im"; Chris's ruling 2026-12-03 on Seven's proposal |
+| 2026-12-03 | agro-technology `ˈæɡɹoʊ tɛknˈɒlədʒi` | Sungei Buloh post (dry run) | the hyphenated compound was unphonemisable (the unhyphenated "agrotechnology" in a later sentence passed unaided) |
+| 2026-12-03 | Briffett `bɹˈɪfɪt` | Sungei Buloh post (Clive Briffett) | "BRIF-it"; sourced by Seven, dry-run flag |
+| 2026-12-03 | Rexon `ɹˈɛksɒn` | Sungei Buloh post (Rexon Ngim) | "REX-on"; sourced by Seven, dry-run flag |
+| 2026-12-03 | Subaraj `sˈuːbəɹɑːdʒ` | Sungei Buloh post (R. Subaraj) | "SOO-buh-raj"; sourced by Seven, dry-run flag |
+| 2026-12-03 | Dhanabalan `dˈɑːnəbɑːlən` | Sungei Buloh post (S. Dhanabalan) | "DAH-nuh-BAH-lun"; sourced by Seven, dry-run flag |
+| 2026-12-03 | downcurved `dˈaʊnkɜːvd` | Sungei Buloh post (whimbrels' bills) | plain English compound the phonemiser could not handle; dry-run flag |
+| 2026-12-03 | Aerie `ˈɪəɹiː` | Sungei Buloh post (the Aerie tower) | read as "eyrie"; dry-run flag |
+| 2026-12-03 | WWF (allowlist) | Sungei Buloh post | added to KNOWN_LETTER_SPELLED — letter-spelling is the correct reading |

@@ -39,6 +39,7 @@ import sys
 import warnings
 
 BACK_LINK_RE = re.compile(r"^\[←\s*Back to all posts\]\(/\)$")
+MORE_PHOTOS_LINK_RE = re.compile(r"^\[More photos:[^\]]*\]\([^)]*\)$")
 GALLERY_LINK_RE = re.compile(r"\[See[^\]]*\]\([^)]*\)")
 # URL part balances one level of parens (same fix as MD_IMG_RE below) so a
 # Sources-list link whose URL contains a literal "(...)" - e.g. a Commons
@@ -598,7 +599,7 @@ PRONUNCIATION_OVERRIDES = {
                               # middle "ju" short and unstressed
     "Singapura": "sˌɪŋɡəpˈuːrɑː",  # Malay for Singapore - "sing-ga-POO-ra"
     "Yusof": "jˈuːsɒf",       # "YOO-sof" - Yusof bin Ishak, first president
-    "Ishak": "ɪshˈɑːk",       # "is-HAHK" - audible /h/ between the
+    "Ishak": "ɪʃˈɑːk",   # "ish-SHAHK" - sha as in shark (Chris, 2026-12-02)
                               # syllables (per Chris), not "ish-AHK"
     "Rajaratnam": "rˌɑːdʒɑːɹˈatnəm",  # "rah-jah-RAT-nam" - S. Rajaratnam.
                               # Second syllable is a full "jah" (dʒɑː);
@@ -3091,6 +3092,7 @@ PRONUNCIATION_OVERRIDES = {
     "Tapah": "tˈɑːpɑː",
     "Blantan": "blˈɑːntɑːn",
     "Loewen": "lˈəʊən",
+    "Perak": "pˈɛrɑk",   # "PEH-rak" - final k sounded; read as "Pera" in the Lim Bo Seng narration (Chris, 2026-12-02)
     "Satumu's": "sɑːtˈuːmuːz",
     "Bennett": "bˈɛnɪt",
     "lightkeeper": "lˈaɪtkiːpər",
@@ -3112,6 +3114,18 @@ PRONUNCIATION_OVERRIDES = {
     "Conrad's": 'kˈɒnrædz',
     'Duncan': 'dˈʌŋkən',
     'Woodleigh': 'wˈʊdliː',
+    'sungei': 'sˈʊŋaɪ',
+    'sungai': 'sˈuŋaɪ',
+    'buloh': 'bˈuːloʊ',
+    'agro-technology': 'ˈæɡɹoʊ tɛknˈɒlədʒi',
+    'Tiew': 'tˈiːaʊ',
+    'Ngim': 'ŋˈɪm',
+    'Briffett': 'bɹˈɪfɪt',
+    'Rexon': 'ɹˈɛksɒn',
+    'Subaraj': 'sˈuːbəɹɑːdʒ',
+    'Dhanabalan': 'dˈɑːnəbɑːlən',
+    'downcurved': 'dˈaʊnkɜːvd',
+    'Aerie': 'ˈɪəɹiː',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same
@@ -3429,6 +3443,8 @@ def _process_block(block: str, narrative: list[str]) -> bool:
         return True  # section heading - reader navigation, not narrated
     if BACK_LINK_RE.match(block):
         return True
+    if MORE_PHOTOS_LINK_RE.match(block):
+        return True  # gallery pointer - reader navigation, not narrated
     if ITALIC_CAPTION_RE.match(block) and not block.startswith("**"):
         return True  # image caption
 
@@ -4164,7 +4180,7 @@ KNOWN_LETTER_SPELLED = {
     "NXP",
     "UMC",
     "VSMC",
-    "OKH", "EDP", "BG", "SLNG", "PNG", "FSRU", "SBS", }
+    "OKH", "EDP", "BG", "SLNG", "PNG", "FSRU", "SBS", "WWF", }
 
 _letter_phoneme_cache: dict[str, str] = {}
 
