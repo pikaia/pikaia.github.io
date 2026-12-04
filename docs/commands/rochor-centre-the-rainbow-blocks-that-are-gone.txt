@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/rochor-centre-the-rainbow-blocks-that-are-gone.log
 
+{ echo; date; echo "=== 7.0 Build the Short narration audio (pick-based) ==="
+  cmd=(python scripts/build_short_audio.py rochor-centre-the-rainbow-blocks-that-are-gone "0,2,9,15,24,26,30,33,40,43,50,54")
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/rochor-centre-the-rainbow-blocks-that-are-gone.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/rochor-centre-the-rainbow-blocks-that-are-gone-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo

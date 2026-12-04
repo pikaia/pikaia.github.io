@@ -525,3 +525,9 @@ always read as their letters.
 | 2026-12-04 | Shirley `ʃˈɜːɹliː` | National Theatre post (Shirley Bassey) | "SHUR-lee"; sourced by Seven, dry-run flag |
 | 2026-12-04 | Bassey `bˈæsiː` | National Theatre post (Shirley Bassey) | "BASS-ee"; sourced by Seven, dry-run flag |
 | 2026-12-04 | Talentime `tˈæləntˌaɪm` | National Theatre post (school Talentime contests) | plain English compound the phonemiser could not handle; dry-run flag |
+| 2026-12-04 | carpark `kˈɑːɹpˌɑːɹk` | Rochor Centre post (the semi-basement carpark, and the barricaded carpark) | plain English compound the phonemiser could not handle; dry-run flag |
+| 2026-12-04 | kongsi `kˈɔŋsiː` | Rochor Centre post (Rochore Kongsi Home for the Aged) | "KONG-see"; sourced by Seven, dry-run flag |
+| 2026-12-04 | Fa `fˈɑ` | Rochor Centre post (Song Fa Bak Kut Teh) | the "ah" of "far", short and flat, no r; Chris's ruling 2026-12-04 after four audition renders |
+| 2026-12-04 | Kut `kˈʊt` | Rochor Centre post (Song Fa Bak Kut Teh) | short "koot"; sourced by Seven, approved in the same audition round |
+| 2026-12-04 | Khaw `kˈɔː` | Rochor Centre post (Minister Khaw Boon Wan) | "kaw"; Seven's proposal, dry-run flag |
+| 2026-12-04 | Trivista `tɹˈiːvɪstɑː` | Rochor Centre post (Kallang Trivista) | "tree-VIS-tah"; Seven's proposal, dry-run flag |

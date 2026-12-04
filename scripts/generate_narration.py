@@ -3137,6 +3137,12 @@ PRONUNCIATION_OVERRIDES = {
     'Shirley': 'ʃˈɜːɹliː',
     'Bassey': 'bˈæsiː',
     'Talentime': 'tˈæləntˌaɪm',
+    'carpark': 'kˈɑːɹpˌɑːɹk',
+    'kongsi': 'kˈɔŋsiː',
+    'Fa': 'fˈɑ',
+    'Kut': 'kˈʊt',
+    'Khaw': 'kˈɔː',
+    'Trivista': 'tɹˈiːvɪstɑː',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same
