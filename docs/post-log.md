@@ -4,10 +4,17 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Golden Mile Complex: The Vertical City That Became Little Thailand
+
+First posted 2026-12-05 · `2026-12-05-golden-mile-complex-the-vertical-city-that-became-little-thailand.md`
+
+- 2026-12-06: Golden Mile Complex: video configs and pronunciation batch (`c9f8d52`)
+
 ## The 2004 Blackout: The Night the Lights Really Did Go Out
 
 First posted 2026-12-05 · `2026-12-04-the-2004-blackout-the-night-the-lights-really-did-go-out.md`
 
+- 2026-12-05: The 2004 Blackout: published URLs wired in (`5dfe4fe`)
 - 2026-12-05: The 2004 Blackout: configs and narration fixes (`dfbd3f4`)
 
 ## Rochor Centre: The Rainbow Blocks That Are Gone
