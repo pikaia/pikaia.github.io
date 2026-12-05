@@ -93,6 +93,14 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/golden-mile-complex-the-vertical-city-that-became-little-thailand.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio (sentence pick) ==="
+  cmd=(python scripts/build_short_audio.py golden-mile-complex-the-vertical-city-that-became-little-thailand 0,1,3,13,17,34,39,48,50,54,57,60)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/golden-mile-complex-the-vertical-city-that-became-little-thailand.log
+
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/golden-mile-complex-the-vertical-city-that-became-little-thailand-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo

@@ -541,3 +541,14 @@ always read as their letters.
 | 2026-12-04 | interconnector `ˌɪntəɹkənˈɛktəɹ` | The 2004 Blackout post (the Malaysia electricity interconnector) | plain English compound the phonemiser could not handle; audition approved by Chris 2026-12-04 |
 | 2026-12-04 | Eunos `jˈuːnɒs` | The 2004 Blackout post (Jalan Eunos, in the EMA area list) | "YOO-nos"; dry-run flag |
 | 2026-12-04 | Buona `bwˈoʊnə` | The 2004 Blackout post (Buona Vista, in the EMA area list) | "BWOH-nuh"; dry-run flag |
+| 2026-12-05 | Oon `ˈuːn` | Golden Mile Complex post (Gan Eng Oon) | "oon", long oo; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Reyner `rˈeɪnəɹ` | Golden Mile Complex post (Reyner Banham) | "RAY-ner"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Banham `bˈænəm` | Golden Mile Complex post (Reyner Banham) | "BAN-um"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Metabolist `mətˈæbəlɪst` | Golden Mile Complex post (Japanese Metabolist ideas) | "meh-TAB-uh-list"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Le `lə` | Golden Mile Complex post (Le Corbusier) | "luh"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Corbusier's `kɔːɹbˈuːziˌeɪz` | Golden Mile Complex post (Le Corbusier's linear city) | "kor-BOO-zee-ay" plus possessive; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Singha `sˈɪŋhɑ` | Golden Mile Complex post (Singha beer) | "SING-hah"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | mookata `muːkˈɑtɑ` | Golden Mile Complex post (mookata restaurants) | "moo-KAH-tah"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Koolhaas `kˈuːlhɑs` | Golden Mile Complex post (Rem Koolhaas) | "KOOL-hahs"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Aperia `əpˈiːɹiə` | Golden Mile Complex post (Aperia Mall) | "ah-PEER-ee-ah"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Aurea `aʊɹˈiːə` | Golden Mile Complex post (Aurea tower) | "ow-REE-ah"; dry-run flag, approved by Chris 2026-12-05 |

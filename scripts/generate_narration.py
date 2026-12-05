@@ -3153,6 +3153,17 @@ PRONUNCIATION_OVERRIDES = {
     'interconnector': 'ˌɪntəɹkənˈɛktəɹ',
     'Eunos': 'jˈuːnɒs',
     'Buona': 'bwˈoʊnə',
+    'Oon': 'ˈuːn',
+    'Reyner': 'rˈeɪnəɹ',
+    'Banham': 'bˈænəm',
+    'Metabolist': 'mətˈæbəlɪst',
+    'Le': 'lə',
+    "Corbusier's": 'kɔːɹbˈuːziˌeɪz',
+    'Singha': 'sˈɪŋhɑ',
+    'mookata': 'muːkˈɑtɑ',
+    'Koolhaas': 'kˈuːlhɑs',
+    'Aperia': 'əpˈiːɹiə',
+    'Aurea': 'aʊɹˈiːə',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same
@@ -4207,7 +4218,7 @@ KNOWN_LETTER_SPELLED = {
     "NXP",
     "UMC",
     "VSMC",
-    "OKH", "EDP", "BG", "SLNG", "PNG", "FSRU", "SBS", "WWF", }
+    "OKH", "EDP", "BG", "SLNG", "PNG", "FSRU", "SBS", "WWF",  "DP",}
 
 _letter_phoneme_cache: dict[str, str] = {}
 
