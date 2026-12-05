@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/the-2004-blackout-the-night-the-lights-really-did-go-out.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio (sentence picks) ==="
+  cmd=(python scripts/build_short_audio.py the-2004-blackout-the-night-the-lights-really-did-go-out 0,2,3,8,18,22,23,32,33,38,41,45,48)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/the-2004-blackout-the-night-the-lights-really-did-go-out.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/the-2004-blackout-the-night-the-lights-really-did-go-out-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo

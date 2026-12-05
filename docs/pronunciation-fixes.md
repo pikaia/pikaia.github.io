@@ -531,3 +531,13 @@ always read as their letters.
 | 2026-12-04 | Kut `kˈʊt` | Rochor Centre post (Song Fa Bak Kut Teh) | short "koot"; sourced by Seven, approved in the same audition round |
 | 2026-12-04 | Khaw `kˈɔː` | Rochor Centre post (Minister Khaw Boon Wan) | "kaw"; Seven's proposal, dry-run flag |
 | 2026-12-04 | Trivista `tɹˈiːvɪstɑː` | Rochor Centre post (Kallang Trivista) | "tree-VIS-tah"; Seven's proposal, dry-run flag |
+| 2026-12-04 | 9:56 `nˈaɪn fˈɪfti sˈɪks` | The 2004 Blackout post (the valve failure time) | read as the full time "nine fifty-six"; dry-run flag |
+| 2026-12-04 | 10:04 `tˈɛn ˈoʊ fˈɔːɹ` | The 2004 Blackout post (the emergency shutdown) | read as "ten oh four"; dry-run flag |
+| 2026-12-04 | 10:10 `tˈɛn tˈɛn` | The 2004 Blackout post (the blackout begins) | read as "ten ten"; dry-run flag |
+| 2026-12-04 | 10:26 `tˈɛn twˈɛnti sˈɪks` | The 2004 Blackout post (restoration begins) | read as "ten twenty-six"; dry-run flag |
+| 2026-12-04 | 11:58 `ɪlˈɛvən fˈɪfti ˈeɪt` | The 2004 Blackout post (supply fully restored) | read as "eleven fifty-eight"; dry-run flag |
+| 2026-12-04 | jammed `dʒˈæmd` | The 2004 Blackout post (the talkback radio lines jammed) | plain English word the phonemiser could not handle; audition approved by Chris 2026-12-04 |
+| 2026-12-04 | Cogen `kˈoʊdʒɛn` | The 2004 Blackout post (Sembcorp Cogen) | "KOH-jen"; dry-run flag |
+| 2026-12-04 | interconnector `ˌɪntəɹkənˈɛktəɹ` | The 2004 Blackout post (the Malaysia electricity interconnector) | plain English compound the phonemiser could not handle; audition approved by Chris 2026-12-04 |
+| 2026-12-04 | Eunos `jˈuːnɒs` | The 2004 Blackout post (Jalan Eunos, in the EMA area list) | "YOO-nos"; dry-run flag |
+| 2026-12-04 | Buona `bwˈoʊnə` | The 2004 Blackout post (Buona Vista, in the EMA area list) | "BWOH-nuh"; dry-run flag |

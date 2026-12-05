@@ -3143,6 +3143,16 @@ PRONUNCIATION_OVERRIDES = {
     'Kut': 'kˈʊt',
     'Khaw': 'kˈɔː',
     'Trivista': 'tɹˈiːvɪstɑː',
+    '9:56': 'nˈaɪn fˈɪfti sˈɪks',
+    '10:04': 'tˈɛn ˈoʊ fˈɔːɹ',
+    '10:10': 'tˈɛn tˈɛn',
+    '10:26': 'tˈɛn twˈɛnti sˈɪks',
+    '11:58': 'ɪlˈɛvən fˈɪfti ˈeɪt',
+    'jammed': 'dʒˈæmd',
+    'Cogen': 'kˈoʊdʒɛn',
+    'interconnector': 'ˌɪntəɹkənˈɛktəɹ',
+    'Eunos': 'jˈuːnɒs',
+    'Buona': 'bwˈoʊnə',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same
