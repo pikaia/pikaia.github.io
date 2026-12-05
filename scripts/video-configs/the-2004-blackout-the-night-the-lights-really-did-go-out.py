@@ -10,7 +10,7 @@ IMAGES = {
     "TUAS": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Kraftwerk_Tuas.jpg",
     "SERAYA": "https://upload.wikimedia.org/wikipedia/commons/d/db/Power_Seraya_Power_Station.jpg",
     "SENOKO": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Senoko_Power_Station.JPG",
-    "CBD": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Singapore_Skyline_at_Dusk.jpg/1920px-Singapore_Skyline_at_Dusk.jpg",
+    "CBD": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg/1920px-Skylines_of_the_Central_Business_District%2C_Singapore_at_dusk.jpg",
     "PANO": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Panorama_view_of_Singapore_Senoko_power_station_from_in_front_of_Zon_Hotel_in_Malaysia_-_panoramio.jpg",
     "STRAITS": "https://upload.wikimedia.org/wikipedia/commons/6/68/Johor_Straits_3.jpg",
     "JURONG2011": "/assets/images/2004-blackout/jurong-island-2011.jpg",
