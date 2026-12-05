@@ -23,7 +23,6 @@ Apply the same lens to new additions: if a quick Commons check looks promising, 
 
 - **Bukit Brown: the cemetery the highway cut through** - Singapore's first Chinese municipal cemetery, opened in 1922, resting place of pioneers such as Ong Sam Leong; part of it was exhumed for the Lornie Highway (opened 2018) after volunteers documented thousands of its graves.
 
-- **Golden Mile Complex: the Little Thailand that was conserved** - the 1973 brutalist block on Beach Road, for decades Singapore's Thai centre; sold en bloc in 2022, yet gazetted for conservation in 2021 - the first large modern building conserved here - so its frame stays while its Thai tenants scattered. *(Images: verify at pick time.)*
 ## People
 
 
