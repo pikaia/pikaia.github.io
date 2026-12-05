@@ -4,10 +4,17 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## The 2004 Blackout: The Night the Lights Really Did Go Out
+
+First posted 2026-12-05 · `2026-12-04-the-2004-blackout-the-night-the-lights-really-did-go-out.md`
+
+- 2026-12-05: The 2004 Blackout: configs and narration fixes (`dfbd3f4`)
+
 ## Rochor Centre: The Rainbow Blocks That Are Gone
 
 First posted 2026-12-04 · `2026-12-04-rochor-centre-the-rainbow-blocks-that-are-gone.md`
 
+- 2026-12-05: Rochor Centre (`dedcdf0`)
 - 2026-12-05: Rochor Centre production set (`730d6c3`)
 
 ## The National Theatre: The People's Theatre Under an Open Roof
