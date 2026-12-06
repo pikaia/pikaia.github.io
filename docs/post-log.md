@@ -4,10 +4,17 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Labrador Battery: The Guns Above the Western Approach
+
+First posted 2026-12-06 · `2026-12-05-labrador-battery-the-guns-above-the-western-approach.md`
+
+- 2026-12-06: Labrador Battery: video configs and pronunciation batch (`b10da4c`)
+
 ## Golden Mile Complex: The Vertical City That Became Little Thailand
 
 First posted 2026-12-05 · `2026-12-05-golden-mile-complex-the-vertical-city-that-became-little-thailand.md`
 
+- 2026-12-06: Golden Mile Complex: published URLs wired in (`a218c4f`)
 - 2026-12-06: Golden Mile Complex: video configs and pronunciation batch (`c9f8d52`)
 
 ## The 2004 Blackout: The Night the Lights Really Did Go Out
