@@ -552,3 +552,12 @@ always read as their letters.
 | 2026-12-05 | Koolhaas `kˈuːlhɑs` | Golden Mile Complex post (Rem Koolhaas) | "KOOL-hahs"; dry-run flag, approved by Chris 2026-12-05 |
 | 2026-12-05 | Aperia `əpˈiːɹiə` | Golden Mile Complex post (Aperia Mall) | "ah-PEER-ee-ah"; dry-run flag, approved by Chris 2026-12-05 |
 | 2026-12-05 | Aurea `aʊɹˈiːə` | Golden Mile Complex post (Aurea tower) | "ow-REE-ah"; dry-run flag, approved by Chris 2026-12-05 |
+| 2026-12-05 | Berlayer | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as ber-LAY-er. |
+| 2026-12-05 | Berlayar | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as ber-LIE-yar. |
+| 2026-12-05 | Zheng | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as JUNG. |
+| 2026-12-05 | Chermin | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as CHER-min. |
+| 2026-12-05 | Mk | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'Mark'. |
+| 2026-12-05 | VII | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'seven'. |
+| 2026-12-05 | VIIs | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'sevens'. |
+| 2026-12-05 | II | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'two'. |
+| 2026-12-05 | BL, NHB | Labrador Battery draft dry run: letter-spelled and correct (breech-loading; National Heritage Board); added to KNOWN_LETTER_SPELLED allowlist. |

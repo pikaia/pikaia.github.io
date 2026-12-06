@@ -1,0 +1,100 @@
+# Video config: Labrador Battery - The Guns Above the Western Approach (main video).
+# Thirteen-image pool (post + gallery). The small Dragon's Teeth replica
+# photo letterboxes; everything else covers.
+IMAGES = {
+    "DRAGON": "https://upload.wikimedia.org/wikipedia/commons/b/b8/LongYaMen-20060813.jpg",
+    "HERO": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fort_Pasir_Panjang%2C_Singapore.jpg/1920px-Fort_Pasir_Panjang%2C_Singapore.jpg",
+    "TUN1": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Labrador_tunnel_1_entrance_20060419.jpg/1920px-Labrador_tunnel_1_entrance_20060419.jpg",
+    "PROFILE": "https://upload.wikimedia.org/wikipedia/commons/6/63/Labrador_gun_emplacement_4_gun_profile_20060419.jpg",
+    "OLDFORT": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Labrador_Park_Old_Fort.jpg/1920px-Labrador_Park_Old_Fort.jpg",
+    "CLIFF": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Labrador_Park_cliff_overlooking_sea_20060419.jpg",
+    "CHANNEL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Labrador_Nature_Reserve_12-11-2023%2840%29.jpg/1920px-Labrador_Nature_Reserve_12-11-2023%2840%29.jpg",
+    "GUNREAR": "https://upload.wikimedia.org/wikipedia/commons/7/77/Labrador_gun_emplacement_4_gun_rear_20060419.jpg",
+    "OBS": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Labrador_observation_post_20060419.jpg/1920px-Labrador_observation_post_20060419.jpg",
+    "TUN2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Labrador_tunnel_2_entrance_20060419.jpg/1920px-Labrador_tunnel_2_entrance_20060419.jpg",
+    "STORE": "https://upload.wikimedia.org/wikipedia/commons/d/da/Labrador_1892_storeroom_20060419.jpg",
+    "ENTRANCE": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Labrador_old_fort_entrance_20060419.jpg",
+    "PORT": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pasir_Panjang_port_from_Labrador_1_20060419.jpg",
+}
+
+SLIDES = [
+    {"img": "HERO", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "CLIFF", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "DRAGON", "type": "letterbox", "zoom": [1.1, 1.05, 1], "pan": [(0.5, 0.5), (0.5, 0.5), (0.5, 0.5)]},
+    {"img": "PORT", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "CHANNEL", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "PROFILE", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "TUN1", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "TUN2", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "STORE", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "PROFILE", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "OBS", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "OLDFORT", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "OBS", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "PROFILE", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "GUNREAR", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "PROFILE", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "GUNREAR", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "CLIFF", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "OLDFORT", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "TUN2", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "HERO", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "PROFILE", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "CHANNEL", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "PORT", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+    {"img": "ENTRANCE", "type": "cover", "zoom": [1.1, 1.05, 1], "pan": [(0.53, 0.5), (0.5, 0.5), (0.47, 0.5)]},
+    {"img": "CHANNEL", "type": "cover", "zoom": [1, 1.05, 1.1], "pan": [(0.47, 0.5), (0.5, 0.5), (0.53, 0.5)]},
+]
+
+SCHEDULE = [
+    (0.0, 0),
+    (21.1, 1),
+    (28.5, 2),
+    (50.5, 3),
+    (79.6, 4),
+    (92.2, 5),
+    (108.775, 6),
+    (135.975, 7),
+    (158.0, 8),
+    (174.775, 9),
+    (193.95, 10),
+    (207.875, 11),
+    (225.725, 12),
+    (236.85, 13),
+    (256.375, 14),
+    (279.65, 15),
+    (297.65, 16),
+    (316.975, 17),
+    (345.125, 18),
+    (348.325, 19),
+    (376.425, 20),
+    (379.65, 21),
+    (406.05, 22),
+    (425.475, 23),
+    (446.625, 24),
+    (469.6, 25),
+    (483.175, 26),
+    (511.325, 27),
+    (535.675, 28),
+]
+TOTAL_DURATION = 555.2
+TIMING_JSON = "audio/labrador-battery-the-guns-above-the-western-approach.timing.json"
+
+AVATAR = {
+    "ranges": [(0, 30), (-30, None)],
+    "corner": "bottom-right",
+    "size": 0.20,
+    "margin": 0.03,
+    "fade": 0.3,
+    "style": "cartoon",
+}
+
+THUMBNAIL = [
+    {"img": "HERO", "type": "cover", "pan": (0.5, 0.5)},
+    {"img": "PROFILE", "type": "cover", "pan": (0.5, 0.5)},
+    {"img": "TUN1", "type": "cover", "pan": (0.5, 0.5)},
+    {"img": "CLIFF", "type": "cover", "pan": (0.5, 0.5)},
+]
