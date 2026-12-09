@@ -215,9 +215,9 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 
 { echo; date; echo "=== 11. Wire the published URLs into the post ==="
   cmd=(python scripts/build_watch_widget.py _posts/2026-12-08-first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906.md scripts/video-configs/first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906.py 
-  --youtube-url https://youtu.be/...
-  --shorts-url https://youtube.com/shorts/...
-   --tiktok-url https://www.tiktok.com/@lesserknownsingapore/video/...
+  --youtube-url https://youtu.be/BxwaZN87Pz8
+  --shorts-url https://youtube.com/shorts/DD5YhamkRX0
+   --tiktok-url https://www.tiktok.com/@lesserknownsingapore/video/7717437547063872781
   )
   echo "\$ ${cmd[*]}"; echo
   time "${cmd[@]}"
