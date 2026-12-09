@@ -3172,6 +3172,7 @@ PRONUNCIATION_OVERRIDES = {
     'VII': 'ˈsɛvən',
     'VIIs': 'ˈsɛvənz',
     'II': 'tuː',
+    'Edison-Swan': 'ˈɛdɪsən swɒn',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same

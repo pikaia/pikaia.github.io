@@ -93,6 +93,13 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio (pick string) ==="
+  cmd=(python scripts/build_short_audio.py first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906 0,1,4,5,6,11,24,27,29,37,38,40,45,47,56,57,58)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906.log
+
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo

@@ -561,3 +561,4 @@ always read as their letters.
 | 2026-12-05 | VIIs | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'sevens'. |
 | 2026-12-05 | II | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'two'. |
 | 2026-12-05 | BL, NHB | Labrador Battery draft dry run: letter-spelled and correct (breech-loading; National Heritage Board); added to KNOWN_LETTER_SPELLED allowlist. |
+| 2026-12-08 | Edison-Swan | ˈɛdɪsən swɒn | Hyphenated name misaki cannot phonemize; read as 'Edison Swan' (First Currents). |
