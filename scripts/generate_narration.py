@@ -3173,6 +3173,19 @@ PRONUNCIATION_OVERRIDES = {
     'VIIs': 'ˈsɛvənz',
     'II': 'tuː',
     'Edison-Swan': 'ˈɛdɪsən swɒn',
+    'Gofukuten': 'ɡəʊfʊkʊˈtɛn',
+    'Echigo': 'ˈɛtʃɪɡəʊ',
+    'Takahashi': 'tɑːkəˈhɑːʃi',
+    'Chubei': 'ˈtʃuːbeɪ',
+    'Kashiwazaki': 'kəʃɪwəˈzɑːki',
+    'koagari': 'kəʊəˈɡɑːri',
+    'Malabar': 'ˈmæləbɑː',
+    'Hylam': 'ˈhaɪləm',
+    'Koyama': 'kəʊˈjɑːmə',
+    'Nihon': 'ˈniːhɒn',
+    'Shokai': 'ˈʃəʊkaɪ',
+    'Maruju': 'məˈruːdʒuː',
+    'Ninomiya': 'nɪnəˈmiːjə',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same

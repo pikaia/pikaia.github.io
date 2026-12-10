@@ -562,3 +562,16 @@ always read as their letters.
 | 2026-12-05 | II | Labrador Battery draft dry run: misaki could not phonemise it; added override so it is read as read as 'two'. |
 | 2026-12-05 | BL, NHB | Labrador Battery draft dry run: letter-spelled and correct (breech-loading; National Heritage Board); added to KNOWN_LETTER_SPELLED allowlist. |
 | 2026-12-08 | Edison-Swan | ˈɛdɪsən swɒn | Hyphenated name misaki cannot phonemize; read as 'Edison Swan' (First Currents). |
+| 2026-12-09 | Gofukuten | ɡəʊfʊkʊˈtɛn | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as goh-foo-koo-TEN. |
+| 2026-12-09 | Echigo | ˈɛtʃɪɡəʊ | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as ETCH-ee-goh. |
+| 2026-12-09 | Takahashi | tɑːkəˈhɑːʃi | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as tah-kah-HAH-shee. |
+| 2026-12-09 | Chubei | ˈtʃuːbeɪ | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as CHOO-bay. |
+| 2026-12-09 | Kashiwazaki | kəʃɪwəˈzɑːki | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as kah-shee-wah-ZAH-kee. |
+| 2026-12-09 | koagari | kəʊəˈɡɑːri | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as koh-ah-GAH-ree. |
+| 2026-12-09 | Malabar | ˈmæləbɑː | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as MAL-uh-bar. |
+| 2026-12-09 | Hylam | ˈhaɪləm | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as HIGH-lum. |
+| 2026-12-09 | Koyama | kəʊˈjɑːmə | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as koh-YAH-mah. |
+| 2026-12-09 | Nihon | ˈniːhɒn | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as nee-HON. |
+| 2026-12-09 | Shokai | ˈʃəʊkaɪ | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as SHOH-kye. |
+| 2026-12-09 | Maruju | məˈruːdʒuː | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as mah-ROO-joo. |
+| 2026-12-09 | Ninomiya | nɪnəˈmiːjə | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as nee-noh-MEE-yah. |
