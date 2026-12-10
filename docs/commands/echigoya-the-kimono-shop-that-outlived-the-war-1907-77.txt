@@ -93,6 +93,12 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
   echo
 } 2>&1 | tee -a logs/echigoya-the-kimono-shop-that-outlived-the-war-1907-77.log
 
+{ echo; date; echo "=== 7.0 Build the Short audio ==="
+  cmd=(python scripts/build_short_audio.py echigoya-the-kimono-shop-that-outlived-the-war-1907-77 0,1,2,4,9,12,16,22,23,28,31,32,36,41)
+  echo "\$ ${cmd[*]}"; echo
+  time "${cmd[@]}"
+  echo
+} 2>&1 | tee -a logs/echigoya-the-kimono-shop-that-outlived-the-war-1907-77.log
 { echo; date; echo "=== 7.1 Check smoothness (Short) ==="
   cmd=(python scripts/watch_video_lib.py --config scripts/video-configs/echigoya-the-kimono-shop-that-outlived-the-war-1907-77-short.py --check-only)
   echo "\$ ${cmd[*]}"; echo
