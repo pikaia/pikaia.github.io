@@ -4,6 +4,14 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Echigoya: The Kimono Shop That Outlived the War, 1907–1977
+
+First posted 2026-12-10 · `2026-12-09-echigoya-the-kimono-shop-that-outlived-the-war-1907-77.md`
+
+- 2026-12-10: Wire Echigoya watch links (`5ea44a5`)
+- 2026-12-10: Echigoya: fix floated caption markup (`66ffea2`)
+- 2026-12-10: Echigoya: video configs and command file (`8bccc14`)
+
 ## First Currents: Trams, Docks and the Mackenzie Road Power Station, 1897–1906
 
 First posted 2026-12-09 · `2026-12-08-first-currents-trams-docks-and-the-mackenzie-road-power-station-1897-1906.md`
