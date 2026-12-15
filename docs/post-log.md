@@ -4,6 +4,13 @@ Every post on the site, newest first, with the date it was first posted and its 
 
 Changes that touched 4 or more posts at once are listed once, under [Site-wide changes](#site-wide-changes), not under each post.
 
+## Amelia Earhart: One Night at Kallang, 1937
+
+First posted 2026-12-15 · `2026-12-15-amelia-earhart-one-night-at-kallang-1937.md`
+
+- 2026-12-15: Earhart at Kallang: wire YouTube and Shorts URLs (`3025adc`)
+- 2026-12-15: Earhart at Kallang: narration, Watch widget, video and Short (`0a11b68`)
+
 ## Echigoya: The Kimono Shop That Outlived the War, 1907–1977
 
 First posted 2026-12-10 · `2026-12-09-echigoya-the-kimono-shop-that-outlived-the-war-1907-77.md`
