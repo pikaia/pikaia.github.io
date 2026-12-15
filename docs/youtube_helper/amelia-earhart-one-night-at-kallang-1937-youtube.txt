@@ -42,7 +42,7 @@ Description:
 On Sunday evening, 20 June 1937, a silver twin-engined aeroplane came down out of the equatorial sky and landed on a circular grass field beside the Kallang Basin. It was 5:25 p.m. The airport beneath it was eight days old. #Shorts
 
 Full story: https://da.gd/ZLMX71
-Full-length video: <paste the main video's URL here after uploading it>
+Full-length video: https://youtu.be/gJ02zXDP64A
 
 Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
 
