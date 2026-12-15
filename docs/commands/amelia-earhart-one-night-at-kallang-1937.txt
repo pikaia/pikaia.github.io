@@ -208,8 +208,8 @@ powershell.exe -c '(New-Object Media.SoundPlayer "C:\Windows\Media\Windows Notif
 
 { echo; date; echo "=== 11. Wire the published URLs into the post ==="
   cmd=(python scripts/build_watch_widget.py _posts/2026-12-15-amelia-earhart-one-night-at-kallang-1937.md scripts/video-configs/amelia-earhart-one-night-at-kallang-1937.py 
-  --youtube-url https://youtu.be/...
-  --shorts-url https://youtube.com/shorts/...
+  --youtube-url https://youtu.be/gJ02zXDP64A
+  --shorts-url https://youtube.com/shorts/qEeRSF6vz88
    --tiktok-url https://www.tiktok.com/@lesserknownsingapore/video/...
   )
   echo "\$ ${cmd[*]}"; echo
