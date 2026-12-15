@@ -84,6 +84,12 @@ HTML_TAG_RE = re.compile(r"<(/?)(div|script|style|svg|audio|span|button|table|tr
 # truth, and the two are duplicated by design (keep them in sync by
 # hand, same as the route-walk animation data described in CLAUDE.md).
 PRONUNCIATION_OVERRIDES = {
+    # narrated-story-videos "Earhart in Singapore" (2026-12-13, S198) - NOT ear-verified yet.
+    "Soerabaja": "sˌʊɹəbˈIə",    # Surabaya, Dutch spelling, "soo-ruh-BYE-uh" (default "so-er-uh-BAH-juh")
+    "Bandoeng": "bˈɑndʊŋ",       # Bandung, "BAHN-doong" (default "BAND-ohng")
+    "Koepang": "kˈupɑŋ",         # Kupang, "KOO-pahng" (default "KOH-pang")
+    "Lae": "lˈA",                # Papua New Guinea, "LAY" (default "LEE")
+    "moderne": "mədˈɛɹn",        # streamline moderne, "muh-DAIRN"
     # narrated-story-videos "Moxon's Master" (2026-11-19) - Chris's ruling via Seven S10.
     "MOXON'S": "mˈɑksənz",   # all-caps title line was spelled out letter by letter
     "Lewes": "lˈuɪs",        # G. H. Lewes, "LOO-iss" (espeak gave "Looz")
@@ -163,6 +169,9 @@ PRONUNCIATION_OVERRIDES = {
                  # first - Chris confirmed by ear it's more "ung" than
                  # "ing". Applies to "Ng" and "Ng's" (misaki appends the
                  # possessive itself)
+    "wound": "wˈuːnd",  # injury sense WOOND, not WOWN (wind-up); caught by Chris 2026-12-13
+    "wounds": "wˈuːndz",
+    "wounded": "wˈuːndɪd",
     "stung": "stˈʌŋ",  # misaki's own lexicon wrongly gives "stung" the same
                         # phonemes as "strung" (an extra "r" sound baked in,
                         # confirmed by testing both against misaki.en.G2P
@@ -895,7 +904,7 @@ PRONUNCIATION_OVERRIDES = {
     "keng": "kˈɛŋ",              # "keng" (rhymes with "ten"+ng) - Hokkien 間,
                                    # in "coolie keng". NOT ear-verified yet
     # Kallang Airport post batch (2026-09-09):
-    "Kallang": "kˈɑːlaŋ",         # "KAH-lang", first-syllable stress. Chris
+    "Kallang": "kˈɑːlʌŋ",         # "KAH-lung", Chris 2026-12-13 (was "KAH-lang"). Chris
                                    # ear-picked candidate 2 of 3 (2026-09-09).
     "Amelia": "ɐmˈiːliɐ",         # "uh-MEE-lee-uh" - Amelia Earhart. Plain
                                    # name, no misaki entry.
