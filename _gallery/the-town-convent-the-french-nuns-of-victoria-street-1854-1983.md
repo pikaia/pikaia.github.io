@@ -43,18 +43,6 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 *The former convent chapel floodlit at dusk. (Erwin Soo, CC BY 2.0, via Wikimedia Commons)*
 
-### Night Festival projection
-
-![Coloured light projected on the former convent chapel during the Singapore Night Festival 2024](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/CHIJMES_Hall_during_the_Singapore_Night_Festival_2024_-_01.jpg/1920px-CHIJMES_Hall_during_the_Singapore_Night_Festival_2024_-_01.jpg)
-
-*The former convent chapel during the Singapore Night Festival in 2024. (Sgconlaw, CC BY-SA 4.0, via Wikimedia Commons)*
-
-### The courtyard fountain
-
-![A long fountain in a CHIJMES courtyard](https://upload.wikimedia.org/wikipedia/commons/b/bd/CHIJMES_24.JPG)
-
-*A fountain in one of the CHIJMES courtyards. (Terence Ong, CC BY 2.5, via Wikimedia Commons)*
-
 ### The Gate of Hope
 
 ![The Gate of Hope at CHIJMES](https://upload.wikimedia.org/wikipedia/commons/5/50/CHIJMES_%E2%80%93_The_Gate_of_Hope_%28447598265%29.jpg)
@@ -90,6 +78,12 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 </div>
 
 *Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work and entertainment at the convent. (The Straits Times, 25 November 1924, via NewspaperSG)*
+
+### Hotel Van Wijk, Stamford Road
+
+![Hotel Van Wijk building](/assets/images/chancery/hotel-van-wijk.jpg)
+
+*Hotel Van Wijk on Stamford Road, bought by the sisters in 1931 and turned into the Chinese-medium section of the Town Convent, later St Nicholas Girls' School. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
 
 ### The hotel the convent bought, 1931
 
