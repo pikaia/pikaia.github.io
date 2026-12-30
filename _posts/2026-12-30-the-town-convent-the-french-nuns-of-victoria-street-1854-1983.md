@@ -2,7 +2,7 @@
 layout: post
 title: "The Town Convent: The French Nuns of Victoria Street, 1854–1983"
 date: 2026-12-31 02:29:00 +0800
-last_modified_at: 2026-12-31 02:29:00 +0800
+last_modified_at: 2026-12-31 02:56:52 +0800
 categories: [history]
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Convent_of_the_Holy_Infant_Jesus_aan_Victoria_Street_te_Singapore%2C_KITLV_104798.tiff/lossy-page1-1920px-Convent_of_the_Holy_Infant_Jesus_aan_Victoria_Street_te_Singapore%2C_KITLV_104798.tiff.jpg
 ---
@@ -29,27 +29,13 @@ In 1855 the convent bought the house next door and turned it into an orphanage. 
 
 The school itself became one of the colony's premier girls' schools — government-aided from 1881, entering girls for the Junior Cambridge examinations from 1904, teaching secondary classes from 1905. Less remembered is that boys were educated at the Town Convent too, between the 1910s and the 1930s, from the age of six until they left at ten for St Joseph's Institution across the street. One of those small boys was David Marshall, who grew up to be Singapore's first chief minister.
 
-<div style="float: left; max-width: 320px; margin: 0 1.5em 1em 0;">
-<img src="/assets/images/straits-times-1904-06-10-page-5.jpg" alt="Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel" style="width: 100%;">
-<em>Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel that morning. (The Straits Times, 10 June 1904, via NewspaperSG)</em>
-</div>
-
 ### A chapel like a gem
 
 The convent's first chapel, built in 1855, was outgrown by the 1890s. Father Charles Benedict Nain, a priest of the Church of St Peter and St Paul and a trained architect, designed a Gothic chapel inspired by the churches of his native Farges in France. It was completed in 1903 and consecrated on 11 June 1904. The Straits Times, reporting the blessing the day before, called it "a gem of architectural beauty", with altars, rails and fonts of white marble, raised from funds subscribed in several countries and locally.
 
 The chapel is the building most people now know as CHIJMES Hall. Its five-storey spire and flying buttresses face Victoria Street, and each of its 648 columns and linkway capitals is carved differently, with tropical birds and plants. Inside, the stained glass was made in Bruges by Jules Dobbelaere, then considered Europe's finest stained-glass craftsman, and the wooden pews were imported from Toulouse. Upstairs in Caldwell House, where the sisters sewed and read, a wall still carries their rule in French: *Marche en ma presence et sois parfait* — walk along with me and be perfect.
 
-<div style="clear: both;"></div>
-
-<div style="float: left; max-width: 320px; margin: 0 1.5em 1em 0;">
-<img src="/assets/images/straits-times-1924-11-25-page-10.jpg" alt="Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work at the convent" style="width: 100%;">
-<em>Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work and entertainment at the convent. (The Straits Times, 25 November 1924, via NewspaperSG)</em>
-</div>
-
 School life ran on exhibitions, prize days and needlework. When the convent showed its pupils' work in November 1924, the Straits Times praised the model drawings, a model Malay kampong, and the fine needlework of the orphans. In 1931 the convent bought the neighbouring Hotel Van Wijk and replaced it with classrooms for its Chinese-medium school, later St Nicholas Girls' School, so that English-medium and Chinese-medium girls were educated side by side on the same block.
-
-<div style="clear: both;"></div>
 
 ### War and Bahau
 

@@ -73,6 +73,18 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 *The CHIJMES courtyard today, with the former chapel behind. (William Cho, CC BY-SA 2.0, via Wikimedia Commons)*
 
+### The new chapel blessed, 1904
+
+![Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel](/assets/images/straits-times-1904-06-10-page-5.jpg)
+
+*Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel that morning — "a gem of architectural beauty". (The Straits Times, 10 June 1904, via NewspaperSG)*
+
+### Convent education exhibition, 1924
+
+![Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work at the convent](/assets/images/straits-times-1924-11-25-page-10.jpg)
+
+*Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work and entertainment at the convent. (The Straits Times, 25 November 1924, via NewspaperSG)*
+
 ### The hotel the convent bought, 1931
 
 ![Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel to the convent](/assets/images/straits-times-1931-09-09-page-12.jpg)
