@@ -577,3 +577,17 @@ always read as their letters.
 | 2026-12-09 | Maruju | məˈruːdʒuː | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as mah-ROO-joo. |
 | 2026-12-09 | Ninomiya | nɪnəˈmiːjə | Echigoya draft dry run: misaki could not phonemise it; added override so it is read as nee-noh-MEE-yah. |
 | 2026-12-13 | Kallang | kˈɑːlʌŋ | Earhart film (S201): Chris ruled "KAH-lung", replacing the "KAH-lang" picked by ear on 2026-09-09. Applies to earlier posts only if they are re-narrated. |
+| 2026-12-30 | Beurel | bəˈɹɛl | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as buh-REL. |
+| 2026-12-30 | Mathilde | məˈtild | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as mah-TEELD. |
+| 2026-12-30 | Raclot | ɹɑˈkloʊ | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as rah-KLOH. |
+| 2026-12-30 | Caldwell | ˈkɔldwɛl | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as KAWLD-wel. |
+| 2026-12-30 | Benedict | ˈbɛnədɪkt | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as BEN-uh-dikt. |
+| 2026-12-30 | Nain | nɑn | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as NAHN. |
+| 2026-12-30 | Farges | fɑɹʒ | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as FARZH. |
+| 2026-12-30 | linkway | ˈlɪŋkweɪ | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as LINK-way. |
+| 2026-12-30 | Jules | ʒul | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as ZHOOL. |
+| 2026-12-30 | Dobbelaere | ˈdɑbəlɑɹə | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as DOB-uh-lah-ruh. |
+| 2026-12-30 | sois | swɑ | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as swah. |
+| 2026-12-30 | Wijk | vaɪk | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as vyke. |
+| 2026-12-30 | Negeri | nəˈɡeɹi | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as nuh-GEH-ree. |
+| 2026-12-30 | CHIJMES | tʃaɪmz | Town Convent draft dry run: misaki could not phonemise it; added override so it is read as chimes. |

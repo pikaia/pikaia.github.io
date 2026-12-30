@@ -3195,6 +3195,20 @@ PRONUNCIATION_OVERRIDES = {
     'Shokai': 'ˈʃəʊkaɪ',
     'Maruju': 'məˈruːdʒuː',
     'Ninomiya': 'nɪnəˈmiːjə',
+    'Beurel': 'bəˈɹɛl',
+    'Mathilde': 'məˈtild',
+    'Raclot': 'ɹɑˈkloʊ',
+    'Caldwell': 'ˈkɔldwɛl',
+    'Benedict': 'ˈbɛnədɪkt',
+    'Nain': 'nɑn',
+    'Farges': 'fɑɹʒ',
+    'linkway': 'ˈlɪŋkweɪ',
+    'Jules': 'ʒul',
+    'Dobbelaere': 'ˈdɑbəlɑɹə',
+    'sois': 'swɑ',
+    'Wijk': 'vaɪk',
+    'Negeri': 'nəˈɡeɹi',
+    'CHIJMES': 'tʃaɪmz',
 }
 
 # Abbreviated titles that misaki can't pronounce (falls back to "?", same
