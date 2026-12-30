@@ -35,6 +35,8 @@ Mother Mathilde herself did not stay. In 1872 she led the first party of sisters
 <em>The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
 </div>
 
+<div style="clear: both;"></div>
+
 ### The Gate of Hope
 
 <div style="float: right; width: 260px; margin: 0 0 1em 1.5em;">
