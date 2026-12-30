@@ -77,7 +77,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 <div style="position: relative; display: inline-block; max-width: 100%;">
 <img src="/assets/images/straits-times-1904-06-10-page-5.jpg" alt="Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel" style="display: block; max-width: 100%; height: auto;">
-<div style="position: absolute; left: 19.5%; top: 45.0%; width: 16.5%; height: 22.5%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+<div style="position: absolute; left: 18.3%; top: 47.5%; width: 14.0%; height: 15.3%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
 </div>
 
 *Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel that morning — "a gem of architectural beauty". (The Straits Times, 10 June 1904, via NewspaperSG)*
