@@ -31,11 +31,17 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 *The white Gothic facade of the former convent chapel, seen from the cloister in 2023. (Chainwit, CC BY 4.0, via Wikimedia Commons)*
 
-### Victoria Street today
+### Assembly time at the Town Convent
 
-![The former convent buildings on Victoria Street with office towers behind](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/CHIJMES_Chapel%2C_Singapore_%282023%29_-_img_07.jpg/1920px-CHIJMES_Chapel%2C_Singapore_%282023%29_-_img_07.jpg)
+![Assembly of schoolgirls before the convent chapel](/assets/images/chancery/town-convent-assembly.jpg)
 
-*The former convent buildings on Victoria Street in 2023, with office towers behind. (Chainwit, CC BY 4.0, via Wikimedia Commons)*
+*Assembly time at the Town Convent, the girls in rows before the chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
+
+### An outdoor classroom
+
+![A sister teaching girls outdoors at the convent](/assets/images/chancery/outdoor-classroom.jpg)
+
+*An outdoor classroom at the Town Convent — learning about nature. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
 
 ### The Gate of Hope
 
@@ -48,12 +54,6 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 ![A stained-glass window in the former convent chapel](https://upload.wikimedia.org/wikipedia/commons/b/b2/CHIJMES_25.JPG)
 
 *A stained-glass window in the former convent chapel, made in Bruges by Jules Dobbelaere. (Terence Ong, CC BY 2.5, via Wikimedia Commons)*
-
-### The courtyard today
-
-![The CHIJMES courtyard with the chapel behind, set with restaurant tables](https://upload.wikimedia.org/wikipedia/commons/d/d2/CHIJMES%2C_a_National_Monument_%E2%80%93_Singapore_%282347940490%29.jpg)
-
-*The CHIJMES courtyard today, with the former chapel behind. (William Cho, CC BY-SA 2.0, via Wikimedia Commons)*
 
 ### The new chapel blessed, 1904
 
