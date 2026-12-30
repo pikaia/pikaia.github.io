@@ -95,7 +95,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 <div style="position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto;">
 <img src="/assets/images/straits-times-1931-09-09-page-12.jpg" alt="Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel to the convent" style="display: block; max-width: 100%; height: auto;">
-<div style="position: absolute; left: 49.9%; top: 3.7%; width: 17.4%; height: 20.1%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+<div style="position: absolute; left: 50.05%; top: 3.9%; width: 16.85%; height: 19.7%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
 </div>
 
 *Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel, which the convent replaced with classrooms for its Chinese-medium school. (The Straits Times, 9 September 1931, via NewspaperSG)*
