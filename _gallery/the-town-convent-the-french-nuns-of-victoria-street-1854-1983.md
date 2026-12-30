@@ -77,7 +77,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 <div style="position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto;">
 <img src="/assets/images/straits-times-1904-06-10-page-5.jpg" alt="Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel" style="display: block; max-width: 100%; height: auto;">
-<div style="position: absolute; left: 18.6%; top: 50.2%; width: 13.4%; height: 12.8%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+<div style="position: absolute; left: 18.2%; top: 50.3%; width: 14.2%; height: 12.8%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
 </div>
 
 *Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel that morning — "a gem of architectural beauty". (The Straits Times, 10 June 1904, via NewspaperSG)*
@@ -86,7 +86,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 <div style="position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto;">
 <img src="/assets/images/straits-times-1924-11-25-page-10.jpg" alt="Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work at the convent" style="display: block; max-width: 100%; height: auto;">
-<div style="position: absolute; left: 20.5%; top: 43.0%; width: 16.0%; height: 38.0%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+<div style="position: absolute; left: 20.8%; top: 42.8%; width: 14.4%; height: 36.0%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
 </div>
 
 *Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work and entertainment at the convent. (The Straits Times, 25 November 1924, via NewspaperSG)*
@@ -95,7 +95,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 <div style="position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto;">
 <img src="/assets/images/straits-times-1931-09-09-page-12.jpg" alt="Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel to the convent" style="display: block; max-width: 100%; height: auto;">
-<div style="position: absolute; left: 51.0%; top: 3.6%; width: 15.0%; height: 20.1%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+<div style="position: absolute; left: 51.1%; top: 3.7%; width: 15.4%; height: 20.1%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
 </div>
 
 *Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel, which the convent replaced with classrooms for its Chinese-medium school. (The Straits Times, 9 September 1931, via NewspaperSG)*
@@ -104,7 +104,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 <div style="position: relative; display: block; width: fit-content; max-width: 100%; margin: 0 auto;">
 <img src="/assets/images/singapore-free-press-1951-03-08-page-5.jpg" alt="Page 5 of the Singapore Free Press of 8 March 1951, reporting new classrooms for the convent" style="display: block; max-width: 100%; height: auto;">
-<div style="position: absolute; left: 61.2%; top: 34.8%; width: 23.6%; height: 28.2%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+<div style="position: absolute; left: 59.8%; top: 35.3%; width: 26.4%; height: 27.3%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
 </div>
 
 *Page 5 of the Singapore Free Press of 8 March 1951, reporting new classrooms for the Catholic convent. (Singapore Free Press, 8 March 1951, via NewspaperSG)*
