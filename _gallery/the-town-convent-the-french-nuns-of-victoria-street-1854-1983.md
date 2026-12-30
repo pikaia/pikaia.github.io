@@ -7,6 +7,12 @@ post_title: "The Town Convent: The French Nuns of Victoria Street, 1854–1983"
 
 More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the colonial street to the present-day courtyards.
 
+### Father Jean-Marie Beurel
+
+![Portrait of Father Jean-Marie Beurel](/assets/images/chancery/jean-marie-beurel.jpg)
+
+*Father Jean-Marie Beurel, who recruited the Infant Jesus sisters in Paris and bought Caldwell House for them. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
+
 ### The chapel front on Victoria Street
 
 ![The former convent chapel fronting Victoria Street, its spire above the gate](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Singapore_CHIJMES-in-30-Victoria-Street-01.jpg/1920px-Singapore_CHIJMES-in-30-Victoria-Street-01.jpg)
@@ -30,18 +36,6 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 ![The former convent buildings on Victoria Street with office towers behind](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/CHIJMES_Chapel%2C_Singapore_%282023%29_-_img_07.jpg/1920px-CHIJMES_Chapel%2C_Singapore_%282023%29_-_img_07.jpg)
 
 *The former convent buildings on Victoria Street in 2023, with office towers behind. (Chainwit, CC BY 4.0, via Wikimedia Commons)*
-
-### A carved capital
-
-![A carved stone capital with tropical foliage on a cloister column](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Staircase_at_CHIJMES%2C_Singapore.jpg/1920px-Staircase_at_CHIJMES%2C_Singapore.jpg)
-
-*A carved stone capital on a cloister column — each of the 648 capitals is carved differently, with tropical birds and plants. (Ivan Bandura, CC BY 2.0, via Wikimedia Commons)*
-
-### The chapel at dusk
-
-![The former convent chapel floodlit at dusk](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CHIJMES_%288026595206%29.jpg/1920px-CHIJMES_%288026595206%29.jpg)
-
-*The former convent chapel floodlit at dusk. (Erwin Soo, CC BY 2.0, via Wikimedia Commons)*
 
 ### The Gate of Hope
 

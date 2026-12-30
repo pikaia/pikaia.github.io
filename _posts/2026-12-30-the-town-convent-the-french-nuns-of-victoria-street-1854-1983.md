@@ -30,6 +30,11 @@ Waiting for them, at the corner of Victoria Street and Bras Basah Road, was a ho
 
 Mother Mathilde herself did not stay. In 1872 she led the first party of sisters to Japan, founded a school in Yokohama, and died there in 1911, aged 96, having spent 59 of her 79 years as a nun in Asia. The school she founded on Victoria Street outgrew its borrowed house within a generation, buying up the plots around it until the convent held the whole block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road — some three hectares in the middle of town.
 
+<div style="float: right; width: 340px; margin: 0 0 1em 1.5em;">
+<img src="/assets/images/chancery/mission-ground-map.jpg" alt="Map of the Mission Ground schools, convent block highlighted" style="width: 100%; display: block;">
+<em>The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
+</div>
+
 ### The Gate of Hope
 
 <div style="float: right; width: 260px; margin: 0 0 1em 1.5em;">
@@ -92,6 +97,7 @@ Illustrations and production: Seven (Muse)
 
 - [Father Charles Benedict Nain, MEP](https://history.catholic.sg/father-charles-benedict-nain-mep/) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
 - [Infant Jesus Sisters (IJ)](https://history.catholic.sg/infant-jesus-sisters-ij-2/) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- [The Schools of Mission Ground](https://history.catholic.sg/the-schools-of-mission-ground/) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
 - [CHIJMES — NLB Infopedia](https://www.nlb.gov.sg/main/article-detail?cmsuuid=a1145bd1-7c99-4dce-ba0b-2626122ebdbd)
 - [Convent of the Holy Infant Jesus — NLB Infopedia](https://www.nlb.gov.sg/main/article-detail?cmsuuid=eae78470-61ab-4718-a8c3-c23d972be076)
 - [Former Convent of the Holy Infant Jesus Chapel and Caldwell House — Roots, National Heritage Board](https://www.roots.gov.sg/places/places-landing/Places/national-monuments/former-convent-of-the-holy-infant-jesus-chapel-and-caldwell-house-now-chijmes)
