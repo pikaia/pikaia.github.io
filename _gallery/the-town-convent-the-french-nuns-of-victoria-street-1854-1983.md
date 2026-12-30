@@ -75,24 +75,36 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 ### The new chapel blessed, 1904
 
-![Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel](/assets/images/straits-times-1904-06-10-page-5.jpg)
+<div style="position: relative; display: inline-block; max-width: 100%;">
+<img src="/assets/images/straits-times-1904-06-10-page-5.jpg" alt="Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel" style="display: block; max-width: 100%; height: auto;">
+<div style="position: absolute; left: 19.5%; top: 45.0%; width: 16.5%; height: 22.5%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+</div>
 
 *Page 5 of The Straits Times of 10 June 1904, reporting the blessing of the new convent chapel that morning — "a gem of architectural beauty". (The Straits Times, 10 June 1904, via NewspaperSG)*
 
 ### Convent education exhibition, 1924
 
-![Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work at the convent](/assets/images/straits-times-1924-11-25-page-10.jpg)
+<div style="position: relative; display: inline-block; max-width: 100%;">
+<img src="/assets/images/straits-times-1924-11-25-page-10.jpg" alt="Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work at the convent" style="display: block; max-width: 100%; height: auto;">
+<div style="position: absolute; left: 20.5%; top: 43.0%; width: 16.0%; height: 38.0%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+</div>
 
 *Page 10 of The Straits Times of 25 November 1924, reporting an exhibition of school work and entertainment at the convent. (The Straits Times, 25 November 1924, via NewspaperSG)*
 
 ### The hotel the convent bought, 1931
 
-![Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel to the convent](/assets/images/straits-times-1931-09-09-page-12.jpg)
+<div style="position: relative; display: inline-block; max-width: 100%;">
+<img src="/assets/images/straits-times-1931-09-09-page-12.jpg" alt="Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel to the convent" style="display: block; max-width: 100%; height: auto;">
+<div style="position: absolute; left: 50.8%; top: 3.3%; width: 15.4%; height: 20.7%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+</div>
 
 *Page 12 of The Straits Times of 9 September 1931, reporting the sale of the Van Wijk Hotel, which the convent replaced with classrooms for its Chinese-medium school. (The Straits Times, 9 September 1931, via NewspaperSG)*
 
 ### New classrooms, 1951
 
-![Page 5 of the Singapore Free Press of 8 March 1951, reporting new classrooms for the convent](/assets/images/singapore-free-press-1951-03-08-page-5.jpg)
+<div style="position: relative; display: inline-block; max-width: 100%;">
+<img src="/assets/images/singapore-free-press-1951-03-08-page-5.jpg" alt="Page 5 of the Singapore Free Press of 8 March 1951, reporting new classrooms for the convent" style="display: block; max-width: 100%; height: auto;">
+<div style="position: absolute; left: 61.2%; top: 34.8%; width: 23.6%; height: 28.2%; border: 3px solid red; box-sizing: border-box; pointer-events: none;"></div>
+</div>
 
 *Page 5 of the Singapore Free Press of 8 March 1951, reporting new classrooms for the Catholic convent. (Singapore Free Press, 8 March 1951, via NewspaperSG)*
