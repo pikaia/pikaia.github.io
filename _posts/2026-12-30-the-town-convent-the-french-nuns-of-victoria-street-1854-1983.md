@@ -76,8 +76,7 @@ Illustrations and production: Seven (Muse)
 
 **Sources:**
 
-- [Father Charles Benedict Nain, MEP](https://history.catholic.sg/father-charles-benedict-nain-mep/) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
-- One archival photograph reproduced by permission of the Chancery Archives, Roman Catholic Archdiocese of Singapore, solely for this post and its video; full credit line appears in the caption.
+- [Father Charles Benedict Nain, MEP](https://history.catholic.sg/father-charles-benedict-nain-mep/) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©; portrait reproduced by permission solely for this post and its video.
 - [CHIJMES — NLB Infopedia](https://www.nlb.gov.sg/main/article-detail?cmsuuid=a1145bd1-7c99-4dce-ba0b-2626122ebdbd)
 - [Convent of the Holy Infant Jesus — NLB Infopedia](https://www.nlb.gov.sg/main/article-detail?cmsuuid=eae78470-61ab-4718-a8c3-c23d972be076)
 - [Former Convent of the Holy Infant Jesus Chapel and Caldwell House — Roots, National Heritage Board](https://www.roots.gov.sg/places/places-landing/Places/national-monuments/former-convent-of-the-holy-infant-jesus-chapel-and-caldwell-house-now-chijmes)
