@@ -24,18 +24,14 @@ For a hundred and twenty-nine years, a walled city block on Victoria Street held
 
 In 1851 Father Jean-Marie Beurel, a French missionary priest in Singapore, was sent to Paris to recruit teachers for the Catholic mission. He found them in the Sisters of the Infant Jesus, an order founded in France in 1666 to educate girls, especially poor ones. In October 1852 a party of sisters led by Mother Mathilde Raclot reached Penang and opened the order's first school in Asia. Sixteen months later, on 5 February 1854, Mother Mathilde and three companions landed in Singapore.
 
-<div style="clear: both;"></div>
-
-Waiting for them, at the corner of Victoria Street and Bras Basah Road, was a house Father Beurel had bought from H. C. Caldwell, a magistrate's clerk. Caldwell House had been built in 1840 and 1841 to a design by George Coleman, Singapore's first Superintendent of Public Works, the man who also designed the Armenian Church and the old Parliament House. It is today the second-oldest building in Singapore. The sisters moved in, and within two weeks they were teaching two classes of pupils. The Convent of the Holy Infant Jesus — CHIJ — had begun, and Singaporeans soon called it simply the Town Convent.
-
-Mother Mathilde herself did not stay. In 1872 she led the first party of sisters to Japan, founded a school in Yokohama, and died there in 1911, aged 96, having spent 59 of her 79 years as a nun in Asia. The school she founded on Victoria Street outgrew its borrowed house within a generation, buying up the plots around it until the convent held the whole block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road — some three hectares in the middle of town.
-
 <div style="float: right; width: 340px; margin: 0 0 1em 1.5em;">
 <img src="/assets/images/chancery/mission-ground-map.jpg" alt="Map of the Mission Ground schools, convent block highlighted" style="width: 100%; display: block;">
 <em>The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
 </div>
 
-<div style="clear: both;"></div>
+Waiting for them, at the corner of Victoria Street and Bras Basah Road, was a house Father Beurel had bought from H. C. Caldwell, a magistrate's clerk. Caldwell House had been built in 1840 and 1841 to a design by George Coleman, Singapore's first Superintendent of Public Works, the man who also designed the Armenian Church and the old Parliament House. It is today the second-oldest building in Singapore. The sisters moved in, and within two weeks they were teaching two classes of pupils. The Convent of the Holy Infant Jesus — CHIJ — had begun, and Singaporeans soon called it simply the Town Convent.
+
+Mother Mathilde herself did not stay. In 1872 she led the first party of sisters to Japan, founded a school in Yokohama, and died there in 1911, aged 96, having spent 59 of her 79 years as a nun in Asia. The school she founded on Victoria Street outgrew its borrowed house within a generation, buying up the plots around it until the convent held the whole block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road — some three hectares in the middle of town.
 
 ### The Gate of Hope
 
