@@ -31,7 +31,14 @@ The school itself became one of the colony's premier girls' schools — governme
 
 ### A chapel like a gem
 
+<div style="float: right; width: 260px; margin: 0 0 1em 1.5em;">
+<img src="/assets/images/chancery/charles-nain.jpg" alt="Portrait of Father Charles Benedict Nain in an oval frame" style="width: 100%; display: block;">
+<em>Father Charles Benedict Nain (1870–1916), the architect-priest who designed the convent chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
+</div>
+
 The convent's first chapel, built in 1855, was outgrown by the 1890s. Father Charles Benedict Nain, a priest of the Church of St Peter and St Paul and a trained architect, designed a Gothic chapel inspired by the churches of his native Farges in France. It was completed in 1903 and consecrated on 11 June 1904. The Straits Times, reporting the blessing the day before, called it "a gem of architectural beauty", with altars, rails and fonts of white marble, raised from funds subscribed in several countries and locally.
+
+<div style="clear: both;"></div>
 
 The chapel is the building most people now know as CHIJMES Hall. Its five-storey spire and flying buttresses face Victoria Street, and each of its 648 columns and linkway capitals is carved differently, with tropical birds and plants. Inside, the stained glass was made in Bruges by Jules Dobbelaere, then considered Europe's finest stained-glass craftsman, and the wooden pews were imported from Toulouse. Upstairs in Caldwell House, where the sisters sewed and read, a wall still carries their rule in French: *Marche en ma presence et sois parfait* — walk along with me and be perfect.
 
@@ -69,6 +76,8 @@ Illustrations and production: Seven (Muse)
 
 **Sources:**
 
+- [Father Charles Benedict Nain, MEP](https://history.catholic.sg/father-charles-benedict-nain-mep/) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- One archival photograph reproduced by permission of the Chancery Archives, Roman Catholic Archdiocese of Singapore, solely for this post and its video; full credit line appears in the caption.
 - [CHIJMES — NLB Infopedia](https://www.nlb.gov.sg/main/article-detail?cmsuuid=a1145bd1-7c99-4dce-ba0b-2626122ebdbd)
 - [Convent of the Holy Infant Jesus — NLB Infopedia](https://www.nlb.gov.sg/main/article-detail?cmsuuid=eae78470-61ab-4718-a8c3-c23d972be076)
 - [Former Convent of the Holy Infant Jesus Chapel and Caldwell House — Roots, National Heritage Board](https://www.roots.gov.sg/places/places-landing/Places/national-monuments/former-convent-of-the-holy-infant-jesus-chapel-and-caldwell-house-now-chijmes)
