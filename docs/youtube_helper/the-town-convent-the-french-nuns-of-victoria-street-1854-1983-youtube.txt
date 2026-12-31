@@ -1,0 +1,101 @@
+UPLOAD NOTE (not part of any description): the narration is an AI clone of the author's voice. On YouTube, answer Yes to "Altered or synthetic content" for both the video and the Short; on TikTok, turn on the AI-generated content label.
+
+=== FULL VIDEO ===
+
+Title:
+The Town Convent: The French Nuns of Victoria Street, 1854–1983
+
+Description:
+For a hundred and twenty-nine years, a walled city block on Victoria Street held a French convent, a girls' school, an orphanage and a Gothic chapel, all run by nuns who had sailed from France to teach Singapore's daughters. The school left in 1983. The buildings stayed, and today people marry and dine where the sisters once kept silence. This is the story of the Town Convent.
+
+Full story: https://da.gd/JgOKxn
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+Presenter: an illustrated avatar of the author, animated locally from the narration audio.
+
+Images (Wikimedia Commons and NewspaperSG, credited individually):
+- KITLV, CC BY 4.0, via Wikimedia Commons
+- Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons
+- Father Jean-Marie Beurel, who recruited the Infant Jesus sisters in Paris and bought Caldwell House for them. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- Mother Mathilde Raclot, first superior of the Town Convent. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons
+- Assembly time at the Town Convent, the girls in rows before the chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- A sister taking a baby in at the convent door; abandoned children were often left there wrapped in rags or newspaper. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- William Cho, CC BY-SA 2.0, via Wikimedia Commons
+- An outdoor classroom at the Town Convent — learning about nature. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- Father Charles Benedict Nain (1870–1916), the architect-priest who designed the convent chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The Straits Times, 10 June 1904, via NewspaperSG
+- Terence Ong, CC BY 2.5, via Wikimedia Commons
+- yeowatzup, CC BY 2.0, via Wikimedia Commons
+- The Straits Times, 25 November 1924, via NewspaperSG
+- Hotel Van Wijk on Stamford Road, bought by the sisters in 1931 and turned into the Chinese-medium section of the Town Convent, later St Nicholas Girls' School. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The Straits Times, 9 September 1931, via NewspaperSG
+- Chainwit, CC BY 4.0, via Wikimedia Commons (2 photos)
+- Singapore Free Press, 8 March 1951, via NewspaperSG
+
+Sources:
+- Father Charles Benedict Nain, MEP — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- Infant Jesus Sisters (IJ) — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- The Schools of Mission Ground — Chancery Archives, Roman Catholic Archdiocese of Singapore ©
+- CHIJMES — NLB Infopedia
+- Convent of the Holy Infant Jesus — NLB Infopedia
+- Former Convent of the Holy Infant Jesus Chapel and Caldwell House — Roots, National Heritage Board
+- Reverend Mother St. Mathilde Raclot — Singapore Women's Hall of Fame
+- CHIJMES — Wikipedia
+- Mathilde Raclot — Wikipedia
+- The Straits Times, 10 June 1904, page 5, and 25 November 1924, page 10, via NewspaperSG
+
+----------------------------------------------------------------------
+
+=== SHORT ===
+
+Title:
+The Town Convent: The French Nuns of Victoria Street, 1854–1983 #Shorts
+
+Description:
+For a hundred and twenty-nine years, a walled city block on Victoria Street held a French convent, a girls' school, an orphanage and a Gothic chapel, all run by nuns who had sailed from France to teach Singapore's daughters. The school left in 1983. The buildings stayed, and today people marry and dine where the sisters once kept silence. This is the story of the Town Convent. #Shorts
+
+Full story: https://da.gd/JgOKxn
+Full-length video: <paste the main video's URL here after uploading it>
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+
+Images (Wikimedia Commons and NewspaperSG):
+- KITLV, CC BY 4.0, via Wikimedia Commons
+- Assembly time at the Town Convent, the girls in rows before the chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons
+- Mother Mathilde Raclot, first superior of the Town Convent. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- A sister taking a baby in at the convent door; abandoned children were often left there wrapped in rags or newspaper. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The Straits Times, 10 June 1904, via NewspaperSG
+- CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons
+- William Cho, CC BY-SA 2.0, via Wikimedia Commons
+- Chainwit, CC BY 4.0, via Wikimedia Commons
+
+----------------------------------------------------------------------
+
+=== TIKTOK (upload the Short's file) ===
+
+Description:
+The Town Convent: The French Nuns of Victoria Street, 1854–1983
+
+For a hundred and twenty-nine years, a walled city block on Victoria Street held a French convent, a girls' school, an orphanage and a Gothic chapel, all run by nuns who had sailed from France to teach Singapore's daughters. The school left in 1983. The buildings stayed, and today people marry and dine where the sisters once kept silence. This is the story of the Town Convent.
+
+Full story: link in bio
+
+Narration: an AI clone of the author's voice (generated with Kokoro TTS, open-source, Apache 2.0 license, voice bm_george, then converted to the author's voice with OpenVoice, open-source, MIT license)
+
+Images (Wikimedia Commons and NewspaperSG):
+- KITLV, CC BY 4.0, via Wikimedia Commons
+- Assembly time at the Town Convent, the girls in rows before the chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons
+- Mother Mathilde Raclot, first superior of the Town Convent. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- A sister taking a baby in at the convent door; abandoned children were often left there wrapped in rags or newspaper. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.
+- The Straits Times, 10 June 1904, via NewspaperSG
+- CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons
+- William Cho, CC BY-SA 2.0, via Wikimedia Commons
+- Chainwit, CC BY 4.0, via Wikimedia Commons
+
+#Singapore #SingaporeHistory #LesserKnownSingapore #History #LearnOnTikTok
