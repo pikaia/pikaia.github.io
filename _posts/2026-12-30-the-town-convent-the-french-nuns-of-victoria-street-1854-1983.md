@@ -24,14 +24,14 @@ For a hundred and twenty-nine years, a walled city block on Victoria Street held
 
 In 1851 Father Jean-Marie Beurel, a French missionary priest in Singapore, was sent to Paris to recruit teachers for the Catholic mission. He found them in the Sisters of the Infant Jesus, an order founded in France in 1666 to educate girls, especially poor ones. In October 1852 a party of sisters led by Mother Mathilde Raclot reached Penang and opened the order's first school in Asia. Sixteen months later, on 5 February 1854, Mother Mathilde and three companions landed in Singapore.
 
-<div style="float: right; width: 340px; margin: 0 0 1em 1.5em;">
-<img src="/assets/images/chancery/mission-ground-map.jpg" alt="Map of the Mission Ground schools, convent block highlighted" style="width: 100%; display: block;">
-<em>The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
-</div>
-
 Waiting for them, at the corner of Victoria Street and Bras Basah Road, was a house Father Beurel had bought from H. C. Caldwell, a magistrate's clerk. Caldwell House had been built in 1840 and 1841 to a design by George Coleman, Singapore's first Superintendent of Public Works, the man who also designed the Armenian Church and the old Parliament House. It is today the second-oldest building in Singapore. The sisters moved in, and within two weeks they were teaching two classes of pupils. The Convent of the Holy Infant Jesus — CHIJ — had begun, and Singaporeans soon called it simply the Town Convent.
 
 Mother Mathilde herself did not stay. In 1872 she led the first party of sisters to Japan, founded a school in Yokohama, and died there in 1911, aged 96, having spent 59 of her 79 years as a nun in Asia. The school she founded on Victoria Street outgrew its borrowed house within a generation, buying up the plots around it until the convent held the whole block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road — some three hectares in the middle of town.
+
+<div style="clear: both; max-width: 480px; margin: 1.5em auto;">
+<img src="/assets/images/chancery/mission-ground-map.jpg" alt="Map of the Mission Ground schools, convent block highlighted" style="width: 100%; display: block;">
+<em>The schools of Mission Ground, with the convent (CHIJ) holding the block between Victoria Street, Bras Basah Road, North Bridge Road and Stamford Road. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
+</div>
 
 ### The Gate of Hope
 
@@ -42,11 +42,10 @@ Mother Mathilde herself did not stay. In 1872 she led the first party of sisters
 
 In 1855 the convent bought the house next door and turned it into an orphanage. Its side gate became known as the Baby Gate, or the Gate of Hope: mothers who could not keep their babies left them there, in the knowledge that the sisters would take them in. Many of the children arrived sick, and many died. Those who lived were educated free at the school and taught domestic and vocational skills. The orphanage ran for as long as the convent did, closing only when the schools left Victoria Street in 1983.
 
-<div style="clear: both;"></div>
-
 The school itself became one of the colony's premier girls' schools — government-aided from 1881, entering girls for the Junior Cambridge examinations from 1904, teaching secondary classes from 1905. Less remembered is that boys were educated at the Town Convent too, between the 1910s and the 1930s, from the age of six until they left at ten for St Joseph's Institution across the street. One of those small boys was David Marshall, who grew up to be Singapore's first chief minister.
 
 ### A chapel like a gem
+{: style="clear: both;"}
 
 <div style="float: right; width: 260px; margin: 0 0 1em 1.5em;">
 <img src="/assets/images/chancery/charles-nain.jpg" alt="Portrait of Father Charles Benedict Nain in an oval frame" style="width: 100%; display: block;">
@@ -54,8 +53,6 @@ The school itself became one of the colony's premier girls' schools — governme
 </div>
 
 The convent's first chapel, built in 1855, was outgrown by the 1890s. Father Charles Benedict Nain, a priest of the Church of St Peter and St Paul and a trained architect, designed a Gothic chapel inspired by the churches of his native Farges in France. It was completed in 1903 and consecrated on 11 June 1904. The Straits Times, reporting the blessing the day before, called it "a gem of architectural beauty", with altars, rails and fonts of white marble, raised from funds subscribed in several countries and locally.
-
-<div style="clear: both;"></div>
 
 The chapel is the building most people now know as CHIJMES Hall. Its five-storey spire and flying buttresses face Victoria Street, and each of its 648 columns and linkway capitals is carved differently, with tropical birds and plants. Inside, the stained glass was made in Bruges by Jules Dobbelaere, then considered Europe's finest stained-glass craftsman, and the wooden pews were imported from Toulouse. Upstairs in Caldwell House, where the sisters sewed and read, a wall still carries their rule in French: *Marche en ma presence et sois parfait* — walk along with me and be perfect.
 
