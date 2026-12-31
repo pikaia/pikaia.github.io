@@ -17,7 +17,7 @@ For a hundred and twenty-nine years, a walled city block on Victoria Street held
 
 ### Four sisters and a borrowed house
 
-<div style="float: right; width: 260px; margin: 0 0 1em 1.5em;">
+<div style="float: right; width: 224px; margin: 0 0 1em 1.5em;">
 <img src="/assets/images/chancery/mathilde-raclot.jpg" alt="Portrait of Mother Mathilde Raclot in her habit" style="width: 100%; display: block;">
 <em>Mother Mathilde Raclot, first superior of the Town Convent. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.</em>
 </div>
