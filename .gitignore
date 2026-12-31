@@ -19,3 +19,4 @@ docs/copyright/chancery-request-*.pdf
 # Voice-clone candidate environments (docs/superpowers/specs/2026-10-10-voice-clone-design.md)
 .venv-openvoice/
 .venv-chatterbox/
+scripts/.youtube-token.json
