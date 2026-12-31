@@ -9,7 +9,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 ### Father Jean-Marie Beurel
 
-![Portrait of Father Jean-Marie Beurel](/assets/images/chancery/jean-marie-beurel.jpg)
+<img src="/assets/images/chancery/jean-marie-beurel.jpg" alt="Portrait of Father Jean-Marie Beurel" style="width: 480px; max-width: 100%; display: block; margin: 0 auto;">
 
 *Father Jean-Marie Beurel, who recruited the Infant Jesus sisters in Paris and bought Caldwell House for them. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
 
@@ -33,13 +33,13 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 ### Assembly time at the Town Convent
 
-![Assembly of schoolgirls before the convent chapel](/assets/images/chancery/town-convent-assembly.jpg)
+<img src="/assets/images/chancery/town-convent-assembly.jpg" alt="Assembly of schoolgirls before the convent chapel" style="width: 560px; max-width: 100%; display: block; margin: 0 auto;">
 
 *Assembly time at the Town Convent, the girls in rows before the chapel. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
 
 ### An outdoor classroom
 
-![A sister teaching girls outdoors at the convent](/assets/images/chancery/outdoor-classroom.jpg)
+<img src="/assets/images/chancery/outdoor-classroom.jpg" alt="A sister teaching girls outdoors at the convent" style="width: 480px; max-width: 100%; display: block; margin: 0 auto;">
 
 *An outdoor classroom at the Town Convent — learning about nature. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
 
@@ -75,7 +75,7 @@ More photographs of the Convent of the Holy Infant Jesus and CHIJMES, from the c
 
 ### Hotel Van Wijk, Stamford Road
 
-![Hotel Van Wijk building](/assets/images/chancery/hotel-van-wijk.jpg)
+<img src="/assets/images/chancery/hotel-van-wijk.jpg" alt="Hotel Van Wijk building" style="width: 420px; max-width: 100%; display: block; margin: 0 auto;">
 
 *Hotel Van Wijk on Stamford Road, bought by the sisters in 1931 and turned into the Chinese-medium section of the Town Convent, later St Nicholas Girls' School. Courtesy of the Chancery Archives, Roman Catholic Archdiocese of Singapore.*
 
